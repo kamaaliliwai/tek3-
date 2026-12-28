@@ -1,0 +1,1086 @@
+{
+ "schema_version": 1,
+ "generated_utc": "2026-12-28T04:45:19Z",
+ "build_seconds": 0.1,
+ "cadence": "GitHub Actions cron every 10 min, 6:00 AM-5:59 PM HST, plus finals sweeps 11:15 PM and 3:15 AM HST. GitHub can delay or skip scheduled runs; see runs.json for real run times.",
+ "fees": {
+  "polymarket_us": {
+   "maker": 0.0,
+   "taker": 0.11
+  },
+  "kalshi": {
+   "maker": 0.0175,
+   "taker": 0.07
+  }
+ },
+ "notes": [],
+ "games": [
+  {
+   "game_id": "401910196",
+   "league": "nba",
+   "tip_utc": "2026-12-27T23:00:00Z",
+   "matchup": "WSH @ CLE",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "5",
+    "abbreviation": "CLE",
+    "displayName": "Cleveland Cavaliers",
+    "name": "Cavaliers",
+    "location": "Cleveland",
+    "color": "#860038",
+    "alt_color": "#bc945c",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+   },
+   "away": {
+    "id": "27",
+    "abbreviation": "WSH",
+    "displayName": "Washington Wizards",
+    "name": "Wizards",
+    "location": "Washington",
+    "color": "#e31837",
+    "alt_color": "#002b5c",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910196",
+     "L_A": 52,
+     "L_B": 13,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.1468,
+     "locked_profit": 67.2,
+     "shares": 192,
+     "pred_p_both": 0.47,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 80.35,
+     "pregame_away_cents": 19.65
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910196",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 81.0,
+     "dog_limit_cents": 11,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910196-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910196",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 80.35,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 52\u00a2",
+      "Regular TEK favorite entry 81.0\u00a2"
+     ]
+    },
+    {
+     "id": "401910196-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910196",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 19.65,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 13\u00a2",
+      "Regular TEK dog limit 11\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910197",
+   "league": "nba",
+   "tip_utc": "2026-12-27T23:00:00Z",
+   "matchup": "CHA @ MIA",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "14",
+    "abbreviation": "MIA",
+    "displayName": "Miami Heat",
+    "name": "Heat",
+    "location": "Miami",
+    "color": "#98002e",
+    "alt_color": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+   },
+   "away": {
+    "id": "30",
+    "abbreviation": "CHA",
+    "displayName": "Charlotte Hornets",
+    "name": "Hornets",
+    "location": "Charlotte",
+    "color": "#008ca8",
+    "alt_color": "#1d1060",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910197",
+     "L_A": 49,
+     "L_B": 18,
+     "book_A": "kalshi",
+     "book_B": "kalshi",
+     "ev_roi": 0.1329,
+     "locked_profit": 65.24,
+     "shares": 202,
+     "pred_p_both": 0.47,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 76.62,
+     "pregame_away_cents": 23.38
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910197",
+     "book": "kalshi",
+     "fav_side": "home",
+     "fav_entry_cents": 78.0,
+     "dog_limit_cents": 14,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910197-home-kalshi",
+     "model": "tek-nba",
+     "game_id": "401910197",
+     "type": "moneyline",
+     "side": "home",
+     "book": "kalshi",
+     "book_label": "Kalshi",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 76.62,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 49\u00a2",
+      "Regular TEK favorite entry 78.0\u00a2"
+     ]
+    },
+    {
+     "id": "401910197-away-kalshi",
+     "model": "tek-nba",
+     "game_id": "401910197",
+     "type": "moneyline",
+     "side": "away",
+     "book": "kalshi",
+     "book_label": "Kalshi",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 23.38,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 18\u00a2",
+      "Regular TEK dog limit 14\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910198",
+   "league": "nba",
+   "tip_utc": "2026-12-27T23:00:00Z",
+   "matchup": "BKN @ NY",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "18",
+    "abbreviation": "NY",
+    "displayName": "New York Knicks",
+    "name": "Knicks",
+    "location": "New York",
+    "color": "#1d428a",
+    "alt_color": "#f58426",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   },
+   "away": {
+    "id": "17",
+    "abbreviation": "BKN",
+    "displayName": "Brooklyn Nets",
+    "name": "Nets",
+    "location": "Brooklyn",
+    "color": "#000000",
+    "alt_color": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910198",
+     "L_A": 48,
+     "L_B": 18,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.0916,
+     "locked_profit": 70.72,
+     "shares": 208,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 80.63,
+     "pregame_away_cents": 19.37
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910198",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 81.9,
+     "dog_limit_cents": 10,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910198-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910198",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 80.63,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 48\u00a2",
+      "Regular TEK favorite entry 81.9\u00a2"
+     ]
+    },
+    {
+     "id": "401910198-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910198",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 19.37,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 18\u00a2",
+      "Regular TEK dog limit 10\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910199",
+   "league": "nba",
+   "tip_utc": "2026-12-27T23:00:00Z",
+   "matchup": "MIL @ ORL",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "19",
+    "abbreviation": "ORL",
+    "displayName": "Orlando Magic",
+    "name": "Magic",
+    "location": "Orlando",
+    "color": "#0150b5",
+    "alt_color": "#9ca0a3",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+   },
+   "away": {
+    "id": "15",
+    "abbreviation": "MIL",
+    "displayName": "Milwaukee Bucks",
+    "name": "Bucks",
+    "location": "Milwaukee",
+    "color": "#00471b",
+    "alt_color": "#eee1c6",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910199",
+     "L_A": 36,
+     "L_B": 26,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.2323,
+     "locked_profit": 105.26,
+     "shares": 277,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 71.92,
+     "pregame_away_cents": 28.08
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910199",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 73.4,
+     "dog_limit_cents": 18,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910199-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910199",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 71.92,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 36\u00a2",
+      "Regular TEK favorite entry 73.4\u00a2"
+     ]
+    },
+    {
+     "id": "401910199-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910199",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 28.08,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 26\u00a2",
+      "Regular TEK dog limit 18\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910200",
+   "league": "nba",
+   "tip_utc": "2026-12-27T23:00:00Z",
+   "matchup": "UTAH @ SAC",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "23",
+    "abbreviation": "SAC",
+    "displayName": "Sacramento Kings",
+    "name": "Kings",
+    "location": "Sacramento",
+    "color": "#5a2d81",
+    "alt_color": "#6a7a82",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+   },
+   "away": {
+    "id": "26",
+    "abbreviation": "UTAH",
+    "displayName": "Utah Jazz",
+    "name": "Jazz",
+    "location": "Utah",
+    "color": "#4e008e",
+    "alt_color": "#79a3dc",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910200",
+     "L_A": 35,
+     "L_B": 33,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.1124,
+     "locked_profit": 91.2,
+     "shares": 285,
+     "pred_p_both": 0.5,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 44.93,
+     "pregame_away_cents": 55.07
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910200",
+     "book": "polymarket_us",
+     "fav_side": "away",
+     "fav_entry_cents": 54.6,
+     "dog_limit_cents": 37,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910200-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910200",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 44.93,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 35\u00a2",
+      "Regular TEK dog limit 37\u00a2"
+     ]
+    },
+    {
+     "id": "401910200-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910200",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 55.07,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 33\u00a2",
+      "Regular TEK favorite entry 54.6\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910201",
+   "league": "nba",
+   "tip_utc": "2026-12-28T00:00:00Z",
+   "matchup": "POR @ DET",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "8",
+    "abbreviation": "DET",
+    "displayName": "Detroit Pistons",
+    "name": "Pistons",
+    "location": "Detroit",
+    "color": "#1d428a",
+    "alt_color": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   },
+   "away": {
+    "id": "22",
+    "abbreviation": "POR",
+    "displayName": "Portland Trail Blazers",
+    "name": "Trail Blazers",
+    "location": "Portland",
+    "color": "#e03a3e",
+    "alt_color": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910201",
+     "L_A": 31,
+     "L_B": 20,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.4935,
+     "locked_profit": 157.78,
+     "shares": 322,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 57.73,
+     "pregame_away_cents": 42.27
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910201",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 56.7,
+     "dog_limit_cents": 35,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910201-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910201",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 57.73,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 31\u00a2",
+      "Regular TEK favorite entry 56.7\u00a2"
+     ]
+    },
+    {
+     "id": "401910201-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910201",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 42.27,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 20\u00a2",
+      "Regular TEK dog limit 35\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910202",
+   "league": "nba",
+   "tip_utc": "2026-12-28T00:00:00Z",
+   "matchup": "ATL @ SA",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "24",
+    "abbreviation": "SA",
+    "displayName": "San Antonio Spurs",
+    "name": "Spurs",
+    "location": "San Antonio",
+    "color": "#000000",
+    "alt_color": "#c4ced4",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+   },
+   "away": {
+    "id": "1",
+    "abbreviation": "ATL",
+    "displayName": "Atlanta Hawks",
+    "name": "Hawks",
+    "location": "Atlanta",
+    "color": "#c8102e",
+    "alt_color": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910202",
+     "L_A": 46,
+     "L_B": 20,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.0926,
+     "locked_profit": 73.78,
+     "shares": 217,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 66.66,
+     "pregame_away_cents": 33.34
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910202",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 67.3,
+     "dog_limit_cents": 24,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910202-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910202",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 66.66,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 46\u00a2",
+      "Regular TEK favorite entry 67.3\u00a2"
+     ]
+    },
+    {
+     "id": "401910202-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910202",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 33.34,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 20\u00a2",
+      "Regular TEK dog limit 24\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910203",
+   "league": "nba",
+   "tip_utc": "2026-12-28T01:00:00Z",
+   "matchup": "IND @ DEN",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "7",
+    "abbreviation": "DEN",
+    "displayName": "Denver Nuggets",
+    "name": "Nuggets",
+    "location": "Denver",
+    "color": "#0e2240",
+    "alt_color": "#fec524",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   },
+   "away": {
+    "id": "11",
+    "abbreviation": "IND",
+    "displayName": "Indiana Pacers",
+    "name": "Pacers",
+    "location": "Indiana",
+    "color": "#0c2340",
+    "alt_color": "#ffd520",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910203",
+     "L_A": 49,
+     "L_B": 18,
+     "book_A": "kalshi",
+     "book_B": "kalshi",
+     "ev_roi": 0.0639,
+     "locked_profit": 65.24,
+     "shares": 202,
+     "pred_p_both": 0.46,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 77.01,
+     "pregame_away_cents": 22.99
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910203",
+     "book": "kalshi",
+     "fav_side": "home",
+     "fav_entry_cents": 79.0,
+     "dog_limit_cents": 13,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910203-home-kalshi",
+     "model": "tek-nba",
+     "game_id": "401910203",
+     "type": "moneyline",
+     "side": "home",
+     "book": "kalshi",
+     "book_label": "Kalshi",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 77.01,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 49\u00a2",
+      "Regular TEK favorite entry 79.0\u00a2"
+     ]
+    },
+    {
+     "id": "401910203-away-kalshi",
+     "model": "tek-nba",
+     "game_id": "401910203",
+     "type": "moneyline",
+     "side": "away",
+     "book": "kalshi",
+     "book_label": "Kalshi",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 22.99,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 18\u00a2",
+      "Regular TEK dog limit 13\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910204",
+   "league": "nba",
+   "tip_utc": "2026-12-28T01:30:00Z",
+   "matchup": "MIN @ GS",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "9",
+    "abbreviation": "GS",
+    "displayName": "Golden State Warriors",
+    "name": "Warriors",
+    "location": "Golden State",
+    "color": "#fdb927",
+    "alt_color": "#1d428a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   },
+   "away": {
+    "id": "16",
+    "abbreviation": "MIN",
+    "displayName": "Minnesota Timberwolves",
+    "name": "Timberwolves",
+    "location": "Minnesota",
+    "color": "#266092",
+    "alt_color": "#79bc43",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910204",
+     "L_A": 35,
+     "L_B": 28,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.1625,
+     "locked_profit": 105.45,
+     "shares": 285,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 47.05,
+     "pregame_away_cents": 52.95
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910204",
+     "book": "polymarket_us",
+     "fav_side": "away",
+     "fav_entry_cents": 52.2,
+     "dog_limit_cents": 39,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910204-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910204",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 47.05,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 35\u00a2",
+      "Regular TEK dog limit 39\u00a2"
+     ]
+    },
+    {
+     "id": "401910204-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910204",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 52.95,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 28\u00a2",
+      "Regular TEK favorite entry 52.2\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910205",
+   "league": "nba",
+   "tip_utc": "2026-12-28T02:00:00Z",
+   "matchup": "PHI @ LAC",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "12",
+    "abbreviation": "LAC",
+    "displayName": "LA Clippers",
+    "name": "Clippers",
+    "location": "LA",
+    "color": "#12173f",
+    "alt_color": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   },
+   "away": {
+    "id": "20",
+    "abbreviation": "PHI",
+    "displayName": "Philadelphia 76ers",
+    "name": "76ers",
+    "location": "Philadelphia",
+    "color": "#1d428a",
+    "alt_color": "#e01234",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910205",
+     "L_A": 24,
+     "L_B": 39,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.2084,
+     "locked_profit": 94.72,
+     "shares": 256,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 25.35,
+     "pregame_away_cents": 74.65
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910205",
+     "book": "polymarket_us",
+     "fav_side": "away",
+     "fav_entry_cents": 75.9,
+     "dog_limit_cents": 16,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910205-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910205",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 25.35,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 24\u00a2",
+      "Regular TEK dog limit 16\u00a2"
+     ]
+    },
+    {
+     "id": "401910205-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910205",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 74.65,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 39\u00a2",
+      "Regular TEK favorite entry 75.9\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  },
+  {
+   "game_id": "401910206",
+   "league": "nba",
+   "tip_utc": "2026-12-28T02:00:00Z",
+   "matchup": "MEM @ LAL",
+   "state": "post",
+   "status_detail": "Final",
+   "home": {
+    "id": "13",
+    "abbreviation": "LAL",
+    "displayName": "Los Angeles Lakers",
+    "name": "Lakers",
+    "location": "Los Angeles",
+    "color": "#552583",
+    "alt_color": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+   },
+   "away": {
+    "id": "29",
+    "abbreviation": "MEM",
+    "displayName": "Memphis Grizzlies",
+    "name": "Grizzlies",
+    "location": "Memphis",
+    "color": "#5d76a9",
+    "alt_color": "#12173f",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+   },
+   "picks": [
+    {
+     "kind": "tek_pro",
+     "trade_id": "tek-401910206",
+     "L_A": 29,
+     "L_B": 31,
+     "book_A": "polymarket_us",
+     "book_B": "polymarket_us",
+     "ev_roi": 0.2796,
+     "locked_profit": 128.8,
+     "shares": 322,
+     "pred_p_both": 0.45,
+     "locked_at": "2026-12-27T07:51:39Z",
+     "pregame_home_cents": 54.47,
+     "pregame_away_cents": 45.53
+    },
+    {
+     "kind": "regular_tek",
+     "trade_id": "reg-401910206",
+     "book": "polymarket_us",
+     "fav_side": "home",
+     "fav_entry_cents": 55.5,
+     "dog_limit_cents": 36,
+     "locked_at": "2026-12-27T07:51:39Z"
+    }
+   ],
+   "markets": [
+    {
+     "id": "401910206-home-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910206",
+     "type": "moneyline",
+     "side": "home",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 54.47,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg A: limit 29\u00a2",
+      "Regular TEK favorite entry 55.5\u00a2"
+     ]
+    },
+    {
+     "id": "401910206-away-polymarket_us",
+     "model": "tek-nba",
+     "game_id": "401910206",
+     "type": "moneyline",
+     "side": "away",
+     "book": "polymarket_us",
+     "book_label": "Polymarket US",
+     "ask_cents": null,
+     "bid_cents": null,
+     "price_utc": null,
+     "source": null,
+     "taker_fee_cents_per_share": null,
+     "fair_cents": 45.53,
+     "edge_cents": null,
+     "why": [
+      "TEK PRO leg B: limit 31\u00a2",
+      "Regular TEK dog limit 36\u00a2"
+     ]
+    }
+   ],
+   "priced_this_run": false
+  }
+ ]
+}
