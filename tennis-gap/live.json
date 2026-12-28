@@ -1,0 +1,66 @@
+{
+ "schema": "tennis-gap/live v1",
+ "generated_at": "2026-12-28T04:57:21Z",
+ "run_started_at": "2026-12-28T04:57:09Z",
+ "paper_only": true,
+ "method": {
+  "fair": "Pinnacle no-vig, proportional (multiplicative): p_i = (1/d_i)/sum(1/d_j)",
+  "fees": {
+   "kalshi": "taker ceil(0.07*C*P*(1-P)) to $0.01 per order",
+   "polymarket_us": "taker 0.11*P*(1-P) per contract (TEK engine tekpro/fees.py)"
+  },
+  "effective_cost": "P + fee/C, C = min(size at best ask, 100)",
+  "gap": "pinnacle_fair - effective_cost",
+  "flag_threshold": 0.02
+ },
+ "sources": {
+  "pinnacle": {
+   "ok": true,
+   "calls": 3,
+   "errors": []
+  },
+  "kalshi": {
+   "ok": true,
+   "calls": 14,
+   "errors": []
+  },
+  "polymarket_us": {
+   "ok": true,
+   "calls": 13,
+   "errors": []
+  }
+ },
+ "counts": {
+  "pinnacle_singles_with_ml": 12,
+  "kalshi_open_match_events": 23,
+  "polymarket_us_open_match_markets": 265,
+  "matched_matches": 0,
+  "matched_kalshi": 0,
+  "matched_polymarket_us": 0,
+  "matched_both": 0,
+  "pre_match_quoted": 0
+ },
+ "flags_this_run": [],
+ "flags_now": [],
+ "top_gaps": [],
+ "matches": [],
+ "skipped_ambiguous": [],
+ "progress": {
+  "target": 300,
+  "bets_logged": 0,
+  "with_clv": 0,
+  "avg_clv_pts": null,
+  "pct_positive_clv": null,
+  "settled": 0,
+  "wins": 0,
+  "losses": 0,
+  "paper_pnl_units": 0.0
+ },
+ "runs": [
+  {
+   "start": "2026-12-28T04:57:09Z",
+   "end": "2026-12-28T04:57:21Z",
+   "event": "workflow_dispatch"
+  }
+ ]
+}
