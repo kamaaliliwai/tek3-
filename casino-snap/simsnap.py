@@ -160,7 +160,7 @@ def main():
     want = {}
     for g in board.get("games", []):
         lg = g.get("league")
-        if lg not in E.LEAGUES or g.get("state") != "pre":
+        if lg not in E.LEAGUES or g.get("state") not in ("pre", "in"):
             continue
         if lg != "nhl" and str(g.get("game_id")) in in_feed:
             continue
