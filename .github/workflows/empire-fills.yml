@@ -1,0 +1,32 @@
+name: empire-fills
+# Closed-app limit-order fill check for the Empire Bankroll app (free: public repo).
+# Holds no positions or numbers: the waiting sides come from a state topic whose name is a repo secret,
+# and the script prints nothing about them.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Send one TEST push and stop'
+        type: boolean
+        default: false
+concurrency:
+  group: empire-fills
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: empire_fills
+      - name: check waiting limit sides
+        env:
+          EMPIRE_NTFY_TOPIC: ${{ secrets.EMPIRE_NTFY_TOPIC }}
+          EMPIRE_STATE_TOPIC: ${{ secrets.EMPIRE_STATE_TOPIC }}
+          EMPIRE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && '1' || '0' }}
+        run: python3 empire_fills/empire_fills.py
