@@ -1,7 +1,7 @@
 {
  "schema": "tennis-gap/live v1",
- "generated_at": "2026-12-28T05:01:31Z",
- "run_started_at": "2026-12-28T05:01:21Z",
+ "generated_at": "2026-12-28T06:00:14Z",
+ "run_started_at": "2026-12-28T06:00:02Z",
  "paper_only": true,
  "method": {
   "fair": "Pinnacle no-vig, proportional (multiplicative): p_i = (1/d_i)/sum(1/d_j)",
@@ -32,8 +32,8 @@
  },
  "counts": {
   "pinnacle_singles_with_ml": 12,
-  "kalshi_open_match_events": 22,
-  "polymarket_us_open_match_markets": 264,
+  "kalshi_open_match_events": 19,
+  "polymarket_us_open_match_markets": 259,
   "matched_matches": 0,
   "matched_kalshi": 0,
   "matched_polymarket_us": 0,
@@ -66,6 +66,11 @@
    "start": "2026-12-28T05:01:21Z",
    "end": "2026-12-28T05:01:31Z",
    "event": "workflow_dispatch"
+  },
+  {
+   "start": "2026-12-28T06:00:02Z",
+   "end": "2026-12-28T06:00:14Z",
+   "event": "schedule"
   }
  ]
 }
