@@ -2,19 +2,20 @@
 # NFL Madden, CFB EA College Football, NHL EA NHL: fetched from ea.com (public, no login).
 # NBA 2K27: 2kratings.com answers scripts with a captcha, so ratings/nba-2k27-source.jsonl (browser read) is only re-joined, not refreshed.
 # CBB: no current game -> no ratings. Cron is UTC: Tuesday 13:40 UTC = Tuesday 3:40 AM HST.
-# Also (merged here to save minutes): library book "Recency Model (athena_huo)", NFL only. casino-snap/recency_nfl.py reads
-# nflverse (games.csv + stats_team_week + stats_player_week, free/public) and writes recency/nfl.json. Runs on every trigger,
+# Also (merged here to save minutes): library book "athena_huo Model" (NFL + NBA). casino-snap/recency_nfl.py reads nflverse
+# (games.csv + stats_team_week + stats_player_week, free/public) -> recency/nfl.json; casino-snap/recency_nba.py reads ESPN NBA
+# scoreboards (free/public) -> recency/nba.json. Runs on every trigger,
 # plus a daily recency-only cron 13:50 UTC = 3:50 AM HST (after nflverse's nightly stats update). Writes ONLY ratings/ and recency/.
 name: tek-ratings
 
 on:
   schedule:
     - cron: "40 13 * * 2"
-    - cron: "50 13 * * *"   # recency model only (daily)
+    - cron: "50 13 * * *"   # athena_huo Model only (daily)
   workflow_dispatch:
     inputs:
       recency_only:
-        description: "Run only the NFL recency model (skip the ratings pull)"
+        description: "Run only the athena_huo Model (NFL + NBA; skip the ratings pull)"
         type: boolean
         default: false
 
@@ -37,15 +38,19 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install
-        run: pip install -q "requests>=2.31"
+        run: pip install -q "requests>=2.31" numpy
       - name: Pull ratings + join to ESPN rosters
         if: github.event.schedule != '50 13 * * *' && inputs.recency_only != true
         run: python casino-snap/ratings.py --out ratings --sports nfl,cfb,nhl,nba,cbb
-      - name: Recency model (NFL, nflverse)
+      - name: athena_huo Model NFL (nflverse)
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python casino-snap/recency_nfl.py --out recency
+      - name: athena_huo Model NBA (ESPN scoreboards)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python casino-snap/recency_nba.py --out recency
       - name: Commit ratings/ + recency/ (pull --rebase before every push)
         run: |
           git config user.name "tekpro-bot"

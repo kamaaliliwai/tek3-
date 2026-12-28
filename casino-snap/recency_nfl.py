@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""TEK CASINO library book "Recency Model (athena_huo)", NFL only.
+"""TEK CASINO library book "athena_huo Model", NFL part (team recency model + player model).
 
 Method from the @athena_huo Instagram reel (Dec 2026, https://www.instagram.com/reel/DhgI49YRiYh/):
 every game of the season is kept, newer games weigh more, older games less (never dropped), for scoring,
-defense, passing and running. Outputs: win %, projected score, lead rusher's yards.
+defense, passing and running. Outputs: win %, projected score; the player reel (https://www.instagram.com/reel/DhdlPb9RXUR/) adds player
+opportunity -> per-opportunity -> 20,000-run sim projections.
 The reel gives no decay rate and no other features, so the only parameter (half-life) is UNTUNED (see HALF_LIFE_GAMES).
 
 Data (free, public; nflverse, CC-BY 4.0):
@@ -14,11 +15,15 @@ Writes ONLY <out>/nfl.json. No odds are invented: games.csv moneylines are used 
 """
 import argparse, csv, io, json, math, os, sys, datetime as dt
 import requests
+import numpy as np
 
 _t = dt.date.today()
 SEASON_DEFAULT = _t.year if _t.month >= 3 else _t.year - 1  # NFL season label = the year it starts (Sep); Jan-Feb belong to the previous one
 HALF_LIFE_GAMES = 4  # UNTUNED (not given by source): a game 4 team-games back counts half as much as the latest one
 MIN_SIGMA_N = 32     # walk-forward win-% spread needs at least this many earlier residuals (labeled constant)
+N_SIMS = 20000       # from the player reel: "simulates the game 20,000 times"; projection = the average
+SIM_SEED = 20261228  # fixed seed so a rerun on the same data gives the same numbers
+TOP_REC, TOP_RB = 3, 2  # labeled, untuned: players shown per team = 3 WR/TE by projected targets + 2 RB by projected carries
 GAMES_URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
 GAMES_API = "https://api.github.com/repos/nflverse/nfldata/commits?path=data/games.csv&per_page=1"
 REL_API = "https://api.github.com/repos/nflverse/nflverse-data/releases/tags/{tag}"
@@ -108,12 +113,13 @@ def build(season, out_dir):
             "pass_net": None if py is None or sy is None else py + sy,  # sack_yards_lost is stored negative
             "carries": car, "rush": ry}
     # player rushing per game
-    prush = {}
+    pstat = {}
     for p in player_rows:
-        c = num(p.get("carries"))
-        if not c:
+        c, tg = num(p.get("carries")) or 0.0, num(p.get("targets")) or 0.0
+        if not c and not tg:
             continue
-        prush.setdefault((p["game_id"], p["team"]), []).append({"id": p["player_id"], "name": p.get("player_display_name") or p.get("player_name"), "pos": p.get("position"), "yds": num(p.get("rushing_yards")) or 0.0, "car": c})
+        pstat.setdefault((p["game_id"], p["team"]), []).append({"id": p["player_id"], "name": p.get("player_display_name") or p.get("player_name"), "pos": p.get("position"),
+            "car": c, "ryd": num(p.get("rushing_yards")) or 0.0, "tgt": tg, "rec": num(p.get("receptions")) or 0.0, "cyd": num(p.get("receiving_yards")) or 0.0})
 
     def kick(g):
         d, t = g.get("gameday") or "", g.get("gametime") or "00:00"
@@ -198,27 +204,70 @@ def build(season, out_dir):
         "score_mae_pts_per_team": r(sum(b["pts_err"] for b in bt) / (2 * len(bt)), 2) if bt else None,
     }
 
-    def lead_rusher(team, before):
+    def players(team, before):
+        """Step 1 (count model) + step 2 (per-opportunity model) inputs for one team, recency-weighted over the games each
+        player played. Candidates = players with an opportunity in the team's latest game (no injury news is used)."""
         L = [x for x in logs.get(team, []) if x["k"] < before][::-1]
-        if not L or not prush:
-            return None
-        last = prush.get((L[0]["gid"], team))
-        if not last:
-            return None
-        best = None
-        for pl in last:  # candidates: players who carried the ball in the team's latest game
-            num_ = den = 0.0
-            n = 0
+        if not L or not pstat or (L[0]["gid"], team) not in pstat:
+            return []
+        out = []
+        for pl in pstat[(L[0]["gid"], team)]:
+            pos = pl["pos"] or ""
+            kind = "rec" if pos in ("WR", "TE") and pl["tgt"] > 0 else "rush" if pos in ("RB", "FB") and pl["car"] > 0 else None
+            if not kind:
+                continue
+            sw = so = sa = sb = 0.0; n = 0
             for i, x in enumerate(L):
-                for q in prush.get((x["gid"], team), []):
-                    if q["id"] == pl["id"]:
-                        wi = 0.5 ** (i / HALF_LIFE_GAMES)
-                        num_ += wi * q["yds"]; den += wi; n += 1
-            if den and (best is None or num_ / den > best["rush_yds"]):
-                best = {"player": pl["name"], "pos": pl["pos"], "rush_yds": num_ / den, "games": n}
-        if best:
-            best["rush_yds"] = r(best["rush_yds"], 1)
-        return best
+                for q in pstat.get((x["gid"], team), []):
+                    if q["id"] != pl["id"]:
+                        continue
+                    wi = 0.5 ** (i / HALF_LIFE_GAMES); n += 1; sw += wi
+                    if kind == "rec":
+                        so += wi * q["tgt"]; sa += wi * q["rec"]; sb += wi * q["cyd"]
+                    else:
+                        so += wi * q["car"]; sb += wi * q["ryd"]
+            if not sw or not so:
+                continue
+            lam = so / sw
+            if kind == "rec":
+                cr = sa / so; ypc = sb / sa if sa else 0.0
+                out.append({"player": pl["name"], "pos": pos, "kind": "rec", "games": n, "opp_mean": lam, "catch_rate": cr, "yds_per": ypc})
+            else:
+                out.append({"player": pl["name"], "pos": pos, "kind": "rush", "games": n, "opp_mean": lam, "catch_rate": None, "yds_per": so and sb / so})
+        rec = sorted([x for x in out if x["kind"] == "rec"], key=lambda x: -x["opp_mean"])[:TOP_REC]
+        rb = sorted([x for x in out if x["kind"] == "rush"], key=lambda x: -x["opp_mean"])[:TOP_RB]
+        return rec + rb
+
+    def hist(team, before, key):
+        L = [x for x in logs.get(team, []) if x["k"] < before][::-1]
+        w = np.array([0.5 ** (i / HALF_LIFE_GAMES) for i in range(len(L))]); return np.array([x[key] for x in L]), w / w.sum()
+
+    def simulate(home, away, before, rng):
+        """Step 3: the game 20,000 times. Each team's points per run = one real 2026 score drawn with recency weights, half the
+        time from its own points scored and half the time from the opponent's points allowed (so the mean = the projected
+        points). Opportunities ~ Poisson(recency mean) (count model); catches ~ Binomial(targets, catch rate); yards =
+        catches x yards per catch, or carries x yards per carry. Projection = the average over the runs."""
+        def pts(me, op):
+            a, wa = hist(me, before, "pf"); b, wb = hist(op, before, "pa")
+            pick = rng.random(N_SIMS) < 0.5
+            return np.where(pick, rng.choice(a, N_SIMS, p=wa), rng.choice(b, N_SIMS, p=wb))
+        hs, as_ = pts(home, away), pts(away, home)
+        win = float(np.mean(hs > as_) + 0.5 * np.mean(hs == as_))
+        pairs, cnt = np.unique(np.stack([as_, hs], 1), axis=0, return_counts=True)
+        k = int(np.argmax(cnt)); mode = {"away": int(pairs[k][0]), "home": int(pairs[k][1]), "pct": round(100 * cnt[k] / N_SIMS, 2)}
+        pls = {}
+        for side, t in (("home", home), ("away", away)):
+            pls[side] = []
+            for pl in players(t, before):
+                n = rng.poisson(pl["opp_mean"], N_SIMS)
+                if pl["kind"] == "rec":
+                    c = rng.binomial(n, min(1.0, max(0.0, pl["catch_rate"]))); y = c * pl["yds_per"]
+                    pls[side].append({"player": pl["player"], "pos": pl["pos"], "games": pl["games"], "targets": r(float(n.mean()), 1), "catches": r(float(c.mean()), 1),
+                                      "catch_rate": r(pl["catch_rate"], 3), "yds_per_catch": r(pl["yds_per"], 1), "rec_yds": r(float(y.mean()), 1)})
+                else:
+                    y = n * pl["yds_per"]
+                    pls[side].append({"player": pl["player"], "pos": pl["pos"], "games": pl["games"], "carries": r(float(n.mean()), 1), "yds_per_carry": r(pl["yds_per"], 2), "rush_yds": r(float(y.mean()), 1)})
+        return {"sims": N_SIMS, "home_win_prob": r(win, 4), "most_likely_score": mode, "mean_home": r(float(hs.mean()), 1), "mean_away": r(float(as_.mean()), 1), "players": pls}
 
     upcoming = []
     for g in todo:
@@ -232,7 +281,7 @@ def build(season, out_dir):
             "home_pts": r(p["home_pts"], 1), "away_pts": r(p["away_pts"], 1), "margin": r(p["margin"], 2),
             "home_win_prob": r(phi(p["margin"] / sigma), 4),
             "home_games_used": p["home"]["games"], "away_games_used": p["away"]["games"],
-            "lead_rusher": {"home": lead_rusher(g["home_team"], kick(g)), "away": lead_rusher(g["away_team"], kick(g))}})
+            "sim": simulate(g["home_team"], g["away_team"], kick(g), np.random.default_rng(SIM_SEED))})
 
     teams = {}
     far = "9999"
@@ -242,9 +291,9 @@ def build(season, out_dir):
 
     out = {
         "schema_version": 1, "sport": "nfl", "season": season,
-        "model": "Recency Model (athena_huo)",
-        "credit": "Method from @athena_huo reel, Dec 2026; parameters untuned",
-        "reel_url": "https://www.instagram.com/reel/DhgI49YRiYh/",
+        "model": "athena_huo Model (NFL)",
+        "credit": "Method from @athena_huo reels, Dec 2026; parameters untuned",
+        "reel_url": "https://www.instagram.com/reel/DhgI49YRiYh/", "reel_urls": ["https://www.instagram.com/reel/DhgI49YRiYh/", "https://www.instagram.com/reel/DhdlPb9RXUR/"],
         "status": "SIM (UNPROVEN)",
         "generated_utc": now.isoformat().replace("+00:00", "Z"),
         "sources": sources, "license": "nflverse data CC-BY 4.0 (credit nflverse)",
@@ -257,7 +306,8 @@ def build(season, out_dir):
             "sigma_pts": r(sigma, 2), "sigma_games": len(resid),
             "min_sigma_games": MIN_SIGMA_N,
             "ypp_definitions": "pass yds/play = (passing yards - sack yards) / (attempts + sacks); rush yds/play = rushing yards / carries (includes QB runs); defense = what opponents gained",
-            "lead_rusher_rule": "players who carried in the team's latest game; recency-weighted mean of their 2026 rushing yards in the games they played; highest one. No injury news used.",
+            "player_rule": "Player reel (https://www.instagram.com/reel/DhdlPb9RXUR/): step 1 count model = recency-weighted mean targets (WR/TE) or carries (RB) per game he played, drawn as Poisson; step 2 = recency-weighted catch rate and yards per catch / per carry; step 3 = 20,000 game runs, projection = the average. Players: those with a target/carry in the team's latest game, top 3 WR/TE + top 2 RB (untuned). No injury news used. Poisson and the 50/50 score draw are our choices: the reel names a count model and a 20,000-run sim but gives no distribution.",
+            "sims": N_SIMS, "sim_seed": SIM_SEED,
         },
         "teams": teams, "upcoming": upcoming, "backtest": backtest,
         "completed_games": len(done),
