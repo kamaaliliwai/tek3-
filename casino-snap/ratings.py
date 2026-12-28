@@ -145,8 +145,11 @@ def join(src_rows, teams):
             continue
         matched_src += 1
         out[cand["id"]] = {"n": r["name"], "team": r["team"], "pos": r.get("pos"), "ovr": r.get("ovr"), "a": r.get("a") or {}}
-    tot = sum(len(t["players"]) for t in teams)
-    return out, {"espn_roster_players": tot, "matched": len(out), "rate_pct": round(100.0 * len(out) / tot, 1) if tot else None,
+    ids = set(out)
+    cov = [t for t in teams if any(p["id"] in ids for p in t["players"])]  # ESPN teams the game actually covers (CFB: FBS)
+    tot = sum(len(t["players"]) for t in cov)
+    return out, {"espn_teams": len(teams), "espn_teams_covered": len(cov), "espn_roster_players": tot, "espn_roster_players_all_teams": sum(len(t["players"]) for t in teams),
+                 "matched": len(out), "rate_pct": round(100.0 * len(out) / tot, 1) if tot else None,
                  "source_players": len(src_rows), "source_matched": matched_src,
                  "source_match_pct": round(100.0 * matched_src / len(src_rows), 1) if src_rows else None, "unmatched_source_sample": unmatched[:25]}
 
