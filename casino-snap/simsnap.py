@@ -1,6 +1,6 @@
 """TEK CASINO sim files: makes every game on the casino board watchable in the TEK sim.
 
-Runs in the public repo kamaaliliwai/tek3- (workflow casino-sim.yml). Reads casino/board.json (the casino snapshot) and
+Runs in the public repo kamaaliliwai/tek3- (sim step inside workflow casino-snap.yml, at most hourly). Reads casino/board.json (the casino snapshot) and
 sim/sim-feed.json (the nightly TEK sim feed). For every board game that has NOT started and is NOT already a game file
 in the nightly sim feed (all NHL games; basketball/football games outside the nightly window), it writes one game file
 in the sim feed's game-file format from ESPN's free public endpoints:

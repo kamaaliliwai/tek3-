@@ -1,6 +1,9 @@
 # TEK CASINO price snapshots + closing lines + ESPN finals. Public repo = free Actions minutes.
 # Every game on the app's boards (NBA, CBB, NFL, CFB, NHL from ESPN): DraftKings spread/total/ML via ESPN, Polymarket US +
 # Kalshi ML where the markets exist, closes (last pre-tip snapshot) and ESPN finals. TEK picks from feed.json are tagged.
+# Also builds the casino/sim game files (merged from the old casino-sim.yml): at most once an hour, 6 AM - 9:59 PM HST,
+# and on every manual run. A sim failure never blocks the board commit (casino/sim is restored and a warning logged).
+# Dead man's switch: the last step POSTs to ntfy.sh/$NTFY_TOPIC when the run fails or board.json was not written + pushed.
 # Cron is UTC (HST = UTC-10). GitHub may start scheduled runs late or skip them under load;
 # every run stamps its real time in casino/runs.json and each close carries its own snapshot time.
 # Touches only casino/ (never feed.json, sim/ or tennis-gap/).
@@ -13,6 +16,11 @@ on:
     - cron: "15 9 * * *"         # finals sweep 11:15 PM HST
     - cron: "15 13 * * *"        # finals sweep 3:15 AM HST
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send one TEST push to the ntfy topic (the snapshot still runs normally)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -21,10 +29,13 @@ concurrency:
   group: tek-casino-snap
   cancel-in-progress: false
 
+env:
+  NTFY_TOPIC: tek-casino-lgzsgnnz49   # ntfy.sh topic the owner subscribes to (not a secret)
+
 jobs:
   snap:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,20 +46,80 @@ jobs:
       - name: Install
         run: pip install -q "requests>=2.31"
       - name: Snapshot
+        id: snap
         env:
           CASINO_SCHEDULE: ${{ github.event.schedule }}
         run: |
           mkdir -p casino
           python casino-snap/snap.py --state feed.json --out casino
+      - name: Sim gate (at most hourly, 6 AM - 9:59 PM HST; always on manual runs)
+        id: simgate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, datetime as dt
+          now = dt.datetime.now(dt.timezone.utc)
+          hst_hour = (now - dt.timedelta(hours=10)).hour
+          try:
+              last = dt.datetime.fromisoformat(json.load(open("casino/sim/index.json"))["generated_utc"].replace("Z", "+00:00"))
+              age = (now - last).total_seconds() / 60
+          except Exception:
+              age = 1e9
+          run = os.environ["EVENT"] == "workflow_dispatch" or (6 <= hst_hour <= 21 and age >= 55)
+          print(f"run={'true' if run else 'false'}")
+          print(f"age_min={age:.0f}")
+          PY
+          cat "$GITHUB_OUTPUT"
+      - name: Build casino/sim game files
+        id: sim
+        if: steps.simgate.outputs.run == 'true'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python casino-snap/simsnap.py --board casino/board.json --simfeed sim/sim-feed.json --out casino/sim
+      - name: Restore casino/sim after a sim failure
+        if: steps.sim.outcome == 'failure'
+        run: |
+          echo "::warning::casino sim step failed; casino/sim left as it was, board commit continues"
+          git checkout -- casino/sim 2>/dev/null || true
+          git clean -fdq casino/sim || true
       - name: Commit casino/ (pull --rebase before every push)
+        id: commit
         run: |
           git config user.name "tekpro-bot"
           git config user.email "tekpro-bot@users.noreply.github.com"
           git add casino
+          board_changed=1
+          git diff --cached --quiet -- casino/board.json && board_changed=0
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -q -m "casino snap: $(date -u +%FT%TZ)"
+          msg="casino snap: $(date -u +%FT%TZ)"
+          [ "${{ steps.sim.outcome }}" = "success" ] && msg="casino snap + sim files: $(date -u +%FT%TZ)"
+          git commit -q -m "$msg"
           for i in 1 2 3 4 5; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then
+              [ "$board_changed" = 1 ] && echo "board_committed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             sleep $((i * 3))
           done
           exit 1
+      - name: Alert ntfy (run failed, or board.json write/commit skipped)
+        if: always() && (failure() || cancelled() || steps.commit.outputs.board_committed != 'true' || inputs.test_alert == true)
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TEST: ${{ inputs.test_alert == true }}
+          OUT_SNAP: ${{ steps.snap.outcome }}
+          OUT_COMMIT: ${{ steps.commit.outcome }}
+          BOARD_COMMITTED: ${{ steps.commit.outputs.board_committed }}
+        run: |
+          when=$(TZ=Pacific/Honolulu date '+%a %b %-d %-I:%M %p HST')
+          if [ "$TEST" = "true" ] && [ "$OUT_SNAP" = "success" ] && [ "$BOARD_COMMITTED" = "true" ]; then
+            title="TEST: TEK casino-snap alert"
+            body="Test push from casino-snap ($when). Snapshot ran fine and board.json was committed. $RUN_URL"
+          else
+            title="TEK casino-snap: board.json NOT updated"
+            body="$when: snapshot=${OUT_SNAP:-skipped}, commit=${OUT_COMMIT:-skipped}, board.json pushed=${BOARD_COMMITTED:-no}. $RUN_URL"
+            [ "$TEST" = "true" ] && title="TEST + REAL: $title"
+          fi
+          curl -fsS -m 20 -H "Title: $title" -H "Priority: high" -H "Tags: warning" -d "$body" "https://ntfy.sh/$NTFY_TOPIC" -o /dev/null \
+            || echo "::warning::ntfy post failed"

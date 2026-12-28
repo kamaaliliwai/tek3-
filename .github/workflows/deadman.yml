@@ -1,0 +1,59 @@
+# TEK CASINO dead man's switch. Daily 9:00 AM HST (19:00 UTC; GitHub may start it late).
+# casino-snap runs every 10 min from 6:00 AM to 8:59 PM HST, so the 30 min before this check are all expected snap times.
+# Uses the built-in GITHUB_TOKEN (actions: read) to look for a successful casino-snap run created in the last 30 min;
+# if there is none (or the API can't be read), it POSTs to ntfy.sh/$NTFY_TOPIC. Writes nothing to the repo.
+name: tek-casino-deadman
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # 9:00 AM HST
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send one TEST push to the ntfy topic (the check still runs normally)"
+        type: boolean
+        default: false
+
+permissions:
+  actions: read
+
+concurrency:
+  group: tek-casino-deadman
+  cancel-in-progress: false
+
+env:
+  NTFY_TOPIC: tek-casino-lgzsgnnz49   # same topic as casino-snap.yml (not a secret)
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Look for a successful casino-snap run in the last 30 min
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TEST: ${{ inputs.test_alert == true }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          since=$(date -u -d '30 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          when=$(TZ=Pacific/Honolulu date '+%a %b %-d %-I:%M %p HST')
+          url="https://api.github.com/repos/$REPO/actions/workflows/casino-snap.yml/runs?status=success&created=%3E%3D$since&per_page=20"
+          n=""
+          if resp=$(curl -fsS -m 20 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$url"); then
+            n=$(echo "$resp" | jq -r '.total_count')
+            echo "successful casino-snap runs since $since: $n"
+            echo "$resp" | jq -r '.workflow_runs[] | "\(.id) \(.event) \(.created_at) \(.conclusion)"'
+          else
+            echo "::warning::GitHub API read failed"
+          fi
+          post() { curl -fsS -m 20 -H "Title: $1" -H "Priority: high" -H "Tags: warning" -d "$2" "https://ntfy.sh/$NTFY_TOPIC" -o /dev/null || echo "::warning::ntfy post failed"; }
+          if [ -z "$n" ] || [ "$n" = "null" ]; then
+            post "TEK dead man: could not check casino-snap" "$when: GitHub API read failed, casino-snap status unknown. $RUN_URL"
+          elif [ "$n" -eq 0 ]; then
+            post "TEK dead man: casino-snap silent" "$when: no successful casino-snap run in the last 30 min (expected every 10 min 6 AM-8:59 PM HST). $RUN_URL"
+          elif [ "$TEST" = "true" ]; then
+            post "TEST: TEK dead man alert" "Test push from deadman ($when). casino-snap is healthy: $n successful run(s) in the last 30 min. $RUN_URL"
+          else
+            echo "casino-snap healthy, no alert"
+          fi

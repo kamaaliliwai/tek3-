@@ -9,7 +9,7 @@ name: tek-tennis-gap
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7 * * * *"   # hourly at :07 (was every 10 min)
   workflow_dispatch:
 
 permissions:
