@@ -201,3 +201,119 @@ def public(q):
         return {"home_bid": None, "home_ask": None, "away_bid": None, "away_ask": None,
                 "depth_home": None, "depth_away": None, "source": None, "ts": None}
     return {k: _r(v) for k, v in q.items() if not k.startswith("_")}
+
+
+# ------------------------------------------------------------------ all-sport ML quotes (TEK CASINO board, every game)
+KALSHI_SERIES = {"nba": "KXNBAGAME", "nfl": "KXNFLGAME", "nhl": "KXNHLGAME", "cbb": "KXNCAAMBGAME", "cfb": "KXNCAAFGAME"}
+POLY_TYPE = {"nba": "basketball", "cbb": "basketball", "nfl": "football", "cfb": "football", "nhl": "hockey"}
+
+
+def kalshi_series(series):
+    out, cursor = [], None
+    for _ in range(15):
+        p = {"series_ticker": series, "limit": 200, "status": "open"}
+        if cursor:
+            p["cursor"] = cursor
+        d = _get(f"{KALSHI}/markets", p)
+        if not d:
+            break
+        out += d.get("markets", [])
+        cursor = d.get("cursor")
+        if not cursor:
+            break
+    return out
+
+
+def _names(team):
+    return {_norm(team.get(k)) for k in ("location", "displayName", "name", "shortDisplayName") if team.get(k)} - {""}
+
+
+def _k_is(m, team):
+    ab = KALSHI_ABBR.get(team.get("abbreviation") or "", team.get("abbreviation") or "")
+    if ab and m.get("ticker", "").rsplit("-", 1)[-1] == ab.upper():
+        return True
+    sub = _norm(m.get("yes_sub_title"))
+    return bool(sub) and sub in _names(team)
+
+
+def _dollars(m, k):
+    v = m.get(k + "_dollars")
+    if v not in (None, ""):
+        try:
+            f = float(v) * 100
+            return round(f, 2) if 0 < f < 100 else None
+        except ValueError:
+            return None
+    v = m.get(k)
+    return float(v) if isinstance(v, (int, float)) and 0 < v < 100 else None
+
+
+def kalshi_ml(markets, home, away, tip_utc):
+    """Kalshi game-winner YES asks for home/away from the public markets list (no keys). Exact team match only."""
+    d = dt.datetime.fromisoformat(tip_utc.replace("Z", "+00:00")).astimezone(dt.timezone(dt.timedelta(hours=-5)))
+    code = d.strftime("%y%b%d").upper()
+    ev = {}
+    for m in markets:
+        if code in m.get("event_ticker", ""):
+            ev.setdefault(m["event_ticker"], []).append(m)
+    for et, ms in ev.items():
+        hm = [m for m in ms if _k_is(m, home)]
+        am = [m for m in ms if _k_is(m, away)]
+        if len(hm) == 1 and len(am) == 1 and hm[0] is not am[0]:
+            h, a = hm[0], am[0]
+            return {"home_ask": _dollars(h, "yes_ask"), "home_bid": _dollars(h, "yes_bid"),
+                    "away_ask": _dollars(a, "yes_ask"), "away_bid": _dollars(a, "yes_bid"),
+                    "source": f"kalshi:{h['ticker']} / {a['ticker']} (public markets list)", "ts": iso()}
+    return None
+
+
+def _p_team_is(side, team):
+    t = side.get("team") or {}
+    if (t.get("abbreviation") or "").lower() == (team.get("abbreviation") or "").lower() and t.get("abbreviation"):
+        return True
+    return bool({_norm(t.get(k)) for k in ("name", "alias", "safeName") if t.get(k)} & _names(team))
+
+
+def poly_ml(lg, home, away, tip_utc):
+    """Polymarket US full-game winner book for an ESPN game: slug guess (league-away-home-ETdate), then search."""
+    et = dt.datetime.fromisoformat(tip_utc.replace("Z", "+00:00")).astimezone(dt.timezone(dt.timedelta(hours=-5))).strftime("%Y-%m-%d")
+    want = POLY_TYPE[lg] + "_team_full_game_winner"
+    evs = []
+    for a, h in ((away, home), (home, away)):
+        s = f"{lg}-{(a.get('abbreviation') or '').lower()}-{(h.get('abbreviation') or '').lower()}-{et}"
+        d = _get(f"{POLY}/v1/events/slug/{s}")
+        if d:
+            evs.append((d.get("event") or d))
+            break
+    if not evs:
+        d = _get(f"{POLY}/v1/search", {"query": f"{away.get('name') or ''} {home.get('name') or ''}", "limit": 10})
+        for e in (d or {}).get("events", []):
+            if e.get("slug", "").startswith(lg + "-") and et in e.get("slug", "") and not e.get("closed"):
+                evs.append(e)
+    for e in evs:
+        for m in e.get("markets", []):
+            if m.get("sportsMarketType") != want or m.get("closed"):
+                continue
+            sides = m.get("marketSides", [])
+            long_side = next((s for s in sides if s.get("long")), None)
+            if not long_side:
+                continue
+            if _p_team_is(long_side, home):
+                long_is_home = True
+            elif _p_team_is(long_side, away):
+                long_is_home = False
+            else:
+                continue
+            b = poly_book(m["slug"])
+            if not b:
+                return None
+            bids, offers, _, _ = b
+            lb = max((p for p, q in bids if q > 0), default=None)
+            lo = min((p for p, q in offers if q > 0), default=None)
+            lq = {"bid": lb, "ask": lo}
+            sq = {"bid": 100 - lo if lo is not None else None, "ask": 100 - lb if lb is not None else None}
+            hq, aq = (lq, sq) if long_is_home else (sq, lq)
+            r = lambda v: round(v, 2) if v is not None else None
+            return {"home_ask": r(hq["ask"]), "home_bid": r(hq["bid"]), "away_ask": r(aq["ask"]), "away_bid": r(aq["bid"]),
+                    "source": f"polymarket_us:{m['slug']}", "ts": iso()}
+    return None

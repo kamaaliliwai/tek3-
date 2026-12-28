@@ -1,5 +1,6 @@
 # TEK CASINO price snapshots + closing lines + ESPN finals. Public repo = free Actions minutes.
-# Reads the TEK model's picks from feed.json (published here by the engine), writes casino/*.json.
+# Every game on the app's boards (NBA, CBB, NFL, CFB, NHL from ESPN): DraftKings spread/total/ML via ESPN, Polymarket US +
+# Kalshi ML where the markets exist, closes (last pre-tip snapshot) and ESPN finals. TEK picks from feed.json are tagged.
 # Cron is UTC (HST = UTC-10). GitHub may start scheduled runs late or skip them under load;
 # every run stamps its real time in casino/runs.json and each close carries its own snapshot time.
 # Touches only casino/ (never feed.json, sim/ or tennis-gap/).
@@ -8,7 +9,7 @@ name: tek-casino-snap
 on:
   schedule:
     - cron: "*/10 16-23 * * *"   # every 10 min, 6:00 AM - 1:59 PM HST
-    - cron: "*/10 0-3 * * *"     # every 10 min, 2:00 PM - 5:59 PM HST
+    - cron: "*/10 0-6 * * *"     # every 10 min, 2:00 PM - 8:59 PM HST (evening tips)
     - cron: "15 9 * * *"         # finals sweep 11:15 PM HST
     - cron: "15 13 * * *"        # finals sweep 3:15 AM HST
   workflow_dispatch:
