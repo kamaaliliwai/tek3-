@@ -1,0 +1,52 @@
+# TEK CASINO "Tennis Gap" paper logger. Lives in the public repo kamaaliliwai/tek3- (Actions minutes free).
+# Compares Kalshi + Polymarket US tennis match-winner asks (after taker fees) to Pinnacle no-vig fair,
+# flags gaps >= 2% once per match/player/source, tracks close/CLV/result. PAPER ONLY: no orders.
+# Writes tennis-gap/live.json + tennis-gap/gap-log.json in this repo (branch main) with the built-in GITHUB_TOKEN.
+# No secrets: the Pinnacle guest key is read at run time from Pinnacle's public site config and never stored.
+# Cron is UTC; GitHub may start scheduled runs late or skip them under load,
+# so every run stamps its real start/end time in live.json "runs".
+name: tek-tennis-gap
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tek-tennis-gap
+  cancel-in-progress: false
+
+jobs:
+  gap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tennis_gap
+            tennis-gap
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -q "requests>=2.31"
+      - name: Snapshot + commit tennis-gap/
+        run: |
+          mkdir -p tennis-gap
+          python tennis_gap/gap.py --out tennis-gap
+          git config user.name "tekpro-bot"
+          git config user.email "tekpro-bot@users.noreply.github.com"
+          git add -A tennis-gap
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "tennis gap: $(date -u +%FT%TZ)"
+          for i in 1 2 3 4; do
+            git push -q origin HEAD:main && exit 0
+            # another workflow pushed: rebase our tennis-gap/ commit on top and retry
+            git pull -q --rebase origin main || { git rebase --abort || true; git reset -q --hard origin/main; mkdir -p tennis-gap; python tennis_gap/gap.py --out tennis-gap; git add -A tennis-gap; git commit -q -m "tennis gap: $(date -u +%FT%TZ)" || true; }
+            sleep 4
+          done
+          exit 1
