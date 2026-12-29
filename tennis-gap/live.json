@@ -1,7 +1,7 @@
 {
  "schema": "tennis-gap/live v1",
- "generated_at": "2026-12-29T05:48:45Z",
- "run_started_at": "2026-12-29T05:48:32Z",
+ "generated_at": "2026-12-29T07:16:22Z",
+ "run_started_at": "2026-12-29T07:16:05Z",
  "paper_only": true,
  "method": {
   "fair": "Pinnacle no-vig, proportional (multiplicative): p_i = (1/d_i)/sum(1/d_j)",
@@ -21,561 +21,255 @@
   },
   "kalshi": {
    "ok": true,
-   "calls": 36,
+   "calls": 30,
    "errors": []
   },
   "polymarket_us": {
    "ok": true,
-   "calls": 23,
+   "calls": 31,
    "errors": []
   }
  },
  "counts": {
-  "pinnacle_singles_with_ml": 41,
-  "kalshi_open_match_events": 42,
-  "polymarket_us_open_match_markets": 273,
-  "matched_matches": 11,
-  "matched_kalshi": 11,
-  "matched_polymarket_us": 11,
-  "matched_both": 11,
-  "pre_match_quoted": 11
+  "pinnacle_singles_with_ml": 38,
+  "kalshi_open_match_events": 39,
+  "polymarket_us_open_match_markets": 278,
+  "matched_matches": 19,
+  "matched_kalshi": 8,
+  "matched_polymarket_us": 19,
+  "matched_both": 8,
+  "pre_match_quoted": 19
  },
  "flags_this_run": [],
  "flags_now": [],
  "top_gaps": [
   {
+   "source": "polymarket_us",
+   "player": "Sulaiman Syed",
+   "time": "2026-12-29T07:16:18Z",
+   "pinnacle_fair": 0.11343,
+   "pinnacle_american": 746,
+   "price": 0.1,
+   "size": 503.05,
+   "contract": "aec-itfme-gabbos-sulsye-2026-12-29 SHORT",
+   "paper_contracts": 100,
+   "fee_total": 0.99,
+   "effective_cost": 0.1099,
+   "gap": 0.00353,
+   "idx_p": 1
+  },
+  {
    "source": "kalshi",
    "player": "Meriem Ben Ezzedine",
-   "time": "2026-12-29T05:48:44Z",
-   "pinnacle_fair": 0.09177,
-   "pinnacle_american": 942,
+   "time": "2026-12-29T07:16:20Z",
+   "pinnacle_fair": 0.08812,
+   "pinnacle_american": 993,
    "price": 0.08,
-   "size": 543.0,
+   "size": 1792.96,
    "contract": "KXITFWMATCH-26DEC29BENTIA-BEN YES",
    "paper_contracts": 100,
    "fee_total": 0.52,
    "effective_cost": 0.0852,
-   "gap": 0.00657,
-   "idx_k": 1
-  },
-  {
-   "source": "kalshi",
-   "player": "Lamiss Houas",
-   "time": "2026-12-29T05:48:45Z",
-   "pinnacle_fair": 0.07996,
-   "pinnacle_american": 1099,
-   "price": 0.07,
-   "size": 1045.0,
-   "contract": "KXITFWMATCH-26DEC29HOUMAN-HOU YES",
-   "paper_contracts": 100,
-   "fee_total": 0.46,
-   "effective_cost": 0.0746,
-   "gap": 0.00536,
+   "gap": 0.00292,
    "idx_k": 1
   },
   {
    "source": "polymarket_us",
    "player": "Meriem Ben Ezzedine",
-   "time": "2026-12-29T05:48:44Z",
-   "pinnacle_fair": 0.09177,
-   "pinnacle_american": 942,
+   "time": "2026-12-29T07:16:20Z",
+   "pinnacle_fair": 0.08812,
+   "pinnacle_american": 993,
    "price": 0.08,
-   "size": 868.47,
+   "size": 1223.53,
    "contract": "aec-itfwo-merezz-tiajia-2026-12-29 LONG",
    "paper_contracts": 100,
    "fee_total": 0.8096,
    "effective_cost": 0.0881,
-   "gap": 0.00367,
-   "idx_p": 0
-  },
-  {
-   "source": "polymarket_us",
-   "player": "Lamiss Houas",
-   "time": "2026-12-29T05:48:45Z",
-   "pinnacle_fair": 0.07996,
-   "pinnacle_american": 1099,
-   "price": 0.07,
-   "size": 778.01,
-   "contract": "aec-itfwo-lamhou-katman-2026-12-29 LONG",
-   "paper_contracts": 100,
-   "fee_total": 0.7161,
-   "effective_cost": 0.07716,
-   "gap": 0.0028,
+   "gap": 2e-05,
    "idx_p": 0
   },
   {
    "source": "kalshi",
+   "player": "Lamiss Houas",
+   "time": "2026-12-29T07:16:20Z",
+   "pinnacle_fair": 0.07158,
+   "pinnacle_american": 1250,
+   "price": 0.07,
+   "size": 2567.46,
+   "contract": "KXITFWMATCH-26DEC29HOUMAN-HOU YES",
+   "paper_contracts": 100,
+   "fee_total": 0.46,
+   "effective_cost": 0.0746,
+   "gap": -0.00302,
+   "idx_k": 1
+  },
+  {
+   "source": "kalshi",
    "player": "Sulaiman Syed",
-   "time": "2026-12-29T05:48:43Z",
-   "pinnacle_fair": 0.11697,
-   "pinnacle_american": 714,
+   "time": "2026-12-29T07:16:18Z",
+   "pinnacle_fair": 0.11343,
+   "pinnacle_american": 746,
    "price": 0.11,
-   "size": 653.0,
+   "size": 2157.26,
    "contract": "KXITFMATCH-26DEC29BOSSYE-SYE YES",
    "paper_contracts": 100,
    "fee_total": 0.69,
    "effective_cost": 0.1169,
-   "gap": 7e-05,
+   "gap": -0.00347,
    "idx_k": 0
   },
   {
-   "source": "kalshi",
-   "player": "Anna Brunet Brady",
-   "time": "2026-12-29T05:48:42Z",
-   "pinnacle_fair": 0.08425,
-   "pinnacle_american": 1044,
-   "price": 0.08,
-   "size": 2225.45,
-   "contract": "KXITFWMATCH-26DEC29KUMBRU-BRU YES",
-   "paper_contracts": 100,
-   "fee_total": 0.52,
-   "effective_cost": 0.0852,
-   "gap": -0.00095,
-   "idx_k": 1
-  },
-  {
-   "source": "kalshi",
-   "player": "Michika Ozeki",
-   "time": "2026-12-29T05:48:41Z",
-   "pinnacle_fair": 0.13602,
-   "pinnacle_american": 604,
-   "price": 0.13,
-   "size": 3653.08,
-   "contract": "KXITFWMATCH-26DEC29OZEPAW-OZE YES",
-   "paper_contracts": 100,
-   "fee_total": 0.8,
-   "effective_cost": 0.138,
-   "gap": -0.00198,
-   "idx_k": 1
-  },
-  {
    "source": "polymarket_us",
-   "player": "Sulaiman Syed",
-   "time": "2026-12-29T05:48:43Z",
-   "pinnacle_fair": 0.11697,
-   "pinnacle_american": 714,
-   "price": 0.11,
-   "size": 241.66,
-   "contract": "aec-itfme-gabbos-sulsye-2026-12-29 SHORT",
+   "player": "Lamiss Houas",
+   "time": "2026-12-29T07:16:21Z",
+   "pinnacle_fair": 0.07158,
+   "pinnacle_american": 1250,
+   "price": 0.07,
+   "size": 1435.9,
+   "contract": "aec-itfwo-lamhou-katman-2026-12-29 LONG",
    "paper_contracts": 100,
-   "fee_total": 1.0769,
-   "effective_cost": 0.12077,
-   "gap": -0.0038,
-   "idx_p": 1
-  },
-  {
-   "source": "polymarket_us",
-   "player": "Anna Brunet Brady",
-   "time": "2026-12-29T05:48:42Z",
-   "pinnacle_fair": 0.08425,
-   "pinnacle_american": 1044,
-   "price": 0.08,
-   "size": 727.64,
-   "contract": "aec-itfwo-adakum-annbra-2026-12-29 SHORT",
-   "paper_contracts": 100,
-   "fee_total": 0.8096,
-   "effective_cost": 0.0881,
-   "gap": -0.00385,
-   "idx_p": 1
-  },
-  {
-   "source": "polymarket_us",
-   "player": "Michika Ozeki",
-   "time": "2026-12-29T05:48:41Z",
-   "pinnacle_fair": 0.13602,
-   "pinnacle_american": 604,
-   "price": 0.13,
-   "size": 701.09,
-   "contract": "aec-itfwo-micoze-zuzpaw-2026-12-29 LONG",
-   "paper_contracts": 100,
-   "fee_total": 1.2441,
-   "effective_cost": 0.14244,
-   "gap": -0.00642,
+   "fee_total": 0.7161,
+   "effective_cost": 0.07716,
+   "gap": -0.00558,
    "idx_p": 0
   },
   {
    "source": "kalshi",
-   "player": "Bader Idrees",
-   "time": "2026-12-29T05:48:43Z",
-   "pinnacle_fair": 0.22423,
-   "pinnacle_american": 322,
-   "price": 0.22,
-   "size": 57.55,
-   "contract": "KXITFMATCH-26DEC29QABIDR-IDR YES",
-   "paper_contracts": 57.55,
-   "fee_total": 0.7,
-   "effective_cost": 0.23216,
-   "gap": -0.00793,
-   "idx_k": 1
-  },
-  {
-   "source": "kalshi",
-   "player": "Ikumi Yamazaki",
-   "time": "2026-12-29T05:48:41Z",
-   "pinnacle_fair": 0.8855,
-   "pinnacle_american": -1196,
-   "price": 0.89,
-   "size": 984.9,
-   "contract": "KXITFWMATCH-26DEC29NITYAM-YAM YES",
+   "player": "Anna Brunet Brady",
+   "time": "2026-12-29T07:16:17Z",
+   "pinnacle_fair": 0.07953,
+   "pinnacle_american": 1113,
+   "price": 0.08,
+   "size": 2103.79,
+   "contract": "KXITFWMATCH-26DEC29KUMBRU-BRU YES",
    "paper_contracts": 100,
-   "fee_total": 0.69,
-   "effective_cost": 0.8969,
-   "gap": -0.0114,
-   "idx_k": 0
-  },
-  {
-   "source": "kalshi",
-   "player": "Ammar Elamin",
-   "time": "2026-12-29T05:48:44Z",
-   "pinnacle_fair": 0.36396,
-   "pinnacle_american": 160,
-   "price": 0.36,
-   "size": 140.0,
-   "contract": "KXITFMATCH-26DEC29ELAVAN-ELA YES",
-   "paper_contracts": 100,
-   "fee_total": 1.62,
-   "effective_cost": 0.3762,
-   "gap": -0.01224,
-   "idx_k": 1
-  },
-  {
-   "source": "kalshi",
-   "player": "Akanksha Dileep Nitture",
-   "time": "2026-12-29T05:48:41Z",
-   "pinnacle_fair": 0.1145,
-   "pinnacle_american": 738,
-   "price": 0.12,
-   "size": 1049.52,
-   "contract": "KXITFWMATCH-26DEC29NITYAM-YAM NO",
-   "paper_contracts": 100,
-   "fee_total": 0.74,
-   "effective_cost": 0.1274,
-   "gap": -0.0129,
+   "fee_total": 0.52,
+   "effective_cost": 0.0852,
+   "gap": -0.00567,
    "idx_k": 1
   },
   {
    "source": "polymarket_us",
-   "player": "Bader Idrees",
-   "time": "2026-12-29T05:48:43Z",
-   "pinnacle_fair": 0.22423,
-   "pinnacle_american": 322,
-   "price": 0.22,
-   "size": 304.69,
-   "contract": "aec-itfme-essqab-badidr-2026-12-29 SHORT",
+   "player": "Robert Strombachs",
+   "time": "2026-12-29T07:16:21Z",
+   "pinnacle_fair": 0.94026,
+   "pinnacle_american": -4759,
+   "price": 0.94,
+   "size": 0.01,
+   "contract": "aec-itfme-robstr-arjmeh-2026-12-30 LONG",
+   "paper_contracts": 0.01,
+   "fee_total": 6.2e-05,
+   "effective_cost": 0.9462,
+   "gap": -0.00594,
+   "idx_p": 0
+  },
+  {
+   "source": "kalshi",
+   "player": "Ammar Elamin",
+   "time": "2026-12-29T07:16:18Z",
+   "pinnacle_fair": 0.37003,
+   "pinnacle_american": 158,
+   "price": 0.36,
+   "size": 88.62,
+   "contract": "KXITFMATCH-26DEC29ELAVAN-ELA YES",
+   "paper_contracts": 88.62,
+   "fee_total": 1.43,
+   "effective_cost": 0.37614,
+   "gap": -0.00611,
+   "idx_k": 1
+  },
+  {
+   "source": "polymarket_us",
+   "player": "Anna Brunet Brady",
+   "time": "2026-12-29T07:16:17Z",
+   "pinnacle_fair": 0.07953,
+   "pinnacle_american": 1113,
+   "price": 0.08,
+   "size": 1418.3,
+   "contract": "aec-itfwo-adakum-annbra-2026-12-29 SHORT",
    "paper_contracts": 100,
-   "fee_total": 1.8876,
-   "effective_cost": 0.23888,
-   "gap": -0.01465,
+   "fee_total": 0.8096,
+   "effective_cost": 0.0881,
+   "gap": -0.00857,
    "idx_p": 1
+  },
+  {
+   "source": "kalshi",
+   "player": "Bader Idrees",
+   "time": "2026-12-29T07:16:19Z",
+   "pinnacle_fair": 0.22189,
+   "pinnacle_american": 330,
+   "price": 0.22,
+   "size": 105.9,
+   "contract": "KXITFMATCH-26DEC29QABIDR-IDR YES",
+   "paper_contracts": 100,
+   "fee_total": 1.21,
+   "effective_cost": 0.2321,
+   "gap": -0.01021,
+   "idx_k": 1
+  },
+  {
+   "source": "kalshi",
+   "player": "Ada Kumru",
+   "time": "2026-12-29T07:16:17Z",
+   "pinnacle_fair": 0.92047,
+   "pinnacle_american": -2080,
+   "price": 0.93,
+   "size": 1525.57,
+   "contract": "KXITFWMATCH-26DEC29KUMBRU-KUM YES",
+   "paper_contracts": 100,
+   "fee_total": 0.46,
+   "effective_cost": 0.9346,
+   "gap": -0.01413,
+   "idx_k": 0
+  },
+  {
+   "source": "polymarket_us",
+   "player": "Ammar Elamin",
+   "time": "2026-12-29T07:16:18Z",
+   "pinnacle_fair": 0.37003,
+   "pinnacle_american": 158,
+   "price": 0.36,
+   "size": 207.94,
+   "contract": "aec-itfme-ammela-kriwyk-2026-12-29 LONG",
+   "paper_contracts": 100,
+   "fee_total": 2.5344,
+   "effective_cost": 0.38534,
+   "gap": -0.01531,
+   "idx_p": 0
+  },
+  {
+   "source": "kalshi",
+   "player": "Katerina Mandelikova",
+   "time": "2026-12-29T07:16:20Z",
+   "pinnacle_fair": 0.92842,
+   "pinnacle_american": -2448,
+   "price": 0.94,
+   "size": 1929.85,
+   "contract": "KXITFWMATCH-26DEC29HOUMAN-MAN YES",
+   "paper_contracts": 100,
+   "fee_total": 0.4,
+   "effective_cost": 0.944,
+   "gap": -0.01558,
+   "idx_k": 0
+  },
+  {
+   "source": "kalshi",
+   "player": "Maja Pawelska",
+   "time": "2026-12-29T07:16:19Z",
+   "pinnacle_fair": 0.48167,
+   "pinnacle_american": -102,
+   "price": 0.48,
+   "size": 577.0,
+   "contract": "KXITFWMATCH-26DEC29ELSPAW-PAW YES",
+   "paper_contracts": 100,
+   "fee_total": 1.75,
+   "effective_cost": 0.4975,
+   "gap": -0.01583,
+   "idx_k": 0
   }
  ],
  "matches": [
-  {
-   "pin_id": "1642670897",
-   "league": "ITF Women Pune - R1",
-   "match": "Michika Ozeki vs Zuzanna Pawlikowska",
-   "scheduled_start": "2026-12-29T06:30:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Michika Ozeki",
-    "away": "Zuzanna Pawlikowska",
-    "home_american": 604,
-    "away_american": -923,
-    "overround": 0.04429,
-    "fair_home": 0.13602,
-    "fair_away": 0.86398
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFWMATCH-26DEC29OZEPAW",
-     "tickers": [
-      "KXITFWMATCH-26DEC29OZEPAW-PAW",
-      "KXITFWMATCH-26DEC29OZEPAW-OZE"
-     ],
-     "names": [
-      "Zuzanna Pawlikowska",
-      "Michika Ozeki"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfwo-micoze-zuzpaw-2026-12-29",
-     "names": [
-      "Michika Ozeki",
-      "Zuzanna Pawlikowska"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Michika Ozeki",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.13602,
-     "pinnacle_american": 604,
-     "price": 0.13,
-     "size": 3653.08,
-     "contract": "KXITFWMATCH-26DEC29OZEPAW-OZE YES",
-     "paper_contracts": 100,
-     "fee_total": 0.8,
-     "effective_cost": 0.138,
-     "gap": -0.00198,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Zuzanna Pawlikowska",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.86398,
-     "pinnacle_american": -923,
-     "price": 0.88,
-     "size": 730.99,
-     "contract": "KXITFWMATCH-26DEC29OZEPAW-PAW YES",
-     "paper_contracts": 100,
-     "fee_total": 0.74,
-     "effective_cost": 0.8874,
-     "gap": -0.02342,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Michika Ozeki",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.13602,
-     "pinnacle_american": 604,
-     "price": 0.13,
-     "size": 701.09,
-     "contract": "aec-itfwo-micoze-zuzpaw-2026-12-29 LONG",
-     "paper_contracts": 100,
-     "fee_total": 1.2441,
-     "effective_cost": 0.14244,
-     "gap": -0.00642,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Zuzanna Pawlikowska",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.86398,
-     "pinnacle_american": -923,
-     "price": 0.88,
-     "size": 287.63,
-     "contract": "aec-itfwo-micoze-zuzpaw-2026-12-29 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 1.1616,
-     "effective_cost": 0.89162,
-     "gap": -0.02764,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642669421",
-   "league": "ITF Women Pune - R1",
-   "match": "Akanksha Dileep Nitture vs Ikumi Yamazaki",
-   "scheduled_start": "2026-12-29T06:30:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Akanksha Dileep Nitture",
-    "away": "Ikumi Yamazaki",
-    "home_american": 738,
-    "away_american": -1196,
-    "overround": 0.04217,
-    "fair_home": 0.1145,
-    "fair_away": 0.8855
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFWMATCH-26DEC29NITYAM",
-     "tickers": [
-      "KXITFWMATCH-26DEC29NITYAM-YAM",
-      "KXITFWMATCH-26DEC29NITYAM-NIT"
-     ],
-     "names": [
-      "Ikumi Yamazaki",
-      "Akanksha Dileep Nitture"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfwo-akanit-ikuyam-2026-12-29",
-     "names": [
-      "Akanksha Dileep Nitture",
-      "Ikumi Yamazaki"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Akanksha Dileep Nitture",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.1145,
-     "pinnacle_american": 738,
-     "price": 0.12,
-     "size": 1049.52,
-     "contract": "KXITFWMATCH-26DEC29NITYAM-YAM NO",
-     "paper_contracts": 100,
-     "fee_total": 0.74,
-     "effective_cost": 0.1274,
-     "gap": -0.0129,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Ikumi Yamazaki",
-     "time": "2026-12-29T05:48:41Z",
-     "pinnacle_fair": 0.8855,
-     "pinnacle_american": -1196,
-     "price": 0.89,
-     "size": 984.9,
-     "contract": "KXITFWMATCH-26DEC29NITYAM-YAM YES",
-     "paper_contracts": 100,
-     "fee_total": 0.69,
-     "effective_cost": 0.8969,
-     "gap": -0.0114,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Akanksha Dileep Nitture",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.1145,
-     "pinnacle_american": 738,
-     "price": 0.12,
-     "size": 461.28,
-     "contract": "aec-itfwo-akanit-ikuyam-2026-12-29 LONG",
-     "paper_contracts": 100,
-     "fee_total": 1.1616,
-     "effective_cost": 0.13162,
-     "gap": -0.01712,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Ikumi Yamazaki",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.8855,
-     "pinnacle_american": -1196,
-     "price": 0.89,
-     "size": 240.81,
-     "contract": "aec-itfwo-akanit-ikuyam-2026-12-29 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 1.0769,
-     "effective_cost": 0.90077,
-     "gap": -0.01527,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642668551",
-   "league": "ITF Women Pune - R1",
-   "match": "Zeel Desai vs Ekaterina Yashina",
-   "scheduled_start": "2026-12-29T06:30:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Zeel Desai",
-    "away": "Ekaterina Yashina",
-    "home_american": -133,
-    "away_american": 109,
-    "overround": 0.04928,
-    "fair_home": 0.544,
-    "fair_away": 0.456
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFWMATCH-26DEC29DESYAS",
-     "tickers": [
-      "KXITFWMATCH-26DEC29DESYAS-YAS",
-      "KXITFWMATCH-26DEC29DESYAS-DES"
-     ],
-     "names": [
-      "Ekaterina Yashina",
-      "Zeel Desai"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfwo-zeedes-ekayas-2026-12-29",
-     "names": [
-      "Zeel Desai",
-      "Ekaterina Yashina"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Zeel Desai",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.544,
-     "pinnacle_american": -133,
-     "price": 0.55,
-     "size": 2961.29,
-     "contract": "KXITFWMATCH-26DEC29DESYAS-DES YES",
-     "paper_contracts": 100,
-     "fee_total": 1.74,
-     "effective_cost": 0.5674,
-     "gap": -0.0234,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Ekaterina Yashina",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.456,
-     "pinnacle_american": 109,
-     "price": 0.46,
-     "size": 111.01,
-     "contract": "KXITFWMATCH-26DEC29DESYAS-YAS YES",
-     "paper_contracts": 100,
-     "fee_total": 1.74,
-     "effective_cost": 0.4774,
-     "gap": -0.0214,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Zeel Desai",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.544,
-     "pinnacle_american": -133,
-     "price": 0.55,
-     "size": 410.97,
-     "contract": "aec-itfwo-zeedes-ekayas-2026-12-29 LONG",
-     "paper_contracts": 100,
-     "fee_total": 2.7225,
-     "effective_cost": 0.57723,
-     "gap": -0.03323,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Ekaterina Yashina",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.456,
-     "pinnacle_american": 109,
-     "price": 0.46,
-     "size": 6.02,
-     "contract": "aec-itfwo-zeedes-ekayas-2026-12-29 SHORT",
-     "paper_contracts": 6.02,
-     "fee_total": 0.16449,
-     "effective_cost": 0.48732,
-     "gap": -0.03132,
-     "idx_p": 1
-    }
-   ]
-  },
   {
    "pin_id": "1642668570",
    "league": "ITF Women Monastir - R1",
@@ -585,11 +279,11 @@
    "pinnacle": {
     "home": "Ada Kumru",
     "away": "Anna Brunet Brady",
-    "home_american": -1905,
-    "away_american": 1044,
-    "overround": 0.03754,
-    "fair_home": 0.91575,
-    "fair_away": 0.08425
+    "home_american": -2080,
+    "away_american": 1113,
+    "overround": 0.03657,
+    "fair_home": 0.92047,
+    "fair_away": 0.07953
    },
    "links": {
     "kalshi": {
@@ -619,265 +313,61 @@
     {
      "source": "kalshi",
      "player": "Ada Kumru",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.91575,
-     "pinnacle_american": -1905,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.92047,
+     "pinnacle_american": -2080,
      "price": 0.93,
-     "size": 1652.91,
+     "size": 1525.57,
      "contract": "KXITFWMATCH-26DEC29KUMBRU-KUM YES",
      "paper_contracts": 100,
      "fee_total": 0.46,
      "effective_cost": 0.9346,
-     "gap": -0.01885,
+     "gap": -0.01413,
      "idx_k": 0
     },
     {
      "source": "kalshi",
      "player": "Anna Brunet Brady",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.08425,
-     "pinnacle_american": 1044,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.07953,
+     "pinnacle_american": 1113,
      "price": 0.08,
-     "size": 2225.45,
+     "size": 2103.79,
      "contract": "KXITFWMATCH-26DEC29KUMBRU-BRU YES",
      "paper_contracts": 100,
      "fee_total": 0.52,
      "effective_cost": 0.0852,
-     "gap": -0.00095,
+     "gap": -0.00567,
      "idx_k": 1
     },
     {
      "source": "polymarket_us",
      "player": "Ada Kumru",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.91575,
-     "pinnacle_american": -1905,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.92047,
+     "pinnacle_american": -2080,
      "price": 0.93,
-     "size": 724.57,
+     "size": 1375.86,
      "contract": "aec-itfwo-adakum-annbra-2026-12-29 LONG",
      "paper_contracts": 100,
      "fee_total": 0.7161,
      "effective_cost": 0.93716,
-     "gap": -0.02141,
+     "gap": -0.01669,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Anna Brunet Brady",
-     "time": "2026-12-29T05:48:42Z",
-     "pinnacle_fair": 0.08425,
-     "pinnacle_american": 1044,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.07953,
+     "pinnacle_american": 1113,
      "price": 0.08,
-     "size": 727.64,
+     "size": 1418.3,
      "contract": "aec-itfwo-adakum-annbra-2026-12-29 SHORT",
      "paper_contracts": 100,
      "fee_total": 0.8096,
      "effective_cost": 0.0881,
-     "gap": -0.00385,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642668569",
-   "league": "ITF Men Monastir 2 - R1",
-   "match": "Essa Qabazard vs Bader Idrees",
-   "scheduled_start": "2026-12-29T11:00:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Essa Qabazard",
-    "away": "Bader Idrees",
-    "home_american": -455,
-    "away_american": 322,
-    "overround": 0.05679,
-    "fair_home": 0.77577,
-    "fair_away": 0.22423
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFMATCH-26DEC29QABIDR",
-     "tickers": [
-      "KXITFMATCH-26DEC29QABIDR-QAB",
-      "KXITFMATCH-26DEC29QABIDR-IDR"
-     ],
-     "names": [
-      "Essa Qabazard",
-      "Bader Idrees"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfme-essqab-badidr-2026-12-29",
-     "names": [
-      "Essa Qabazard",
-      "Bader Idrees"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Essa Qabazard",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.77577,
-     "pinnacle_american": -455,
-     "price": 0.79,
-     "size": 998.83,
-     "contract": "KXITFMATCH-26DEC29QABIDR-QAB YES",
-     "paper_contracts": 100,
-     "fee_total": 1.17,
-     "effective_cost": 0.8017,
-     "gap": -0.02593,
-     "idx_k": 0
-    },
-    {
-     "source": "kalshi",
-     "player": "Bader Idrees",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.22423,
-     "pinnacle_american": 322,
-     "price": 0.22,
-     "size": 57.55,
-     "contract": "KXITFMATCH-26DEC29QABIDR-IDR YES",
-     "paper_contracts": 57.55,
-     "fee_total": 0.7,
-     "effective_cost": 0.23216,
-     "gap": -0.00793,
-     "idx_k": 1
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Essa Qabazard",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.77577,
-     "pinnacle_american": -455,
-     "price": 0.79,
-     "size": 126.01,
-     "contract": "aec-itfme-essqab-badidr-2026-12-29 LONG",
-     "paper_contracts": 100,
-     "fee_total": 1.8249,
-     "effective_cost": 0.80825,
-     "gap": -0.03248,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Bader Idrees",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.22423,
-     "pinnacle_american": 322,
-     "price": 0.22,
-     "size": 304.69,
-     "contract": "aec-itfme-essqab-badidr-2026-12-29 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 1.8876,
-     "effective_cost": 0.23888,
-     "gap": -0.01465,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642670946",
-   "league": "ITF Men Monastir 2 - R1",
-   "match": "Gabriele Bosio vs Sulaiman Syed",
-   "scheduled_start": "2026-12-29T11:00:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Gabriele Bosio",
-    "away": "Sulaiman Syed",
-    "home_american": -1278,
-    "away_american": 714,
-    "overround": 0.05028,
-    "fair_home": 0.88303,
-    "fair_away": 0.11697
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFMATCH-26DEC29BOSSYE",
-     "tickers": [
-      "KXITFMATCH-26DEC29BOSSYE-SYE",
-      "KXITFMATCH-26DEC29BOSSYE-BOS"
-     ],
-     "names": [
-      "Sulaiman Syed",
-      "Gabriele Bosio"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfme-gabbos-sulsye-2026-12-29",
-     "names": [
-      "Gabriele Bosio",
-      "Sulaiman Syed"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Gabriele Bosio",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.88303,
-     "pinnacle_american": -1278,
-     "price": 0.9,
-     "size": 491.0,
-     "contract": "KXITFMATCH-26DEC29BOSSYE-BOS YES",
-     "paper_contracts": 100,
-     "fee_total": 0.63,
-     "effective_cost": 0.9063,
-     "gap": -0.02327,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Sulaiman Syed",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.11697,
-     "pinnacle_american": 714,
-     "price": 0.11,
-     "size": 653.0,
-     "contract": "KXITFMATCH-26DEC29BOSSYE-SYE YES",
-     "paper_contracts": 100,
-     "fee_total": 0.69,
-     "effective_cost": 0.1169,
-     "gap": 7e-05,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Gabriele Bosio",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.88303,
-     "pinnacle_american": -1278,
-     "price": 0.9,
-     "size": 169.01,
-     "contract": "aec-itfme-gabbos-sulsye-2026-12-29 LONG",
-     "paper_contracts": 100,
-     "fee_total": 0.99,
-     "effective_cost": 0.9099,
-     "gap": -0.02687,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Sulaiman Syed",
-     "time": "2026-12-29T05:48:43Z",
-     "pinnacle_fair": 0.11697,
-     "pinnacle_american": 714,
-     "price": 0.11,
-     "size": 241.66,
-     "contract": "aec-itfme-gabbos-sulsye-2026-12-29 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 1.0769,
-     "effective_cost": 0.12077,
-     "gap": -0.0038,
+     "gap": -0.00857,
      "idx_p": 1
     }
    ]
@@ -891,11 +381,11 @@
    "pinnacle": {
     "home": "Charlotte Cora Bruneton",
     "away": "Barbora Michalkova",
-    "home_american": 197,
-    "away_american": -257,
-    "overround": 0.05659,
-    "fair_home": 0.31867,
-    "fair_away": 0.68133
+    "home_american": 201,
+    "away_american": -251,
+    "overround": 0.04733,
+    "fair_home": 0.31721,
+    "fair_away": 0.68279
    },
    "links": {
     "kalshi": {
@@ -925,97 +415,97 @@
     {
      "source": "kalshi",
      "player": "Charlotte Cora Bruneton",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.31867,
-     "pinnacle_american": 197,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.31721,
+     "pinnacle_american": 201,
      "price": 0.32,
-     "size": 817.57,
+     "size": 850.57,
      "contract": "KXITFWMATCH-26DEC29CORMIC-COR YES",
      "paper_contracts": 100,
      "fee_total": 1.53,
      "effective_cost": 0.3353,
-     "gap": -0.01663,
+     "gap": -0.01809,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Barbora Michalkova",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.68133,
-     "pinnacle_american": -257,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.68279,
+     "pinnacle_american": -251,
      "price": 0.69,
-     "size": 205.0,
+     "size": 204.48,
      "contract": "KXITFWMATCH-26DEC29CORMIC-MIC YES",
      "paper_contracts": 100,
      "fee_total": 1.5,
      "effective_cost": 0.705,
-     "gap": -0.02367,
+     "gap": -0.02221,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Charlotte Cora Bruneton",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.31867,
-     "pinnacle_american": 197,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.31721,
+     "pinnacle_american": 201,
      "price": 0.32,
-     "size": 329.39,
+     "size": 466.42,
      "contract": "aec-itfwo-chabru-barmic-2026-12-29 LONG",
      "paper_contracts": 100,
      "fee_total": 2.3936,
      "effective_cost": 0.34394,
-     "gap": -0.02527,
+     "gap": -0.02673,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Barbora Michalkova",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.68133,
-     "pinnacle_american": -257,
+     "time": "2026-12-29T07:16:17Z",
+     "pinnacle_fair": 0.68279,
+     "pinnacle_american": -251,
      "price": 0.69,
-     "size": 117.52,
+     "size": 159.59,
      "contract": "aec-itfwo-chabru-barmic-2026-12-29 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.3529,
      "effective_cost": 0.71353,
-     "gap": -0.0322,
+     "gap": -0.03074,
      "idx_p": 1
     }
    ]
   },
   {
-   "pin_id": "1642669442",
-   "league": "ITF Women Monastir - R1",
-   "match": "Meriem Ben Ezzedine vs Tian Jialin",
+   "pin_id": "1642670946",
+   "league": "ITF Men Monastir 2 - R1",
+   "match": "Gabriele Bosio vs Sulaiman Syed",
    "scheduled_start": "2026-12-29T11:00:00Z",
    "pre_match": true,
    "pinnacle": {
-    "home": "Meriem Ben Ezzedine",
-    "away": "Tian Jialin",
-    "home_american": 942,
-    "away_american": -1891,
-    "overround": 0.04574,
-    "fair_home": 0.09177,
-    "fair_away": 0.90823
+    "home": "Gabriele Bosio",
+    "away": "Sulaiman Syed",
+    "home_american": -1213,
+    "away_american": 746,
+    "overround": 0.04204,
+    "fair_home": 0.88657,
+    "fair_away": 0.11343
    },
    "links": {
     "kalshi": {
-     "event": "KXITFWMATCH-26DEC29BENTIA",
+     "event": "KXITFMATCH-26DEC29BOSSYE",
      "tickers": [
-      "KXITFWMATCH-26DEC29BENTIA-TIA",
-      "KXITFWMATCH-26DEC29BENTIA-BEN"
+      "KXITFMATCH-26DEC29BOSSYE-SYE",
+      "KXITFMATCH-26DEC29BOSSYE-BOS"
      ],
      "names": [
-      "Jialin Tian",
-      "Meriem Ben Ezzedine"
+      "Sulaiman Syed",
+      "Gabriele Bosio"
      ]
     },
     "polymarket_us": {
-     "slug": "aec-itfwo-merezz-tiajia-2026-12-29",
+     "slug": "aec-itfme-gabbos-sulsye-2026-12-29",
      "names": [
-      "Meriem Ben Ezzedine",
-      "Tian Jialin"
+      "Gabriele Bosio",
+      "Sulaiman Syed"
      ],
      "long": [
       true,
@@ -1026,62 +516,62 @@
    "quotes": [
     {
      "source": "kalshi",
-     "player": "Meriem Ben Ezzedine",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.09177,
-     "pinnacle_american": 942,
-     "price": 0.08,
-     "size": 543.0,
-     "contract": "KXITFWMATCH-26DEC29BENTIA-BEN YES",
+     "player": "Gabriele Bosio",
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.88657,
+     "pinnacle_american": -1213,
+     "price": 0.9,
+     "size": 474.08,
+     "contract": "KXITFMATCH-26DEC29BOSSYE-BOS YES",
      "paper_contracts": 100,
-     "fee_total": 0.52,
-     "effective_cost": 0.0852,
-     "gap": 0.00657,
+     "fee_total": 0.63,
+     "effective_cost": 0.9063,
+     "gap": -0.01973,
      "idx_k": 1
     },
     {
      "source": "kalshi",
-     "player": "Tian Jialin",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.90823,
-     "pinnacle_american": -1891,
-     "price": 0.93,
-     "size": 35.0,
-     "contract": "KXITFWMATCH-26DEC29BENTIA-BEN NO",
-     "paper_contracts": 35.0,
-     "fee_total": 0.16,
-     "effective_cost": 0.93457,
-     "gap": -0.02634,
+     "player": "Sulaiman Syed",
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.11343,
+     "pinnacle_american": 746,
+     "price": 0.11,
+     "size": 2157.26,
+     "contract": "KXITFMATCH-26DEC29BOSSYE-SYE YES",
+     "paper_contracts": 100,
+     "fee_total": 0.69,
+     "effective_cost": 0.1169,
+     "gap": -0.00347,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
-     "player": "Meriem Ben Ezzedine",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.09177,
-     "pinnacle_american": 942,
-     "price": 0.08,
-     "size": 868.47,
-     "contract": "aec-itfwo-merezz-tiajia-2026-12-29 LONG",
+     "player": "Gabriele Bosio",
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.88657,
+     "pinnacle_american": -1213,
+     "price": 0.91,
+     "size": 1179.57,
+     "contract": "aec-itfme-gabbos-sulsye-2026-12-29 LONG",
      "paper_contracts": 100,
-     "fee_total": 0.8096,
-     "effective_cost": 0.0881,
-     "gap": 0.00367,
+     "fee_total": 0.9009,
+     "effective_cost": 0.91901,
+     "gap": -0.03244,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
-     "player": "Tian Jialin",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.90823,
-     "pinnacle_american": -1891,
-     "price": 0.93,
-     "size": 911.35,
-     "contract": "aec-itfwo-merezz-tiajia-2026-12-29 SHORT",
+     "player": "Sulaiman Syed",
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.11343,
+     "pinnacle_american": 746,
+     "price": 0.1,
+     "size": 503.05,
+     "contract": "aec-itfme-gabbos-sulsye-2026-12-29 SHORT",
      "paper_contracts": 100,
-     "fee_total": 0.7161,
-     "effective_cost": 0.93716,
-     "gap": -0.02893,
+     "fee_total": 0.99,
+     "effective_cost": 0.1099,
+     "gap": 0.00353,
      "idx_p": 1
     }
    ]
@@ -1095,11 +585,11 @@
    "pinnacle": {
     "home": "Ammar Elamin",
     "away": "Kris Van Wyk",
-    "home_american": 160,
-    "away_american": -205,
-    "overround": 0.05675,
-    "fair_home": 0.36396,
-    "fair_away": 0.63604
+    "home_american": 158,
+    "away_american": -194,
+    "overround": 0.04746,
+    "fair_home": 0.37003,
+    "fair_away": 0.62997
    },
    "links": {
     "kalshi": {
@@ -1129,61 +619,163 @@
     {
      "source": "kalshi",
      "player": "Ammar Elamin",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.36396,
-     "pinnacle_american": 160,
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.37003,
+     "pinnacle_american": 158,
      "price": 0.36,
-     "size": 140.0,
+     "size": 88.62,
      "contract": "KXITFMATCH-26DEC29ELAVAN-ELA YES",
-     "paper_contracts": 100,
-     "fee_total": 1.62,
-     "effective_cost": 0.3762,
-     "gap": -0.01224,
+     "paper_contracts": 88.62,
+     "fee_total": 1.43,
+     "effective_cost": 0.37614,
+     "gap": -0.00611,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Kris Van Wyk",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.63604,
-     "pinnacle_american": -205,
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.62997,
+     "pinnacle_american": -194,
      "price": 0.65,
-     "size": 466.0,
+     "size": 2196.43,
      "contract": "KXITFMATCH-26DEC29ELAVAN-VAN YES",
      "paper_contracts": 100,
      "fee_total": 1.6,
      "effective_cost": 0.666,
-     "gap": -0.02996,
+     "gap": -0.03603,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Ammar Elamin",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.36396,
-     "pinnacle_american": 160,
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.37003,
+     "pinnacle_american": 158,
      "price": 0.36,
-     "size": 249.01,
+     "size": 207.94,
      "contract": "aec-itfme-ammela-kriwyk-2026-12-29 LONG",
      "paper_contracts": 100,
      "fee_total": 2.5344,
      "effective_cost": 0.38534,
-     "gap": -0.02138,
+     "gap": -0.01531,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Kris Van Wyk",
-     "time": "2026-12-29T05:48:44Z",
-     "pinnacle_fair": 0.63604,
-     "pinnacle_american": -205,
+     "time": "2026-12-29T07:16:18Z",
+     "pinnacle_fair": 0.62997,
+     "pinnacle_american": -194,
      "price": 0.65,
-     "size": 182.67,
+     "size": 1136.67,
      "contract": "aec-itfme-ammela-kriwyk-2026-12-29 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.5025,
      "effective_cost": 0.67502,
-     "gap": -0.03898,
+     "gap": -0.04505,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642668569",
+   "league": "ITF Men Monastir 2 - R1",
+   "match": "Essa Qabazard vs Bader Idrees",
+   "scheduled_start": "2026-12-29T11:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Essa Qabazard",
+    "away": "Bader Idrees",
+    "home_american": -442,
+    "away_american": 330,
+    "overround": 0.04806,
+    "fair_home": 0.77811,
+    "fair_away": 0.22189
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXITFMATCH-26DEC29QABIDR",
+     "tickers": [
+      "KXITFMATCH-26DEC29QABIDR-QAB",
+      "KXITFMATCH-26DEC29QABIDR-IDR"
+     ],
+     "names": [
+      "Essa Qabazard",
+      "Bader Idrees"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfme-essqab-badidr-2026-12-29",
+     "names": [
+      "Essa Qabazard",
+      "Bader Idrees"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Essa Qabazard",
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.77811,
+     "pinnacle_american": -442,
+     "price": 0.79,
+     "size": 1000.09,
+     "contract": "KXITFMATCH-26DEC29QABIDR-QAB YES",
+     "paper_contracts": 100,
+     "fee_total": 1.17,
+     "effective_cost": 0.8017,
+     "gap": -0.02359,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Bader Idrees",
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.22189,
+     "pinnacle_american": 330,
+     "price": 0.22,
+     "size": 105.9,
+     "contract": "KXITFMATCH-26DEC29QABIDR-IDR YES",
+     "paper_contracts": 100,
+     "fee_total": 1.21,
+     "effective_cost": 0.2321,
+     "gap": -0.01021,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Essa Qabazard",
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.77811,
+     "pinnacle_american": -442,
+     "price": 0.79,
+     "size": 406.12,
+     "contract": "aec-itfme-essqab-badidr-2026-12-29 LONG",
+     "paper_contracts": 100,
+     "fee_total": 1.8249,
+     "effective_cost": 0.80825,
+     "gap": -0.03014,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Bader Idrees",
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.22189,
+     "pinnacle_american": 330,
+     "price": 0.22,
+     "size": 261.07,
+     "contract": "aec-itfme-essqab-badidr-2026-12-29 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 1.8876,
+     "effective_cost": 0.23888,
+     "gap": -0.01699,
      "idx_p": 1
     }
    ]
@@ -1197,11 +789,11 @@
    "pinnacle": {
     "home": "Aya El Sayed",
     "away": "Maja Pawelska",
-    "home_american": -121,
-    "away_american": -104,
-    "overround": 0.05732,
-    "fair_home": 0.51783,
-    "fair_away": 0.48217
+    "home_american": -119,
+    "away_american": -102,
+    "overround": 0.04833,
+    "fair_home": 0.51833,
+    "fair_away": 0.48167
    },
    "links": {
     "kalshi": {
@@ -1231,61 +823,163 @@
     {
      "source": "kalshi",
      "player": "Aya El Sayed",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.51783,
-     "pinnacle_american": -121,
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.51833,
+     "pinnacle_american": -119,
      "price": 0.53,
-     "size": 47.0,
-     "contract": "KXITFWMATCH-26DEC29ELSPAW-PAW NO",
-     "paper_contracts": 47.0,
-     "fee_total": 0.82,
-     "effective_cost": 0.54745,
-     "gap": -0.02962,
+     "size": 1433.66,
+     "contract": "KXITFWMATCH-26DEC29ELSPAW-ELS YES",
+     "paper_contracts": 100,
+     "fee_total": 1.75,
+     "effective_cost": 0.5475,
+     "gap": -0.02917,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Maja Pawelska",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.48217,
-     "pinnacle_american": -104,
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.48167,
+     "pinnacle_american": -102,
      "price": 0.48,
-     "size": 596.45,
+     "size": 577.0,
      "contract": "KXITFWMATCH-26DEC29ELSPAW-PAW YES",
      "paper_contracts": 100,
      "fee_total": 1.75,
      "effective_cost": 0.4975,
-     "gap": -0.01533,
+     "gap": -0.01583,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Aya El Sayed",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.51783,
-     "pinnacle_american": -121,
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.51833,
+     "pinnacle_american": -119,
      "price": 0.53,
-     "size": 317.0,
+     "size": 215.25,
      "contract": "aec-itfwo-ayasay-majpaw-2026-12-29 LONG",
      "paper_contracts": 100,
      "fee_total": 2.7401,
      "effective_cost": 0.5574,
-     "gap": -0.03957,
+     "gap": -0.03907,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Maja Pawelska",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.48217,
-     "pinnacle_american": -104,
+     "time": "2026-12-29T07:16:19Z",
+     "pinnacle_fair": 0.48167,
+     "pinnacle_american": -102,
      "price": 0.48,
-     "size": 88.01,
+     "size": 395.74,
      "contract": "aec-itfwo-ayasay-majpaw-2026-12-29 SHORT",
-     "paper_contracts": 88.01,
-     "fee_total": 2.416403,
+     "paper_contracts": 100,
+     "fee_total": 2.7456,
      "effective_cost": 0.50746,
-     "gap": -0.02529,
+     "gap": -0.02579,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642669442",
+   "league": "ITF Women Monastir - R1",
+   "match": "Meriem Ben Ezzedine vs Tian Jialin",
+   "scheduled_start": "2026-12-29T11:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Meriem Ben Ezzedine",
+    "away": "Tian Jialin",
+    "home_american": 993,
+    "away_american": -1777,
+    "overround": 0.03821,
+    "fair_home": 0.08812,
+    "fair_away": 0.91188
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXITFWMATCH-26DEC29BENTIA",
+     "tickers": [
+      "KXITFWMATCH-26DEC29BENTIA-TIA",
+      "KXITFWMATCH-26DEC29BENTIA-BEN"
+     ],
+     "names": [
+      "Jialin Tian",
+      "Meriem Ben Ezzedine"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfwo-merezz-tiajia-2026-12-29",
+     "names": [
+      "Meriem Ben Ezzedine",
+      "Tian Jialin"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Meriem Ben Ezzedine",
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.08812,
+     "pinnacle_american": 993,
+     "price": 0.08,
+     "size": 1792.96,
+     "contract": "KXITFWMATCH-26DEC29BENTIA-BEN YES",
+     "paper_contracts": 100,
+     "fee_total": 0.52,
+     "effective_cost": 0.0852,
+     "gap": 0.00292,
+     "idx_k": 1
+    },
+    {
+     "source": "kalshi",
+     "player": "Tian Jialin",
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.91188,
+     "pinnacle_american": -1777,
+     "price": 0.93,
+     "size": 1334.12,
+     "contract": "KXITFWMATCH-26DEC29BENTIA-TIA YES",
+     "paper_contracts": 100,
+     "fee_total": 0.46,
+     "effective_cost": 0.9346,
+     "gap": -0.02272,
+     "idx_k": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Meriem Ben Ezzedine",
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.08812,
+     "pinnacle_american": 993,
+     "price": 0.08,
+     "size": 1223.53,
+     "contract": "aec-itfwo-merezz-tiajia-2026-12-29 LONG",
+     "paper_contracts": 100,
+     "fee_total": 0.8096,
+     "effective_cost": 0.0881,
+     "gap": 2e-05,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Tian Jialin",
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.91188,
+     "pinnacle_american": -1777,
+     "price": 0.93,
+     "size": 3186.21,
+     "contract": "aec-itfwo-merezz-tiajia-2026-12-29 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 0.7161,
+     "effective_cost": 0.93716,
+     "gap": -0.02528,
      "idx_p": 1
     }
    ]
@@ -1299,11 +993,11 @@
    "pinnacle": {
     "home": "Lamiss Houas",
     "away": "Katerina Mandelikova",
-    "home_american": 1099,
-    "away_american": -2376,
-    "overround": 0.04302,
-    "fair_home": 0.07996,
-    "fair_away": 0.92004
+    "home_american": 1250,
+    "away_american": -2448,
+    "overround": 0.03483,
+    "fair_home": 0.07158,
+    "fair_away": 0.92842
    },
    "links": {
     "kalshi": {
@@ -1333,61 +1027,732 @@
     {
      "source": "kalshi",
      "player": "Lamiss Houas",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.07996,
-     "pinnacle_american": 1099,
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.07158,
+     "pinnacle_american": 1250,
      "price": 0.07,
-     "size": 1045.0,
+     "size": 2567.46,
      "contract": "KXITFWMATCH-26DEC29HOUMAN-HOU YES",
      "paper_contracts": 100,
      "fee_total": 0.46,
      "effective_cost": 0.0746,
-     "gap": 0.00536,
+     "gap": -0.00302,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Katerina Mandelikova",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.92004,
-     "pinnacle_american": -2376,
+     "time": "2026-12-29T07:16:20Z",
+     "pinnacle_fair": 0.92842,
+     "pinnacle_american": -2448,
      "price": 0.94,
-     "size": 43.0,
-     "contract": "KXITFWMATCH-26DEC29HOUMAN-HOU NO",
-     "paper_contracts": 43.0,
-     "fee_total": 0.17,
-     "effective_cost": 0.94395,
-     "gap": -0.02391,
+     "size": 1929.85,
+     "contract": "KXITFWMATCH-26DEC29HOUMAN-MAN YES",
+     "paper_contracts": 100,
+     "fee_total": 0.4,
+     "effective_cost": 0.944,
+     "gap": -0.01558,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Lamiss Houas",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.07996,
-     "pinnacle_american": 1099,
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.07158,
+     "pinnacle_american": 1250,
      "price": 0.07,
-     "size": 778.01,
+     "size": 1435.9,
      "contract": "aec-itfwo-lamhou-katman-2026-12-29 LONG",
      "paper_contracts": 100,
      "fee_total": 0.7161,
      "effective_cost": 0.07716,
-     "gap": 0.0028,
+     "gap": -0.00558,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Katerina Mandelikova",
-     "time": "2026-12-29T05:48:45Z",
-     "pinnacle_fair": 0.92004,
-     "pinnacle_american": -2376,
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.92842,
+     "pinnacle_american": -2448,
      "price": 0.94,
-     "size": 1142.9,
+     "size": 4413.0,
      "contract": "aec-itfwo-lamhou-katman-2026-12-29 SHORT",
      "paper_contracts": 100,
      "fee_total": 0.6204,
      "effective_cost": 0.9462,
-     "gap": -0.02616,
+     "gap": -0.01778,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642670891",
+   "league": "ITF Men Bali - R1",
+   "match": "Azuma Visaya vs Filip Peliwo",
+   "scheduled_start": "2026-12-30T00:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Azuma Visaya",
+    "away": "Filip Peliwo",
+    "home_american": 173,
+    "away_american": -232,
+    "overround": 0.0651,
+    "fair_home": 0.34391,
+    "fair_away": 0.65609
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-azuvis-filpel-2026-12-30",
+     "names": [
+      "Azuma Visaya",
+      "Filip Peliwo"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Azuma Visaya",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.34391,
+     "pinnacle_american": 173,
+     "price": 0.45,
+     "size": 331.0,
+     "contract": "aec-itfme-azuvis-filpel-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.7225,
+     "effective_cost": 0.47723,
+     "gap": -0.13332,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Filip Peliwo",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.65609,
+     "pinnacle_american": -232,
+     "price": 0.81,
+     "size": 10.0,
+     "contract": "aec-itfme-azuvis-filpel-2026-12-30 SHORT",
+     "paper_contracts": 10.0,
+     "fee_total": 0.16929,
+     "effective_cost": 0.82693,
+     "gap": -0.17084,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642670892",
+   "league": "ITF Men Bali - R1",
+   "match": "Shaheed Alam vs Aziz Dougaz",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Shaheed Alam",
+    "away": "Aziz Dougaz",
+    "home_american": 1211,
+    "away_american": -3277,
+    "overround": 0.04667,
+    "fair_home": 0.07288,
+    "fair_away": 0.92712
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-shaala-azidou-2026-12-30",
+     "names": [
+      "Shaheed Alam",
+      "Aziz Dougaz"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Shaheed Alam",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.07288,
+     "pinnacle_american": 1211,
+     "price": 0.13,
+     "size": 250.0,
+     "contract": "aec-itfme-shaala-azidou-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 1.2441,
+     "effective_cost": 0.14244,
+     "gap": -0.06956,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Aziz Dougaz",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.92712,
+     "pinnacle_american": -3277,
+     "price": 0.94,
+     "size": 1.0,
+     "contract": "aec-itfme-shaala-azidou-2026-12-30 SHORT",
+     "paper_contracts": 1.0,
+     "fee_total": 0.006204,
+     "effective_cost": 0.9462,
+     "gap": -0.01908,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642669417",
+   "league": "ITF Men Bali - R1",
+   "match": "Rafalentino Ali Da Costa vs Arthur Weber",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Rafalentino Ali Da Costa",
+    "away": "Arthur Weber",
+    "home_american": 546,
+    "away_american": -974,
+    "overround": 0.06169,
+    "fair_home": 0.1458,
+    "fair_away": 0.8542
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-rafcos-artweb-2026-12-30",
+     "names": [
+      "Rafalentino Ali Da Costa",
+      "Arthur Weber"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Rafalentino Ali Da Costa",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.1458,
+     "pinnacle_american": 546,
+     "price": 0.27,
+     "size": 150.0,
+     "contract": "aec-itfme-rafcos-artweb-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.1681,
+     "effective_cost": 0.29168,
+     "gap": -0.14588,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Arthur Weber",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.8542,
+     "pinnacle_american": -974,
+     "price": 0.92,
+     "size": 150.0,
+     "contract": "aec-itfme-rafcos-artweb-2026-12-30 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 0.8096,
+     "effective_cost": 0.9281,
+     "gap": -0.0739,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642670888",
+   "league": "ITF Men Bali - R1",
+   "match": "Robert Strombachs vs Arjun Mehrotra",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Robert Strombachs",
+    "away": "Arjun Mehrotra",
+    "home_american": -4759,
+    "away_american": 1507,
+    "overround": 0.04165,
+    "fair_home": 0.94026,
+    "fair_away": 0.05974
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-robstr-arjmeh-2026-12-30",
+     "names": [
+      "Robert Strombachs",
+      "Arjun Mehrotra"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Robert Strombachs",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.94026,
+     "pinnacle_american": -4759,
+     "price": 0.94,
+     "size": 0.01,
+     "contract": "aec-itfme-robstr-arjmeh-2026-12-30 LONG",
+     "paper_contracts": 0.01,
+     "fee_total": 6.2e-05,
+     "effective_cost": 0.9462,
+     "gap": -0.00594,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Arjun Mehrotra",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.05974,
+     "pinnacle_american": 1507,
+     "price": 0.11,
+     "size": 37.0,
+     "contract": "aec-itfme-robstr-arjmeh-2026-12-30 SHORT",
+     "paper_contracts": 37.0,
+     "fee_total": 0.398453,
+     "effective_cost": 0.12077,
+     "gap": -0.06103,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642668547",
+   "league": "ITF Men Bali - R1",
+   "match": "Muhamad Rifqi Fitriadi vs Nicholas Ionel",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Muhamad Rifqi Fitriadi",
+    "away": "Nicholas Ionel",
+    "home_american": -337,
+    "away_american": 239,
+    "overround": 0.06615,
+    "fair_home": 0.72332,
+    "fair_away": 0.27668
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-mfit-nichion-2026-12-30",
+     "names": [
+      "M Rifqi Fitriadi",
+      "Nicholas David Ionel"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Muhamad Rifqi Fitriadi",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.72332,
+     "pinnacle_american": -337,
+     "price": 0.83,
+     "size": 150.0,
+     "contract": "aec-itfme-mfit-nichion-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 1.5521,
+     "effective_cost": 0.84552,
+     "gap": -0.1222,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Nicholas Ionel",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.27668,
+     "pinnacle_american": 239,
+     "price": 0.36,
+     "size": 130.0,
+     "contract": "aec-itfme-mfit-nichion-2026-12-30 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.5344,
+     "effective_cost": 0.38534,
+     "gap": -0.10866,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642669415",
+   "league": "ITF Men Bali - R1",
+   "match": "Anthony Susanto vs Moez Echargui",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Anthony Susanto",
+    "away": "Moez Echargui",
+    "home_american": 1412,
+    "away_american": -4252,
+    "overround": 0.04316,
+    "fair_home": 0.0634,
+    "fair_away": 0.9366
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-antsus-moeech-2026-12-30",
+     "names": [
+      "Anthony Susanto",
+      "Moez Echargui"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Anthony Susanto",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.0634,
+     "pinnacle_american": 1412,
+     "price": 0.22,
+     "size": 3.0,
+     "contract": "aec-itfme-antsus-moeech-2026-12-30 LONG",
+     "paper_contracts": 3.0,
+     "fee_total": 0.056628,
+     "effective_cost": 0.23888,
+     "gap": -0.17548,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Moez Echargui",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.9366,
+     "pinnacle_american": -4252,
+     "price": 0.96,
+     "size": 1.0,
+     "contract": "aec-itfme-antsus-moeech-2026-12-30 SHORT",
+     "paper_contracts": 1.0,
+     "fee_total": 0.004224,
+     "effective_cost": 0.96422,
+     "gap": -0.02762,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642669418",
+   "league": "ITF Men Bali - R1",
+   "match": "Pierre Delage vs Alexander Chang",
+   "scheduled_start": "2026-12-30T01:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Pierre Delage",
+    "away": "Alexander Chang",
+    "home_american": -114,
+    "away_american": -114,
+    "overround": 0.06542,
+    "fair_home": 0.5,
+    "fair_away": 0.5
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-piedel-alecha-2026-12-30",
+     "names": [
+      "Pierre Delage",
+      "Alexander Chang"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Pierre Delage",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -114,
+     "price": 0.64,
+     "size": 10.0,
+     "contract": "aec-itfme-piedel-alecha-2026-12-30 LONG",
+     "paper_contracts": 10.0,
+     "fee_total": 0.25344,
+     "effective_cost": 0.66534,
+     "gap": -0.16534,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Alexander Chang",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -114,
+     "price": 0.73,
+     "size": 22.0,
+     "contract": "aec-itfme-piedel-alecha-2026-12-30 SHORT",
+     "paper_contracts": 22.0,
+     "fee_total": 0.476982,
+     "effective_cost": 0.75168,
+     "gap": -0.25168,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642668548",
+   "league": "ITF Men Bali - R1",
+   "match": "Florent Bax vs Ryuki Matsuda",
+   "scheduled_start": "2026-12-30T04:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Florent Bax",
+    "away": "Ryuki Matsuda",
+    "home_american": -220,
+    "away_american": 164,
+    "overround": 0.06629,
+    "fair_home": 0.64476,
+    "fair_away": 0.35524
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-flobax-ryumat-2026-12-30",
+     "names": [
+      "Florent Bax",
+      "Ryuki Matsuda"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Florent Bax",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.64476,
+     "pinnacle_american": -220,
+     "price": 0.8,
+     "size": 10.0,
+     "contract": "aec-itfme-flobax-ryumat-2026-12-30 LONG",
+     "paper_contracts": 10.0,
+     "fee_total": 0.176,
+     "effective_cost": 0.8176,
+     "gap": -0.17284,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Ryuki Matsuda",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.35524,
+     "pinnacle_american": 164,
+     "price": 0.43,
+     "size": 160.0,
+     "contract": "aec-itfme-flobax-ryumat-2026-12-30 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.6961,
+     "effective_cost": 0.45696,
+     "gap": -0.10172,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642669416",
+   "league": "ITF Men Bali - R1",
+   "match": "Ryotaro Taguchi vs Pierre Yves Bailly",
+   "scheduled_start": "2026-12-30T04:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Ryotaro Taguchi",
+    "away": "Pierre Yves Bailly",
+    "home_american": 170,
+    "away_american": -228,
+    "overround": 0.06549,
+    "fair_home": 0.3476,
+    "fair_away": 0.6524
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-ryotag-piebai-2026-12-30",
+     "names": [
+      "Ryotaro Taguchi",
+      "Pierre Yves Bailly"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Ryotaro Taguchi",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.3476,
+     "pinnacle_american": 170,
+     "price": 0.44,
+     "size": 150.0,
+     "contract": "aec-itfme-ryotag-piebai-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.7104,
+     "effective_cost": 0.4671,
+     "gap": -0.1195,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Pierre Yves Bailly",
+     "time": "2026-12-29T07:16:21Z",
+     "pinnacle_fair": 0.6524,
+     "pinnacle_american": -228,
+     "price": 0.81,
+     "size": 10.0,
+     "contract": "aec-itfme-ryotag-piebai-2026-12-30 SHORT",
+     "paper_contracts": 10.0,
+     "fee_total": 0.16929,
+     "effective_cost": 0.82693,
+     "gap": -0.17453,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642670890",
+   "league": "ITF Men Bali - R1",
+   "match": "Nathan Anthony Barki vs Gunawan Trismuwantara",
+   "scheduled_start": "2026-12-30T04:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Nathan Anthony Barki",
+    "away": "Gunawan Trismuwantara",
+    "home_american": -156,
+    "away_american": 119,
+    "overround": 0.066,
+    "fair_home": 0.57165,
+    "fair_away": 0.42835
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-natbar-guntri-2026-12-30",
+     "names": [
+      "Nathan Anthony Barki",
+      "Gunawan Trismuwantara"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Nathan Anthony Barki",
+     "time": "2026-12-29T07:16:22Z",
+     "pinnacle_fair": 0.57165,
+     "pinnacle_american": -156,
+     "price": 0.77,
+     "size": 22.0,
+     "contract": "aec-itfme-natbar-guntri-2026-12-30 LONG",
+     "paper_contracts": 22.0,
+     "fee_total": 0.428582,
+     "effective_cost": 0.78948,
+     "gap": -0.21783,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Gunawan Trismuwantara",
+     "time": "2026-12-29T07:16:22Z",
+     "pinnacle_fair": 0.42835,
+     "pinnacle_american": 119,
+     "price": 0.61,
+     "size": 512.0,
+     "contract": "aec-itfme-natbar-guntri-2026-12-30 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.6169,
+     "effective_cost": 0.63617,
+     "gap": -0.20782,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642670889",
+   "league": "ITF Men Bali - R1",
+   "match": "Takuya Kumasaka vs Manas Dhamne",
+   "scheduled_start": "2026-12-30T04:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Takuya Kumasaka",
+    "away": "Manas Dhamne",
+    "home_american": 133,
+    "away_american": -175,
+    "overround": 0.06555,
+    "fair_home": 0.40278,
+    "fair_away": 0.59722
+   },
+   "links": {
+    "polymarket_us": {
+     "slug": "aec-itfme-takkum-mandha-2026-12-30",
+     "names": [
+      "Takuya Kumasaka",
+      "Manas Dhamne"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "polymarket_us",
+     "player": "Takuya Kumasaka",
+     "time": "2026-12-29T07:16:22Z",
+     "pinnacle_fair": 0.40278,
+     "pinnacle_american": 133,
+     "price": 0.49,
+     "size": 160.0,
+     "contract": "aec-itfme-takkum-mandha-2026-12-30 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.7489,
+     "effective_cost": 0.51749,
+     "gap": -0.11471,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Manas Dhamne",
+     "time": "2026-12-29T07:16:22Z",
+     "pinnacle_fair": 0.59722,
+     "pinnacle_american": -175,
+     "price": 0.67,
+     "size": 100.0,
+     "contract": "aec-itfme-takkum-mandha-2026-12-30 SHORT",
+     "paper_contracts": 100.0,
+     "fee_total": 2.4321,
+     "effective_cost": 0.69432,
+     "gap": -0.0971,
      "idx_p": 1
     }
    ]
@@ -1534,6 +1899,11 @@
   {
    "start": "2026-12-29T05:48:32Z",
    "end": "2026-12-29T05:48:45Z",
+   "event": "schedule"
+  },
+  {
+   "start": "2026-12-29T07:16:05Z",
+   "end": "2026-12-29T07:16:22Z",
    "event": "schedule"
   }
  ]
