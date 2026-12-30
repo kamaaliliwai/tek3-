@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T05:36:15Z",
+ "generated_at": "2026-12-30T06:33:47Z",
  "run_type": "live",
  "config": {
   "paper_bankroll": 2000,
@@ -281,57 +281,101 @@
    "tip_utc": "2026-12-30T01:00:00Z"
   },
   {
-   "game_id": "401910217",
-   "home": "POR",
    "away": "BKN",
-   "tip_utc": "2026-12-30T03:00:00Z",
-   "status": "post",
-   "home_score": 132,
    "away_score": 118,
-   "period": 4,
-   "clock": "0.0",
    "books": {
-    "polymarket_us": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
-     "away_ask": null,
-     "depth_home": null,
-     "depth_away": null,
-     "source": "polymarket_us:aec-nba-bkn-por-2026-12-29-v2",
-     "ts": "2026-12-30T05:36:05Z"
-    },
     "kalshi": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": "kalshi:KXNBAGAME-26DEC29BKNPOR",
      "ts": "2026-12-30T05:36:05Z"
     },
-    "prophetx": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
+    "polymarket_us": {
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": "polymarket_us:aec-nba-bkn-por-2026-12-29-v2",
+     "ts": "2026-12-30T05:36:05Z"
+    },
+    "prophetx": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": null,
      "ts": null
     }
    },
-   "live_win_prob_home": 0.9021
+   "clock": "0.0",
+   "game_id": "401910217",
+   "home": "POR",
+   "home_score": 132,
+   "live_win_prob_home": 0.9021,
+   "period": 4,
+   "status": "post",
+   "tip_utc": "2026-12-30T03:00:00Z"
   },
   {
+   "away": "PHI",
+   "away_score": 128,
+   "books": {
+    "kalshi": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": "kalshi:KXNBAGAME-26DEC29PHISAC",
+     "ts": "2026-12-30T05:36:05Z"
+    },
+    "polymarket_us": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": "polymarket_us:aec-nba-phi-sac-2026-12-29-v2",
+     "ts": "2026-12-30T05:36:06Z"
+    },
+    "prophetx": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": null,
+     "ts": null
+    }
+   },
+   "clock": "12:00",
    "game_id": "401910218",
    "home": "SAC",
-   "away": "PHI",
-   "tip_utc": "2026-12-30T03:00:00Z",
-   "status": "post",
    "home_score": 85,
-   "away_score": 128,
+   "live_win_prob_home": 0.0087,
+   "period": 4,
+   "status": "post",
+   "tip_utc": "2026-12-30T03:00:00Z"
+  },
+  {
+   "game_id": "401910219",
+   "home": "LAL",
+   "away": "HOU",
+   "tip_utc": "2026-12-30T03:30:00Z",
+   "status": "post",
+   "home_score": 131,
+   "away_score": 113,
    "period": 4,
    "clock": "12:00",
    "books": {
@@ -342,62 +386,18 @@
      "away_ask": null,
      "depth_home": null,
      "depth_away": null,
-     "source": "polymarket_us:aec-nba-phi-sac-2026-12-29-v2",
-     "ts": "2026-12-30T05:36:06Z"
-    },
-    "kalshi": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
-     "away_ask": null,
-     "depth_home": null,
-     "depth_away": null,
-     "source": "kalshi:KXNBAGAME-26DEC29PHISAC",
-     "ts": "2026-12-30T05:36:05Z"
-    },
-    "prophetx": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
-     "away_ask": null,
-     "depth_home": null,
-     "depth_away": null,
      "source": null,
      "ts": null
-    }
-   },
-   "live_win_prob_home": 0.0087
-  },
-  {
-   "game_id": "401910219",
-   "home": "LAL",
-   "away": "HOU",
-   "tip_utc": "2026-12-30T03:30:00Z",
-   "status": "in",
-   "home_score": 94,
-   "away_score": 83,
-   "period": 3,
-   "clock": "0.0",
-   "books": {
-    "polymarket_us": {
-     "home_bid": 82.8,
-     "home_ask": 82.9,
-     "away_bid": 17.1,
-     "away_ask": 17.2,
-     "depth_home": 147521.69,
-     "depth_away": 214353.95,
-     "source": "polymarket_us:aec-nba-hou-lal-2026-12-29-v2",
-     "ts": "2026-12-30T05:36:06Z"
     },
     "kalshi": {
-     "home_bid": 83.0,
-     "home_ask": 84.0,
-     "away_bid": 16.0,
-     "away_ask": 17.0,
-     "depth_home": 1007079.67,
-     "depth_away": 1050257.22,
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
      "source": "kalshi:KXNBAGAME-26DEC29HOULAL",
-     "ts": "2026-12-30T05:36:06Z"
+     "ts": "2026-12-30T06:33:39Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -1934,12 +1934,12 @@
    "pregame_away_cents": 54.47,
    "pregame_home_cents": 45.53,
    "result": {
-    "fees": null,
-    "outcome": null,
-    "pnl": null,
-    "pnl_units": null,
-    "settled_utc": null,
-    "status": "open"
+    "fees": 0.0,
+    "outcome": "one_held_loss",
+    "pnl": -99.75,
+    "pnl_units": -0.9975,
+    "settled_utc": "2026-12-30T06:33:47Z",
+    "status": "settled"
    },
    "shares": 285,
    "taker_flag": null,
@@ -2439,7 +2439,7 @@
    "combined_cents": 92.0,
    "cost": 156.75,
    "dog_book": "polymarket_us",
-   "dog_filled": null,
+   "dog_filled": false,
    "dog_limit_cents": 37,
    "fav_book": "kalshi",
    "fav_entry_cents": 55.0,
@@ -2449,10 +2449,10 @@
    "matchup": "HOU @ LAL",
    "override": false,
    "result": {
-    "fees": null,
-    "outcome": null,
-    "pnl": null,
-    "status": "open"
+    "fees": 4.94,
+    "outcome": "fav_loss",
+    "pnl": -161.69,
+    "status": "settled"
    },
    "shares": 285,
    "trade_id": "reg-401910219"
