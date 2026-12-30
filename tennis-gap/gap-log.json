@@ -43,7 +43,12 @@
     "close_fair_over_entry_cost_pct": 16.6,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "void",
+    "source": "polymarket_us aec-itfme-rafcos-artweb-2026-12-30 split:0.01",
+    "seen": "2026-12-30T02:49:30Z",
+    "paper_pnl_per_contract": 0.0
+   },
    "links": {
     "kalshi": {
      "event": "KXITFMATCH-26DEC29DACWEB",
@@ -99,8 +104,20 @@
     "effective_cost": 0.2735,
     "pinnacle_fair": 0.26136
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2026-12-30T00:54:34Z",
+    "price": 0.26,
+    "size_at_best": 1405.3,
+    "effective_cost": 0.2735,
+    "pinnacle_fair": 0.26136,
+    "closed_at": "2026-12-30T02:49:30Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": 0.00856,
+    "close_fair_over_entry_cost_pct": 3.386,
+    "market_close_minus_entry_price": 0.02
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -171,7 +188,12 @@
     "close_fair_over_entry_cost_pct": 15.165,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "void",
+    "source": "polymarket_us aec-itfme-rafcos-artweb-2026-12-30 split:0.01",
+    "seen": "2026-12-30T02:49:30Z",
+    "paper_pnl_per_contract": 0.0
+   },
    "links": {
     "kalshi": {
      "event": "KXITFMATCH-26DEC29DACWEB",
@@ -221,9 +243,9 @@
     "pinnacle_american": 612
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:11Z",
+    "time": "2026-12-30T02:49:14Z",
     "price": 0.1,
-    "size_at_best": 123.0,
+    "size_at_best": 1177.47,
     "effective_cost": 0.1063,
     "pinnacle_fair": 0.12561
    },
@@ -279,11 +301,11 @@
     "pinnacle_american": 829
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:12Z",
+    "time": "2026-12-30T02:49:15Z",
     "price": 0.07,
-    "size_at_best": 827.0,
+    "size_at_best": 2154.97,
     "effective_cost": 0.0746,
-    "pinnacle_fair": 0.09143
+    "pinnacle_fair": 0.08781
    },
    "close": null,
    "clv": null,
@@ -337,11 +359,11 @@
     "pinnacle_american": 829
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:12Z",
+    "time": "2026-12-30T02:49:15Z",
     "price": 0.06,
-    "size_at_best": 517.11,
+    "size_at_best": 471.68,
     "effective_cost": 0.0662,
-    "pinnacle_fair": 0.09143
+    "pinnacle_fair": 0.08781
    },
    "close": null,
    "clv": null,
@@ -395,7 +417,7 @@
     "pinnacle_american": 178
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:10Z",
+    "time": "2026-12-30T02:49:15Z",
     "price": 0.3,
     "size_at_best": 2.0,
     "effective_cost": 0.315,
@@ -453,9 +475,9 @@
     "pinnacle_american": 612
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:11Z",
+    "time": "2026-12-30T02:49:14Z",
     "price": 0.1,
-    "size_at_best": 872.0,
+    "size_at_best": 1047.28,
     "effective_cost": 0.1099,
     "pinnacle_fair": 0.12561
    },
@@ -511,10 +533,10 @@
     "pinnacle_american": 1252
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:18Z",
+    "time": "2026-12-30T02:49:22Z",
     "price": 0.04,
-    "size_at_best": 92.0,
-    "effective_cost": 0.04272,
+    "size_at_best": 93.0,
+    "effective_cost": 0.04269,
     "pinnacle_fair": 0.06645
    },
    "close": null,
@@ -569,10 +591,10 @@
     "pinnacle_american": 507
    },
    "last_pre_start": {
-    "time": "2026-12-30T01:58:20Z",
+    "time": "2026-12-30T02:49:27Z",
     "price": 0.12,
-    "size_at_best": 4.0,
-    "effective_cost": 0.1275,
+    "size_at_best": 15.0,
+    "effective_cost": 0.128,
     "pinnacle_fair": 0.15504
    },
    "close": null,
@@ -609,13 +631,13 @@
  "progress": {
   "target": 300,
   "bets_logged": 10,
-  "with_clv": 2,
-  "avg_clv_pts": 2.077,
+  "with_clv": 3,
+  "avg_clv_pts": 1.67,
   "pct_positive_clv": 100.0,
-  "settled": 0,
+  "settled": 2,
   "wins": 0,
   "losses": 0,
   "paper_pnl_units": 0.0
  },
- "updated_at": "2026-12-30T01:58:26Z"
+ "updated_at": "2026-12-30T02:49:31Z"
 }
