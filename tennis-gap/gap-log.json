@@ -657,7 +657,12 @@
     "close_fair_over_entry_cost_pct": 20.731,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFMATCH-26DEC30GUEBEN-GUE result=no",
+    "seen": "2026-12-30T13:57:23Z",
+    "paper_pnl_per_contract": -0.04269
+   },
    "links": {
     "kalshi": {
      "event": "KXITFMATCH-26DEC30GUEBEN",
@@ -693,7 +698,7 @@
    "match": "Amine Fahim vs Egor Khotchenkov",
    "player": "Amine Fahim",
    "source": "kalshi",
-   "scheduled_start": "2026-12-30T13:00:00Z",
+   "scheduled_start": "2026-12-30T14:30:00Z",
    "entry": {
     "time": "2026-12-30T01:58:20Z",
     "contract": "KXITFMATCH-26DEC30FAHKHO-FAH YES",
@@ -707,10 +712,10 @@
     "pinnacle_american": 507
    },
    "last_pre_start": {
-    "time": "2026-12-30T12:51:16Z",
+    "time": "2026-12-30T13:57:16Z",
     "price": 0.15,
-    "size_at_best": 35.0,
-    "effective_cost": 0.15914,
+    "size_at_best": 672.0,
+    "effective_cost": 0.159,
     "pinnacle_fair": 0.18837
    },
    "close": null,
@@ -747,6 +752,11 @@
      "from": "2026-12-30T11:00:00Z",
      "to": "2026-12-30T13:00:00Z",
      "seen": "2026-12-30T11:40:33Z"
+    },
+    {
+     "from": "2026-12-30T13:00:00Z",
+     "to": "2026-12-30T14:30:00Z",
+     "seen": "2026-12-30T13:57:23Z"
     }
    ]
   },
@@ -758,7 +768,7 @@
    "match": "Amine Fahim vs Egor Khotchenkov",
    "player": "Amine Fahim",
    "source": "polymarket_us",
-   "scheduled_start": "2026-12-30T13:00:00Z",
+   "scheduled_start": "2026-12-30T14:30:00Z",
    "entry": {
     "time": "2026-12-30T07:00:53Z",
     "contract": "aec-itfme-amifah-egokho-2026-12-30 LONG",
@@ -772,10 +782,10 @@
     "pinnacle_american": 525
    },
    "last_pre_start": {
-    "time": "2026-12-30T12:51:16Z",
-    "price": 0.16,
-    "size_at_best": 483.67,
-    "effective_cost": 0.17478,
+    "time": "2026-12-30T13:57:16Z",
+    "price": 0.15,
+    "size_at_best": 77.02,
+    "effective_cost": 0.16402,
     "pinnacle_fair": 0.18837
    },
    "close": null,
@@ -812,6 +822,11 @@
      "from": "2026-12-30T11:00:00Z",
      "to": "2026-12-30T13:00:00Z",
      "seen": "2026-12-30T11:40:33Z"
+    },
+    {
+     "from": "2026-12-30T13:00:00Z",
+     "to": "2026-12-30T14:30:00Z",
+     "seen": "2026-12-30T13:57:23Z"
     }
    ]
   }
@@ -822,10 +837,10 @@
   "with_clv": 9,
   "avg_clv_pts": 1.403,
   "pct_positive_clv": 100.0,
-  "settled": 8,
+  "settled": 9,
   "wins": 0,
-  "losses": 6,
-  "paper_pnl_units": -0.9295
+  "losses": 7,
+  "paper_pnl_units": -0.9722
  },
- "updated_at": "2026-12-30T12:51:20Z"
+ "updated_at": "2026-12-30T13:57:23Z"
 }
