@@ -304,7 +304,7 @@
    "match": "Maria Golovina vs Yashaswini Panwar",
    "player": "Yashaswini Panwar",
    "source": "kalshi",
-   "scheduled_start": "2026-12-30T06:30:00Z",
+   "scheduled_start": "2026-12-30T07:41:00Z",
    "entry": {
     "time": "2026-12-29T18:48:47Z",
     "contract": "KXITFWMATCH-26DEC30GOLPAN-PAN YES",
@@ -318,11 +318,11 @@
     "pinnacle_american": 829
    },
    "last_pre_start": {
-    "time": "2026-12-30T05:51:20Z",
+    "time": "2026-12-30T07:00:40Z",
     "price": 0.07,
-    "size_at_best": 1960.81,
+    "size_at_best": 735.64,
     "effective_cost": 0.0746,
-    "pinnacle_fair": 0.08781
+    "pinnacle_fair": 0.08071
    },
    "close": null,
    "clv": null,
@@ -352,7 +352,14 @@
     }
    },
    "player_idx_kalshi": 0,
-   "player_idx_poly": 1
+   "player_idx_poly": 1,
+   "start_changes": [
+    {
+     "from": "2026-12-30T06:30:00Z",
+     "to": "2026-12-30T07:41:00Z",
+     "seen": "2026-12-30T07:00:57Z"
+    }
+   ]
   },
   {
    "key": "1642668565|polymarket_us|yashaswini_panwar",
@@ -362,7 +369,7 @@
    "match": "Maria Golovina vs Yashaswini Panwar",
    "player": "Yashaswini Panwar",
    "source": "polymarket_us",
-   "scheduled_start": "2026-12-30T06:30:00Z",
+   "scheduled_start": "2026-12-30T07:41:00Z",
    "entry": {
     "time": "2026-12-29T18:48:47Z",
     "contract": "aec-itfwo-margol-yaspan-2026-12-30 SHORT",
@@ -376,11 +383,11 @@
     "pinnacle_american": 829
    },
    "last_pre_start": {
-    "time": "2026-12-30T05:51:20Z",
+    "time": "2026-12-30T07:00:40Z",
     "price": 0.07,
-    "size_at_best": 1091.92,
+    "size_at_best": 930.04,
     "effective_cost": 0.07716,
-    "pinnacle_fair": 0.08781
+    "pinnacle_fair": 0.08071
    },
    "close": null,
    "clv": null,
@@ -410,7 +417,14 @@
     }
    },
    "player_idx_poly": 1,
-   "player_idx_kalshi": 0
+   "player_idx_kalshi": 0,
+   "start_changes": [
+    {
+     "from": "2026-12-30T06:30:00Z",
+     "to": "2026-12-30T07:41:00Z",
+     "seen": "2026-12-30T07:00:57Z"
+    }
+   ]
   },
   {
    "key": "1642694199|kalshi|hiroko_kuwata",
@@ -454,7 +468,12 @@
     "close_fair_over_entry_cost_pct": 5.2,
     "market_close_minus_entry_price": 0.01
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFWMATCH-26DEC30KUWLEO-KUW result=no",
+    "seen": "2026-12-30T07:00:57Z",
+    "paper_pnl_per_contract": -0.315
+   },
    "links": {
     "kalshi": {
      "event": "KXITFWMATCH-26DEC30KUWLEO",
@@ -574,11 +593,11 @@
     "pinnacle_american": 1252
    },
    "last_pre_start": {
-    "time": "2026-12-30T05:51:27Z",
+    "time": "2026-12-30T07:00:47Z",
     "price": 0.04,
-    "size_at_best": 310.94,
+    "size_at_best": 2225.79,
     "effective_cost": 0.0427,
-    "pinnacle_fair": 0.06268
+    "pinnacle_fair": 0.05911
    },
    "close": null,
    "clv": null,
@@ -632,9 +651,9 @@
     "pinnacle_american": 507
    },
    "last_pre_start": {
-    "time": "2026-12-30T05:51:31Z",
+    "time": "2026-12-30T07:00:53Z",
     "price": 0.12,
-    "size_at_best": 227.41,
+    "size_at_best": 177.15,
     "effective_cost": 0.1274,
     "pinnacle_fair": 0.15181
    },
@@ -667,18 +686,76 @@
    },
    "player_idx_kalshi": 1,
    "player_idx_poly": 0
+  },
+  {
+   "key": "1642702055|polymarket_us|amine_fahim",
+   "flag_id": 11,
+   "pin_id": "1642702055",
+   "league": "ITF Men Marrakech - R1",
+   "match": "Amine Fahim vs Egor Khotchenkov",
+   "player": "Amine Fahim",
+   "source": "polymarket_us",
+   "scheduled_start": "2026-12-30T11:00:00Z",
+   "entry": {
+    "time": "2026-12-30T07:00:53Z",
+    "contract": "aec-itfme-amifah-egokho-2026-12-30 LONG",
+    "price": 0.12,
+    "size_at_best": 546.28,
+    "paper_contracts": 100,
+    "fee_total": 1.1616,
+    "effective_cost": 0.13162,
+    "pinnacle_fair": 0.15181,
+    "gap": 0.02019,
+    "pinnacle_american": 525
+   },
+   "last_pre_start": {
+    "time": "2026-12-30T07:00:53Z",
+    "price": 0.12,
+    "size_at_best": 546.28,
+    "effective_cost": 0.13162,
+    "pinnacle_fair": 0.15181
+   },
+   "close": null,
+   "clv": null,
+   "result": null,
+   "links": {
+    "kalshi": {
+     "event": "KXITFMATCH-26DEC30FAHKHO",
+     "tickers": [
+      "KXITFMATCH-26DEC30FAHKHO-KHO",
+      "KXITFMATCH-26DEC30FAHKHO-FAH"
+     ],
+     "names": [
+      "Egor Khotchenkov",
+      "Amine Fahim"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfme-amifah-egokho-2026-12-30",
+     "names": [
+      "Amine Fahim",
+      "Egor Khotchenkov"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "player_idx_poly": 0,
+   "player_idx_kalshi": 1
   }
  ],
  "progress": {
   "target": 300,
-  "bets_logged": 10,
+  "bets_logged": 11,
   "with_clv": 6,
   "avg_clv_pts": 1.797,
   "pct_positive_clv": 100.0,
-  "settled": 3,
+  "settled": 4,
   "wins": 0,
-  "losses": 1,
-  "paper_pnl_units": -0.2528
+  "losses": 2,
+  "paper_pnl_units": -0.5678
  },
- "updated_at": "2026-12-30T05:51:37Z"
+ "updated_at": "2026-12-30T07:00:58Z"
 }
