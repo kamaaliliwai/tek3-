@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_utc": "2026-12-30T17:19:01Z",
+ "updated_utc": "2026-12-30T17:57:11Z",
  "rule": "first pre-tip snapshot price of each TEK pick market; fixed unit tracked by the app",
  "markets": {
   "401910207-away-kalshi": {
@@ -512,6 +512,36 @@
    "edge_cents": -1.27,
    "home": "GS",
    "away": "HOU"
+  },
+  "401910222-away-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910222",
+   "side": "away",
+   "book": "kalshi",
+   "entry_cents": 84.0,
+   "entry_utc": "2026-12-30T17:57:12Z",
+   "tip_utc": "2026-12-31T01:00:00Z",
+   "source": "kalshi:KXNBAGAME-26DEC30BOSCHI-CHI / KXNBAGAME-26DEC30BOSCHI-BOS (public markets list)",
+   "taker_fee_cents_per_share": 0.941,
+   "fair_cents": 82.37,
+   "edge_cents": -2.57,
+   "home": "CHI",
+   "away": "BOS"
+  },
+  "401910222-home-polymarket_us": {
+   "model": "tek-nba",
+   "game_id": "401910222",
+   "side": "home",
+   "book": "polymarket_us",
+   "entry_cents": 16.6,
+   "entry_utc": "2026-12-30T17:57:12Z",
+   "tip_utc": "2026-12-31T01:00:00Z",
+   "source": "polymarket_us:aec-nba-bos-chi-2026-12-30-v2",
+   "taker_fee_cents_per_share": 1.523,
+   "fair_cents": 17.63,
+   "edge_cents": -0.49,
+   "home": "CHI",
+   "away": "BOS"
   }
  }
 }
