@@ -1281,7 +1281,12 @@
     "close_fair_over_entry_cost_pct": 15.492,
     "market_close_minus_entry_price": 0.07
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFMATCH-26DEC31DLIPER-DLI result=no",
+    "seen": "2026-12-31T16:46:36Z",
+    "paper_pnl_per_contract": -0.3864
+   },
    "links": {
     "kalshi": {
      "event": "KXITFMATCH-26DEC31DLIPER",
@@ -1316,10 +1321,10 @@
   "with_clv": 17,
   "avg_clv_pts": 2.363,
   "pct_positive_clv": 100.0,
-  "settled": 16,
+  "settled": 17,
   "wins": 1,
-  "losses": 13,
-  "paper_pnl_units": -1.2963
+  "losses": 14,
+  "paper_pnl_units": -1.6827
  },
- "updated_at": "2026-12-31T15:45:47Z"
+ "updated_at": "2026-12-31T16:46:36Z"
 }
