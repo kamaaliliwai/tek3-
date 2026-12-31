@@ -1131,7 +1131,12 @@
     "close_fair_over_entry_cost_pct": 20.457,
     "market_close_minus_entry_price": 0.02
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFWMATCH-26DEC31MANSHO-MAN result=no",
+    "seen": "2026-12-31T12:51:37Z",
+    "paper_pnl_per_contract": -0.138
+   },
    "links": {
     "kalshi": {
      "event": "KXITFWMATCH-26DEC31MANSHO",
@@ -1201,7 +1206,12 @@
     "close_fair_over_entry_cost_pct": 8.477,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFWMATCH-26DEC31MANSHO-MAN result=no",
+    "seen": "2026-12-31T12:51:37Z",
+    "paper_pnl_per_contract": -0.15324
+   },
    "links": {
     "kalshi": {
      "event": "KXITFWMATCH-26DEC31MANSHO",
@@ -1257,8 +1267,20 @@
     "effective_cost": 0.4573,
     "pinnacle_fair": 0.44626
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2026-12-31T11:42:47Z",
+    "price": 0.44,
+    "size_at_best": 333.78,
+    "effective_cost": 0.4573,
+    "pinnacle_fair": 0.44626,
+    "closed_at": "2026-12-31T12:51:37Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": 0.05986,
+    "close_fair_over_entry_cost_pct": 15.492,
+    "market_close_minus_entry_price": 0.07
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1291,13 +1313,13 @@
  "progress": {
   "target": 300,
   "bets_logged": 17,
-  "with_clv": 16,
-  "avg_clv_pts": 2.137,
+  "with_clv": 17,
+  "avg_clv_pts": 2.363,
   "pct_positive_clv": 100.0,
-  "settled": 14,
+  "settled": 16,
   "wins": 1,
-  "losses": 11,
-  "paper_pnl_units": -1.0051
+  "losses": 13,
+  "paper_pnl_units": -1.2963
  },
- "updated_at": "2026-12-31T11:42:51Z"
+ "updated_at": "2026-12-31T12:51:38Z"
 }
