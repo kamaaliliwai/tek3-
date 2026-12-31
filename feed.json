@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T00:09:42Z",
- "run_type": "pretip",
+ "generated_at": "2026-12-31T00:19:13Z",
+ "run_type": "live",
  "config": {
   "paper_bankroll": 2000,
   "unit": 100,
@@ -12,8 +12,8 @@
  "scan": {
   "date_hst": "2026-12-30",
   "games_scanned": 6,
-  "tek_qualified": 6,
-  "orb_qualified": 1
+  "orb_qualified": 1,
+  "tek_qualified": 6
  },
  "games": [
   {
@@ -21,31 +21,31 @@
    "home": "DET",
    "away": "NO",
    "tip_utc": "2026-12-31T00:00:00Z",
-   "status": "pre",
-   "home_score": null,
-   "away_score": null,
-   "period": null,
-   "clock": null,
+   "status": "in",
+   "home_score": 11,
+   "away_score": 3,
+   "period": 1,
+   "clock": "7:36",
    "books": {
     "polymarket_us": {
-     "home_bid": 80.3,
-     "home_ask": 80.4,
-     "away_bid": 19.6,
-     "away_ask": 19.7,
-     "depth_home": 182943.58,
-     "depth_away": 163691.9,
+     "home_bid": 88.2,
+     "home_ask": 88.3,
+     "away_bid": 11.7,
+     "away_ask": 11.8,
+     "depth_home": 185178.02,
+     "depth_away": 237900.55,
      "source": "polymarket_us:aec-nba-no-det-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:33Z"
+     "ts": "2026-12-31T00:19:09Z"
     },
     "kalshi": {
-     "home_bid": 80.0,
-     "home_ask": 81.0,
-     "away_bid": 19.0,
-     "away_ask": 20.0,
-     "depth_home": 620087.21,
-     "depth_away": 766687.48,
+     "home_bid": 88.0,
+     "home_ask": 89.0,
+     "away_bid": 11.0,
+     "away_ask": 12.0,
+     "depth_home": 665534.36,
+     "depth_away": 709716.95,
      "source": "kalshi:KXNBAGAME-26DEC30NOPDET",
-     "ts": "2026-12-31T00:09:33Z"
+     "ts": "2026-12-31T00:19:09Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -58,7 +58,7 @@
      "ts": null
     }
    },
-   "live_win_prob_home": null
+   "live_win_prob_home": 0.8102
   },
   {
    "game_id": "401910221",
@@ -72,24 +72,24 @@
    "clock": null,
    "books": {
     "polymarket_us": {
-     "home_bid": 71.1,
-     "home_ask": 71.2,
-     "away_bid": 28.8,
-     "away_ask": 28.9,
-     "depth_home": 333077.98,
-     "depth_away": 242308.41,
+     "home_bid": 71.0,
+     "home_ask": 71.1,
+     "away_bid": 28.9,
+     "away_ask": 29.0,
+     "depth_home": 346997.53,
+     "depth_away": 243935.24,
      "source": "polymarket_us:aec-nba-was-tor-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:34Z"
+     "ts": "2026-12-31T00:19:10Z"
     },
     "kalshi": {
      "home_bid": 71.0,
      "home_ask": 72.0,
      "away_bid": 28.0,
      "away_ask": 29.0,
-     "depth_home": 1221895.59,
-     "depth_away": 970606.87,
+     "depth_home": 1294328.56,
+     "depth_away": 1050769.38,
      "source": "kalshi:KXNBAGAME-26DEC30WASTOR",
-     "ts": "2026-12-31T00:09:34Z"
+     "ts": "2026-12-31T00:19:09Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -116,24 +116,24 @@
    "clock": null,
    "books": {
     "polymarket_us": {
-     "home_bid": 15.9,
-     "home_ask": 16.1,
-     "away_bid": 83.9,
-     "away_ask": 84.1,
-     "depth_home": 231513.39,
-     "depth_away": 166261.52,
+     "home_bid": 15.8,
+     "home_ask": 15.9,
+     "away_bid": 84.1,
+     "away_ask": 84.2,
+     "depth_home": 236845.17,
+     "depth_away": 169806.87,
      "source": "polymarket_us:aec-nba-bos-chi-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:34Z"
+     "ts": "2026-12-31T00:19:10Z"
     },
     "kalshi": {
-     "home_bid": 16.0,
-     "home_ask": 17.0,
-     "away_bid": 83.0,
-     "away_ask": 84.0,
-     "depth_home": 909175.82,
-     "depth_away": 625760.88,
+     "home_bid": 15.0,
+     "home_ask": 16.0,
+     "away_bid": 84.0,
+     "away_ask": 85.0,
+     "depth_home": 938416.88,
+     "depth_away": 964097.98,
      "source": "kalshi:KXNBAGAME-26DEC30BOSCHI",
-     "ts": "2026-12-31T00:09:34Z"
+     "ts": "2026-12-31T00:19:10Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -164,20 +164,20 @@
      "home_ask": 59.8,
      "away_bid": 40.2,
      "away_ask": 40.3,
-     "depth_home": 280868.02,
-     "depth_away": 193045.01,
+     "depth_home": 248004.11,
+     "depth_away": 188982.68,
      "source": "polymarket_us:aec-nba-phi-pho-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:35Z"
+     "ts": "2026-12-31T00:19:11Z"
     },
     "kalshi": {
      "home_bid": 59.0,
      "home_ask": 60.0,
      "away_bid": 40.0,
      "away_ask": 41.0,
-     "depth_home": 988835.78,
-     "depth_away": 645677.6,
+     "depth_home": 988253.33,
+     "depth_away": 734258.02,
      "source": "kalshi:KXNBAGAME-26DEC30PHIPHX",
-     "ts": "2026-12-31T00:09:35Z"
+     "ts": "2026-12-31T00:19:10Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -204,24 +204,24 @@
    "clock": null,
    "books": {
     "polymarket_us": {
-     "home_bid": 32.7,
-     "home_ask": 32.8,
-     "away_bid": 67.2,
-     "away_ask": 67.3,
-     "depth_home": 248247.83,
-     "depth_away": 186641.41,
+     "home_bid": 32.6,
+     "home_ask": 32.7,
+     "away_bid": 67.3,
+     "away_ask": 67.4,
+     "depth_home": 257671.41,
+     "depth_away": 156183.97,
      "source": "polymarket_us:aec-nba-ny-uta-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:35Z"
+     "ts": "2026-12-31T00:19:11Z"
     },
     "kalshi": {
      "home_bid": 32.0,
      "home_ask": 33.0,
      "away_bid": 67.0,
      "away_ask": 68.0,
-     "depth_home": 989257.99,
-     "depth_away": 729080.62,
+     "depth_home": 989807.69,
+     "depth_away": 726453.5,
      "source": "kalshi:KXNBAGAME-26DEC30NYKUTA",
-     "ts": "2026-12-31T00:09:35Z"
+     "ts": "2026-12-31T00:19:11Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -248,24 +248,24 @@
    "clock": null,
    "books": {
     "polymarket_us": {
-     "home_bid": 37.3,
-     "home_ask": 37.4,
-     "away_bid": 62.6,
-     "away_ask": 62.7,
-     "depth_home": 36991.03,
-     "depth_away": 35055.83,
+     "home_bid": 36.9,
+     "home_ask": 37.0,
+     "away_bid": 63.0,
+     "away_ask": 63.1,
+     "depth_home": 43812.92,
+     "depth_away": 34791.67,
      "source": "polymarket_us:aec-nba-hou-gs-2026-12-30-v2",
-     "ts": "2026-12-31T00:09:36Z"
+     "ts": "2026-12-31T00:19:12Z"
     },
     "kalshi": {
      "home_bid": 36.0,
      "home_ask": 38.0,
      "away_bid": 62.0,
      "away_ask": 63.0,
-     "depth_home": 218192.79,
-     "depth_away": 99808.74,
+     "depth_home": 189430.85,
+     "depth_away": 150588.77,
      "source": "kalshi:KXNBAGAME-26DEC30HOUGSW",
-     "ts": "2026-12-31T00:09:36Z"
+     "ts": "2026-12-31T00:19:11Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -1843,19 +1843,19 @@
    "liquidity_A": 251562.2,
    "liquidity_B": 131494.61,
    "live": {
-    "best_bid_cents": null,
+    "best_bid_cents": 11.7,
     "exec_price_cents": null,
     "fill_A": false,
     "fill_A_utc": null,
-    "fill_B": false,
-    "fill_B_utc": null,
-    "fill_status": "none",
-    "live_win_prob": null,
-    "signal": null,
+    "fill_B": true,
+    "fill_B_utc": "2026-12-31T00:17:34.004648986Z",
+    "fill_status": "one_B",
+    "live_win_prob": 0.8102,
+    "signal": "HOLD",
     "signal_utc": null,
     "slippage_cents": null,
-    "taker_fee": null,
-    "trigger_price_cents": null
+    "taker_fee": 0.0114,
+    "trigger_price_cents": 36.54
    },
    "locked_at": "2026-12-30T16:32:08Z",
    "locked_profit": 88.29,
@@ -1904,9 +1904,9 @@
     "one55": true,
     "profit30": true
    },
-   "close_away_cents": null,
-   "close_home_cents": null,
-   "clv_pct": null,
+   "close_away_cents": 28.58,
+   "close_home_cents": 71.42,
+   "clv_pct": -0.24,
    "ev": 19.74,
    "ev_roi": 0.1977,
    "game_id": "401910221",
@@ -1975,9 +1975,9 @@
     "one55": true,
     "profit30": true
    },
-   "close_away_cents": null,
-   "close_home_cents": null,
-   "clv_pct": null,
+   "close_away_cents": 82.37,
+   "close_home_cents": 17.63,
+   "clv_pct": 0.01,
    "ev": 5.72,
    "ev_roi": 0.0574,
    "game_id": "401910222",
@@ -2756,7 +2756,7 @@
    "combined_cents": 91.9,
    "cost": 180.72,
    "dog_book": "kalshi",
-   "dog_filled": null,
+   "dog_filled": true,
    "dog_limit_cents": 15,
    "fav_book": "polymarket_us",
    "fav_entry_cents": 76.9,
