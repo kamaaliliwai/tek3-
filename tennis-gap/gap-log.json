@@ -886,11 +886,11 @@
     "pinnacle_american": 689
    },
    "last_pre_start": {
-    "time": "2026-12-31T00:52:37Z",
+    "time": "2026-12-31T01:56:51Z",
     "price": 0.09,
-    "size_at_best": 173.56,
+    "size_at_best": 1095.91,
     "effective_cost": 0.0958,
-    "pinnacle_fair": 0.11614
+    "pinnacle_fair": 0.11264
    },
    "close": null,
    "clv": null,
@@ -944,11 +944,11 @@
     "pinnacle_american": 689
    },
    "last_pre_start": {
-    "time": "2026-12-31T00:52:37Z",
+    "time": "2026-12-31T01:56:51Z",
     "price": 0.09,
-    "size_at_best": 667.24,
+    "size_at_best": 1104.82,
     "effective_cost": 0.09901,
-    "pinnacle_fair": 0.11614
+    "pinnacle_fair": 0.11264
    },
    "close": null,
    "clv": null,
@@ -1008,8 +1008,20 @@
     "effective_cost": 0.57887,
     "pinnacle_fair": 0.6053
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2026-12-31T00:52:32Z",
+    "price": 0.56,
+    "size_at_best": 1.06,
+    "effective_cost": 0.57887,
+    "pinnacle_fair": 0.6053,
+    "closed_at": "2026-12-31T01:57:00Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": 0.02643,
+    "close_fair_over_entry_cost_pct": 4.566,
+    "market_close_minus_entry_price": 0.0
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1037,18 +1049,134 @@
    },
    "player_idx_kalshi": 1,
    "player_idx_poly": 1
+  },
+  {
+   "key": "1642726993|kalshi|katerina_mandelikova",
+   "flag_id": 15,
+   "pin_id": "1642726993",
+   "league": "ITF Women Monastir - R16",
+   "match": "Katerina Mandelikova vs Maria Sholokhova",
+   "player": "Katerina Mandelikova",
+   "source": "kalshi",
+   "scheduled_start": "2026-12-31T09:30:00Z",
+   "entry": {
+    "time": "2026-12-31T01:56:56Z",
+    "contract": "KXITFWMATCH-26DEC31MANSHO-MAN YES",
+    "price": 0.13,
+    "size_at_best": 338.0,
+    "paper_contracts": 100,
+    "fee_total": 0.8,
+    "effective_cost": 0.138,
+    "pinnacle_fair": 0.17564,
+    "gap": 0.03764,
+    "pinnacle_american": 435
+   },
+   "last_pre_start": {
+    "time": "2026-12-31T01:56:56Z",
+    "price": 0.13,
+    "size_at_best": 338.0,
+    "effective_cost": 0.138,
+    "pinnacle_fair": 0.17564
+   },
+   "close": null,
+   "clv": null,
+   "result": null,
+   "links": {
+    "kalshi": {
+     "event": "KXITFWMATCH-26DEC31MANSHO",
+     "tickers": [
+      "KXITFWMATCH-26DEC31MANSHO-SHO",
+      "KXITFWMATCH-26DEC31MANSHO-MAN"
+     ],
+     "names": [
+      "Maria Sholokhova",
+      "Katerina Mandelikova"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfwo-katman-marsho-2026-12-31",
+     "names": [
+      "Katerina Mandelikova",
+      "Maria Sholokhova"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "player_idx_kalshi": 1,
+   "player_idx_poly": 0
+  },
+  {
+   "key": "1642726993|polymarket_us|katerina_mandelikova",
+   "flag_id": 16,
+   "pin_id": "1642726993",
+   "league": "ITF Women Monastir - R16",
+   "match": "Katerina Mandelikova vs Maria Sholokhova",
+   "player": "Katerina Mandelikova",
+   "source": "polymarket_us",
+   "scheduled_start": "2026-12-31T09:30:00Z",
+   "entry": {
+    "time": "2026-12-31T01:56:56Z",
+    "contract": "aec-itfwo-katman-marsho-2026-12-31 LONG",
+    "price": 0.14,
+    "size_at_best": 2.0,
+    "paper_contracts": 2.0,
+    "fee_total": 0.026488,
+    "effective_cost": 0.15324,
+    "pinnacle_fair": 0.17564,
+    "gap": 0.0224,
+    "pinnacle_american": 435
+   },
+   "last_pre_start": {
+    "time": "2026-12-31T01:56:56Z",
+    "price": 0.14,
+    "size_at_best": 2.0,
+    "effective_cost": 0.15324,
+    "pinnacle_fair": 0.17564
+   },
+   "close": null,
+   "clv": null,
+   "result": null,
+   "links": {
+    "kalshi": {
+     "event": "KXITFWMATCH-26DEC31MANSHO",
+     "tickers": [
+      "KXITFWMATCH-26DEC31MANSHO-SHO",
+      "KXITFWMATCH-26DEC31MANSHO-MAN"
+     ],
+     "names": [
+      "Maria Sholokhova",
+      "Katerina Mandelikova"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfwo-katman-marsho-2026-12-31",
+     "names": [
+      "Katerina Mandelikova",
+      "Maria Sholokhova"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "player_idx_poly": 0,
+   "player_idx_kalshi": 1
   }
  ],
  "progress": {
   "target": 300,
-  "bets_logged": 14,
-  "with_clv": 11,
-  "avg_clv_pts": 2.218,
+  "bets_logged": 16,
+  "with_clv": 12,
+  "avg_clv_pts": 2.253,
   "pct_positive_clv": 100.0,
   "settled": 11,
   "wins": 0,
   "losses": 9,
   "paper_pnl_units": -1.2313
  },
- "updated_at": "2026-12-31T00:52:46Z"
+ "updated_at": "2026-12-31T01:57:00Z"
 }
