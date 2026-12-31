@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T05:35:21Z",
- "run_type": "live",
+ "generated_at": "2026-12-31T10:14:46Z",
+ "run_type": "settle",
  "config": {
   "paper_bankroll": 2000,
   "unit": 100,
@@ -193,92 +193,92 @@
    "tip_utc": "2026-12-31T02:00:00Z"
   },
   {
-   "game_id": "401910224",
-   "home": "UTAH",
    "away": "NY",
-   "tip_utc": "2026-12-31T02:00:00Z",
-   "status": "post",
-   "home_score": 111,
    "away_score": 115,
-   "period": 4,
-   "clock": "12:00",
    "books": {
-    "polymarket_us": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
-     "away_ask": null,
-     "depth_home": null,
-     "depth_away": null,
-     "source": null,
-     "ts": null
-    },
     "kalshi": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": "kalshi:KXNBAGAME-26DEC30NYKUTA",
      "ts": "2026-12-31T05:35:06Z"
     },
-    "prophetx": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
+    "polymarket_us": {
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": null,
+     "ts": null
+    },
+    "prophetx": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": null,
      "ts": null
     }
    },
-   "live_win_prob_home": 0.0273
+   "clock": "12:00",
+   "game_id": "401910224",
+   "home": "UTAH",
+   "home_score": 111,
+   "live_win_prob_home": 0.0273,
+   "period": 4,
+   "status": "post",
+   "tip_utc": "2026-12-31T02:00:00Z"
   },
   {
-   "game_id": "401910225",
-   "home": "GS",
    "away": "HOU",
-   "tip_utc": "2026-12-31T03:00:00Z",
-   "status": "post",
-   "home_score": 106,
    "away_score": 105,
-   "period": 4,
-   "clock": "0.0",
    "books": {
-    "polymarket_us": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
-     "away_ask": null,
-     "depth_home": null,
-     "depth_away": null,
-     "source": "polymarket_us:aec-nba-hou-gs-2026-12-30-v2",
-     "ts": "2026-12-31T05:35:07Z"
-    },
     "kalshi": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": "kalshi:KXNBAGAME-26DEC30HOUGSW",
      "ts": "2026-12-31T05:35:07Z"
     },
-    "prophetx": {
-     "home_bid": null,
-     "home_ask": null,
-     "away_bid": null,
+    "polymarket_us": {
      "away_ask": null,
-     "depth_home": null,
+     "away_bid": null,
      "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
+     "source": "polymarket_us:aec-nba-hou-gs-2026-12-30-v2",
+     "ts": "2026-12-31T05:35:07Z"
+    },
+    "prophetx": {
+     "away_ask": null,
+     "away_bid": null,
+     "depth_away": null,
+     "depth_home": null,
+     "home_ask": null,
+     "home_bid": null,
      "source": null,
      "ts": null
     }
    },
-   "live_win_prob_home": 0.3574
+   "clock": "0.0",
+   "game_id": "401910225",
+   "home": "GS",
+   "home_score": 106,
+   "live_win_prob_home": 0.3574,
+   "period": 4,
+   "status": "post",
+   "tip_utc": "2026-12-31T03:00:00Z"
   }
  ],
  "tek_pro": [
