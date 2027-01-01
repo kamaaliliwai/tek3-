@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_utc": "2027-01-01T16:32:57Z",
+ "updated_utc": "2027-01-01T17:15:55Z",
  "rule": "first pre-tip snapshot price of each TEK pick market; fixed unit tracked by the app",
  "markets": {
   "401910207-away-kalshi": {
@@ -812,6 +812,66 @@
    "edge_cents": -3.18,
    "home": "PHX",
    "away": "NY"
+  },
+  "401910236-away-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910236",
+   "side": "away",
+   "book": "kalshi",
+   "entry_cents": 31.0,
+   "entry_utc": "2027-01-01T17:15:56Z",
+   "tip_utc": "2027-01-02T00:30:00Z",
+   "source": "kalshi:KXNBAGAME-27JAN01ORLDET-DET / KXNBAGAME-27JAN01ORLDET-ORL (public markets list)",
+   "taker_fee_cents_per_share": 1.497,
+   "fair_cents": 30.76,
+   "edge_cents": -1.74,
+   "home": "DET",
+   "away": "ORL"
+  },
+  "401910237-away-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910237",
+   "side": "away",
+   "book": "kalshi",
+   "entry_cents": 23.0,
+   "entry_utc": "2027-01-01T17:15:56Z",
+   "tip_utc": "2027-01-02T00:30:00Z",
+   "source": "kalshi:KXNBAGAME-27JAN01LACTOR-TOR / KXNBAGAME-27JAN01LACTOR-LAC (public markets list)",
+   "taker_fee_cents_per_share": 1.24,
+   "fair_cents": 22.93,
+   "edge_cents": -1.31,
+   "home": "TOR",
+   "away": "LAC"
+  },
+  "401910239-home-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910239",
+   "side": "home",
+   "book": "kalshi",
+   "entry_cents": 86.0,
+   "entry_utc": "2027-01-01T17:15:56Z",
+   "tip_utc": "2027-01-02T01:30:00Z",
+   "source": "kalshi:KXNBAGAME-27JAN01DALHOU-HOU / KXNBAGAME-27JAN01DALHOU-DAL (public markets list)",
+   "taker_fee_cents_per_share": 0.843,
+   "fair_cents": 84.77,
+   "edge_cents": -2.07,
+   "home": "HOU",
+   "away": "DAL"
+  },
+  "401910240-away-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910240",
+   "side": "away",
+   "book": "kalshi",
+   "entry_cents": 78.0,
+   "entry_utc": "2027-01-01T17:15:56Z",
+   "tip_utc": "2027-01-02T02:30:00Z",
+   "source": "kalshi:KXNBAGAME-27JAN01BOSUTA-UTA / KXNBAGAME-27JAN01BOSUTA-BOS (public markets list)",
+   "taker_fee_cents_per_share": 1.201,
+   "fair_cents": 74.6,
+   "edge_cents": -4.6,
+   "home": "UTAH",
+   "away": "BOS"
   }
  }
 }
