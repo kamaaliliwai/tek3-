@@ -1412,8 +1412,20 @@
     "effective_cost": 0.6953,
     "pinnacle_fair": 0.72511
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2027-01-01T04:57:23Z",
+    "price": 0.68,
+    "size_at_best": 501.26,
+    "effective_cost": 0.6953,
+    "pinnacle_fair": 0.72511,
+    "closed_at": "2027-01-01T07:06:35Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": 0.02981,
+    "close_fair_over_entry_cost_pct": 4.287,
+    "market_close_minus_entry_price": 0.0
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1446,13 +1458,13 @@
  "progress": {
   "target": 300,
   "bets_logged": 19,
-  "with_clv": 18,
-  "avg_clv_pts": 2.436,
+  "with_clv": 19,
+  "avg_clv_pts": 2.464,
   "pct_positive_clv": 100.0,
   "settled": 17,
   "wins": 1,
   "losses": 14,
   "paper_pnl_units": -1.6827
  },
- "updated_at": "2027-01-01T05:55:19Z"
+ "updated_at": "2027-01-01T07:06:36Z"
 }
