@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_utc": "2027-01-01T18:57:39Z",
+ "updated_utc": "2027-01-01T19:35:06Z",
  "rule": "first pre-tip snapshot price of each TEK pick market; fixed unit tracked by the app",
  "markets": {
   "401910207-away-kalshi": {
@@ -962,6 +962,36 @@
    "edge_cents": 0.24,
    "home": "UTAH",
    "away": "BOS"
+  },
+  "401910238-away-kalshi": {
+   "model": "tek-nba",
+   "game_id": "401910238",
+   "side": "away",
+   "book": "kalshi",
+   "entry_cents": 84.0,
+   "entry_utc": "2027-01-01T19:35:08Z",
+   "tip_utc": "2027-01-02T01:00:00Z",
+   "source": "kalshi:KXNBAGAME-27JAN01PHIMIL-MIL / KXNBAGAME-27JAN01PHIMIL-PHI (public markets list)",
+   "taker_fee_cents_per_share": 0.941,
+   "fair_cents": 83.58,
+   "edge_cents": -1.36,
+   "home": "MIL",
+   "away": "PHI"
+  },
+  "401910238-home-polymarket_us": {
+   "model": "tek-nba",
+   "game_id": "401910238",
+   "side": "home",
+   "book": "polymarket_us",
+   "entry_cents": 16.3,
+   "entry_utc": "2027-01-01T19:35:08Z",
+   "tip_utc": "2027-01-02T01:00:00Z",
+   "source": "polymarket_us:aec-nba-phi-mil-2027-01-01-v2",
+   "taker_fee_cents_per_share": 1.501,
+   "fair_cents": 16.42,
+   "edge_cents": -1.38,
+   "home": "MIL",
+   "away": "PHI"
   }
  }
 }
