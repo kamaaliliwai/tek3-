@@ -10,22 +10,22 @@
   "https://www.instagram.com/reel/DhdlPb9RXUR/"
  ],
  "status": "SIM (UNPROVEN)",
- "generated_utc": "2026-12-31T14:35:51Z",
+ "generated_utc": "2027-01-01T14:34:17Z",
  "sources": [
   {
    "name": "nflverse nfldata games.csv (schedules + final scores; moneylines used only as the backtest benchmark)",
    "url": "https://github.com/nflverse/nfldata/raw/master/data/games.csv",
-   "updated_utc": "2026-12-31T14:35:20Z"
+   "updated_utc": "2027-01-01T14:05:20Z"
   },
   {
    "name": "nflverse-data stats_team_week_2026.csv (team passing/rushing per game)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
-   "updated_utc": "2026-12-31T10:02:23Z"
+   "updated_utc": "2027-01-01T10:02:14Z"
   },
   {
    "name": "nflverse-data stats_player_week_2026.csv (player rushing per game)",
    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-   "updated_utc": "2026-12-31T10:02:21Z"
+   "updated_utc": "2027-01-01T10:02:11Z"
   }
  ],
  "license": "nflverse data CC-BY 4.0 (credit nflverse)",
@@ -35,8 +35,8 @@
   "weight_rule": "weight = 0.5 ^ (games_ago / half_life); games_ago = 0 for the team's latest game; every 2026 game kept (REG + POST)",
   "score_rule": "projected points = average of the team's recency-weighted points scored and the opponent's recency-weighted points allowed (no home-field term: not in the source)",
   "win_rule": "home win % = Normal CDF(projected margin / sigma); sigma = root-mean-square of the walk-forward margin errors on completed 2026 games (fitted from data, not a constant)",
-  "sigma_pts": 13.27,
-  "sigma_games": 224,
+  "sigma_pts": 13.24,
+  "sigma_games": 225,
   "min_sigma_games": 32,
   "ypp_definitions": "pass yds/play = (passing yards - sack yards) / (attempts + sacks); rush yds/play = rushing yards / carries (includes QB runs); defense = what opponents gained",
   "player_rule": "Player reel (https://www.instagram.com/reel/DhdlPb9RXUR/): step 1 count model = recency-weighted mean targets (WR/TE) or carries (RB) per game he played, drawn as Poisson; step 2 = recency-weighted catch rate and yards per catch / per carry; step 3 = 20,000 game runs, projection = the average. Players: those with a target/carry in the team's latest game, top 3 WR/TE + top 2 RB (untuned). No injury news used. Poisson and the 50/50 score draw are our choices: the reel names a count model and a 20,000-run sim but gives no distribution.",
@@ -65,14 +65,14 @@
    "def_rush_ypp": 4.19
   },
   "BAL": {
-   "games": 15,
-   "last_game": "2026_16_CLE_BAL",
-   "pts_for": 21.58,
-   "pts_against": 25.08,
-   "off_pass_ypp": 6.01,
-   "off_rush_ypp": 4.18,
-   "def_pass_ypp": 5.66,
-   "def_rush_ypp": 3.41
+   "games": 16,
+   "last_game": "2026_17_BAL_CIN",
+   "pts_for": 23.01,
+   "pts_against": 27.1,
+   "off_pass_ypp": 6.45,
+   "off_rush_ypp": 4.6,
+   "def_pass_ypp": 5.81,
+   "def_rush_ypp": 3.4
   },
   "BUF": {
    "games": 15,
@@ -105,14 +105,14 @@
    "def_rush_ypp": 4.66
   },
   "CIN": {
-   "games": 15,
-   "last_game": "2026_16_CIN_IND",
-   "pts_for": 27.66,
-   "pts_against": 24.44,
-   "off_pass_ypp": 6.57,
-   "off_rush_ypp": 4.41,
-   "def_pass_ypp": 6.77,
-   "def_rush_ypp": 4.95
+   "games": 16,
+   "last_game": "2026_17_BAL_CIN",
+   "pts_for": 29.25,
+   "pts_against": 25.39,
+   "off_pass_ypp": 6.49,
+   "off_rush_ypp": 4.3,
+   "def_pass_ypp": 7.07,
+   "def_rush_ypp": 5.24
   },
   "CLE": {
    "games": 15,
@@ -367,132 +367,6 @@
  },
  "upcoming": [
   {
-   "nflverse_game_id": "2026_17_BAL_CIN",
-   "espn_id": "401873156",
-   "week": 17,
-   "game_type": "REG",
-   "gameday": "2026-12-31",
-   "gametime_et": "20:15",
-   "home": "CIN",
-   "away": "BAL",
-   "neutral": false,
-   "home_pts": 26.4,
-   "away_pts": 23.0,
-   "margin": 3.36,
-   "home_win_prob": 0.6,
-   "home_games_used": 15,
-   "away_games_used": 15,
-   "sim": {
-    "sims": 20000,
-    "home_win_prob": 0.586,
-    "most_likely_score": {
-     "away": 23,
-     "home": 20,
-     "pct": 4.71
-    },
-    "mean_home": 26.3,
-    "mean_away": 23.1,
-    "players": {
-     "home": [
-      {
-       "player": "Ja'Marr Chase",
-       "pos": "WR",
-       "games": 15,
-       "targets": 10.8,
-       "catches": 7.1,
-       "catch_rate": 0.657,
-       "yds_per_catch": 12.7,
-       "rec_yds": 90.5
-      },
-      {
-       "player": "Tee Higgins",
-       "pos": "WR",
-       "games": 13,
-       "targets": 5.9,
-       "catches": 4.2,
-       "catch_rate": 0.701,
-       "yds_per_catch": 14.9,
-       "rec_yds": 61.8
-      },
-      {
-       "player": "Mike Gesicki",
-       "pos": "TE",
-       "games": 14,
-       "targets": 2.9,
-       "catches": 1.6,
-       "catch_rate": 0.55,
-       "yds_per_catch": 14.0,
-       "rec_yds": 22.4
-      },
-      {
-       "player": "Samaje Perine",
-       "pos": "RB",
-       "games": 15,
-       "carries": 8.9,
-       "yds_per_carry": 4.73,
-       "rush_yds": 42.1
-      },
-      {
-       "player": "Kendall Milton",
-       "pos": "RB",
-       "games": 1,
-       "carries": 4.0,
-       "yds_per_carry": 4.25,
-       "rush_yds": 17.1
-      }
-     ],
-     "away": [
-      {
-       "player": "Zay Flowers",
-       "pos": "WR",
-       "games": 14,
-       "targets": 8.8,
-       "catches": 5.3,
-       "catch_rate": 0.602,
-       "yds_per_catch": 13.7,
-       "rec_yds": 72.6
-      },
-      {
-       "player": "Ja'Kobi Lane",
-       "pos": "WR",
-       "games": 8,
-       "targets": 6.1,
-       "catches": 3.6,
-       "catch_rate": 0.591,
-       "yds_per_catch": 17.0,
-       "rec_yds": 60.8
-      },
-      {
-       "player": "Mark Andrews",
-       "pos": "TE",
-       "games": 15,
-       "targets": 4.3,
-       "catches": 3.4,
-       "catch_rate": 0.801,
-       "yds_per_catch": 8.3,
-       "rec_yds": 28.3
-      },
-      {
-       "player": "Derrick Henry",
-       "pos": "RB",
-       "games": 15,
-       "carries": 15.5,
-       "yds_per_carry": 3.27,
-       "rush_yds": 50.7
-      },
-      {
-       "player": "Justice Hill",
-       "pos": "RB",
-       "games": 15,
-       "carries": 7.0,
-       "yds_per_carry": 7.45,
-       "rush_yds": 52.4
-      }
-     ]
-    }
-   }
-  },
-  {
    "nflverse_game_id": "2026_17_WAS_JAX",
    "espn_id": "401873160",
    "week": 17,
@@ -505,7 +379,7 @@
    "home_pts": 22.8,
    "away_pts": 19.4,
    "margin": 3.34,
-   "home_win_prob": 0.5994,
+   "home_win_prob": 0.5996,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -631,7 +505,7 @@
    "home_pts": 18.5,
    "away_pts": 23.6,
    "margin": -5.1,
-   "home_win_prob": 0.3504,
+   "home_win_prob": 0.3501,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -757,7 +631,7 @@
    "home_pts": 20.8,
    "away_pts": 25.7,
    "margin": -4.95,
-   "home_win_prob": 0.3546,
+   "home_win_prob": 0.3543,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -883,7 +757,7 @@
    "home_pts": 22.3,
    "away_pts": 23.8,
    "margin": -1.48,
-   "home_win_prob": 0.4556,
+   "home_win_prob": 0.4555,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -1009,7 +883,7 @@
    "home_pts": 22.7,
    "away_pts": 19.6,
    "margin": 3.08,
-   "home_win_prob": 0.5919,
+   "home_win_prob": 0.5921,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -1261,7 +1135,7 @@
    "home_pts": 18.5,
    "away_pts": 27.7,
    "margin": -9.17,
-   "home_win_prob": 0.2448,
+   "home_win_prob": 0.2444,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -1387,7 +1261,7 @@
    "home_pts": 21.5,
    "away_pts": 18.5,
    "margin": 2.96,
-   "home_win_prob": 0.5883,
+   "home_win_prob": 0.5885,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -1639,7 +1513,7 @@
    "home_pts": 18.8,
    "away_pts": 21.0,
    "margin": -2.2,
-   "home_win_prob": 0.4341,
+   "home_win_prob": 0.434,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -1757,7 +1631,7 @@
    "home_pts": 22.5,
    "away_pts": 27.4,
    "margin": -4.89,
-   "home_win_prob": 0.3562,
+   "home_win_prob": 0.356,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -2009,7 +1883,7 @@
    "home_pts": 26.3,
    "away_pts": 18.9,
    "margin": 7.4,
-   "home_win_prob": 0.7116,
+   "home_win_prob": 0.712,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -2135,7 +2009,7 @@
    "home_pts": 20.3,
    "away_pts": 24.5,
    "margin": -4.15,
-   "home_win_prob": 0.3774,
+   "home_win_prob": 0.3771,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -2379,7 +2253,7 @@
    "home_pts": 18.9,
    "away_pts": 29.9,
    "margin": -11.06,
-   "home_win_prob": 0.2022,
+   "home_win_prob": 0.2017,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -2502,69 +2376,69 @@
    "home": "BAL",
    "away": "PIT",
    "neutral": false,
-   "home_pts": 19.3,
-   "away_pts": 20.3,
-   "margin": -1.05,
-   "home_win_prob": 0.4685,
-   "home_games_used": 15,
+   "home_pts": 20.0,
+   "away_pts": 21.3,
+   "margin": -1.35,
+   "home_win_prob": 0.4595,
+   "home_games_used": 16,
    "away_games_used": 15,
    "sim": {
     "sims": 20000,
-    "home_win_prob": 0.4643,
+    "home_win_prob": 0.4639,
     "most_likely_score": {
      "away": 13,
      "home": 13,
-     "pct": 3.64
+     "pct": 3.08
     },
-    "mean_home": 19.3,
-    "mean_away": 20.3,
+    "mean_home": 20.0,
+    "mean_away": 21.3,
     "players": {
      "home": [
       {
        "player": "Zay Flowers",
        "pos": "WR",
-       "games": 14,
-       "targets": 8.8,
-       "catches": 5.3,
-       "catch_rate": 0.602,
-       "yds_per_catch": 13.7,
-       "rec_yds": 73.0
+       "games": 15,
+       "targets": 9.2,
+       "catches": 5.6,
+       "catch_rate": 0.609,
+       "yds_per_catch": 14.4,
+       "rec_yds": 81.0
       },
       {
        "player": "Ja'Kobi Lane",
        "pos": "WR",
-       "games": 8,
-       "targets": 6.1,
-       "catches": 3.6,
-       "catch_rate": 0.591,
-       "yds_per_catch": 17.0,
-       "rec_yds": 61.1
+       "games": 9,
+       "targets": 5.4,
+       "catches": 3.2,
+       "catch_rate": 0.601,
+       "yds_per_catch": 16.4,
+       "rec_yds": 53.0
       },
       {
        "player": "Mark Andrews",
        "pos": "TE",
-       "games": 15,
-       "targets": 4.3,
-       "catches": 3.4,
-       "catch_rate": 0.801,
-       "yds_per_catch": 8.3,
-       "rec_yds": 28.2
+       "games": 16,
+       "targets": 4.1,
+       "catches": 3.2,
+       "catch_rate": 0.784,
+       "yds_per_catch": 8.0,
+       "rec_yds": 25.4
       },
       {
        "player": "Derrick Henry",
        "pos": "RB",
-       "games": 15,
+       "games": 16,
        "carries": 15.6,
-       "yds_per_carry": 3.27,
-       "rush_yds": 50.9
+       "yds_per_carry": 3.89,
+       "rush_yds": 60.7
       },
       {
        "player": "Justice Hill",
        "pos": "RB",
-       "games": 15,
-       "carries": 7.0,
-       "yds_per_carry": 7.45,
-       "rush_yds": 52.4
+       "games": 16,
+       "carries": 7.5,
+       "yds_per_carry": 6.61,
+       "rush_yds": 49.7
       }
      ],
      "away": [
@@ -2583,28 +2457,28 @@
        "pos": "WR",
        "games": 14,
        "targets": 5.6,
-       "catches": 3.5,
+       "catches": 3.6,
        "catch_rate": 0.633,
        "yds_per_catch": 10.6,
-       "rec_yds": 37.7
+       "rec_yds": 37.8
       },
       {
        "player": "Max Hurleman",
        "pos": "WR",
        "games": 4,
        "targets": 2.9,
-       "catches": 1.9,
+       "catches": 2.0,
        "catch_rate": 0.66,
        "yds_per_catch": 13.7,
-       "rec_yds": 26.7
+       "rec_yds": 26.8
       },
       {
        "player": "Jaylen Warren",
        "pos": "RB",
        "games": 15,
-       "carries": 14.1,
+       "carries": 14.0,
        "yds_per_carry": 3.43,
-       "rush_yds": 48.4
+       "rush_yds": 48.1
       },
       {
        "player": "Rico Dowdle",
@@ -2757,7 +2631,7 @@
    "home_pts": 27.6,
    "away_pts": 19.3,
    "margin": 8.32,
-   "home_win_prob": 0.7347,
+   "home_win_prob": 0.7351,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -2880,69 +2754,69 @@
    "home": "CIN",
    "away": "CLE",
    "neutral": false,
-   "home_pts": 23.5,
-   "away_pts": 22.1,
-   "margin": 1.35,
-   "home_win_prob": 0.5404,
-   "home_games_used": 15,
+   "home_pts": 24.2,
+   "away_pts": 22.6,
+   "margin": 1.67,
+   "home_win_prob": 0.5501,
+   "home_games_used": 16,
    "away_games_used": 15,
    "sim": {
     "sims": 20000,
-    "home_win_prob": 0.5242,
+    "home_win_prob": 0.5349,
     "most_likely_score": {
      "away": 27,
-     "home": 10,
-     "pct": 2.89
+     "home": 23,
+     "pct": 2.68
     },
-    "mean_home": 23.4,
-    "mean_away": 22.1,
+    "mean_home": 24.2,
+    "mean_away": 22.5,
     "players": {
      "home": [
       {
        "player": "Ja'Marr Chase",
        "pos": "WR",
-       "games": 15,
-       "targets": 10.8,
-       "catches": 7.1,
-       "catch_rate": 0.657,
-       "yds_per_catch": 12.7,
-       "rec_yds": 90.5
+       "games": 16,
+       "targets": 12.4,
+       "catches": 8.0,
+       "catch_rate": 0.642,
+       "yds_per_catch": 13.4,
+       "rec_yds": 106.5
       },
       {
        "player": "Tee Higgins",
        "pos": "WR",
-       "games": 13,
-       "targets": 5.9,
-       "catches": 4.2,
-       "catch_rate": 0.701,
-       "yds_per_catch": 14.9,
-       "rec_yds": 61.8
+       "games": 14,
+       "targets": 7.4,
+       "catches": 4.7,
+       "catch_rate": 0.643,
+       "yds_per_catch": 15.0,
+       "rec_yds": 70.7
       },
       {
-       "player": "Mike Gesicki",
-       "pos": "TE",
-       "games": 14,
-       "targets": 2.9,
-       "catches": 1.6,
-       "catch_rate": 0.55,
-       "yds_per_catch": 14.0,
-       "rec_yds": 22.4
+       "player": "Andrei Iosivas",
+       "pos": "WR",
+       "games": 6,
+       "targets": 3.2,
+       "catches": 1.9,
+       "catch_rate": 0.588,
+       "yds_per_catch": 13.0,
+       "rec_yds": 24.7
+      },
+      {
+       "player": "Chase Brown",
+       "pos": "RB",
+       "games": 15,
+       "carries": 9.9,
+       "yds_per_carry": 4.42,
+       "rush_yds": 43.5
       },
       {
        "player": "Samaje Perine",
        "pos": "RB",
-       "games": 15,
-       "carries": 8.9,
-       "yds_per_carry": 4.73,
-       "rush_yds": 42.1
-      },
-      {
-       "player": "Kendall Milton",
-       "pos": "RB",
-       "games": 1,
-       "carries": 4.0,
-       "yds_per_carry": 4.25,
-       "rush_yds": 17.1
+       "games": 16,
+       "carries": 8.7,
+       "yds_per_carry": 4.42,
+       "rush_yds": 38.6
       }
      ],
      "away": [
@@ -2950,11 +2824,11 @@
        "player": "Harold Fannin Jr.",
        "pos": "TE",
        "games": 15,
-       "targets": 7.2,
+       "targets": 7.3,
        "catches": 5.4,
        "catch_rate": 0.751,
        "yds_per_catch": 12.4,
-       "rec_yds": 66.8
+       "rec_yds": 67.2
       },
       {
        "player": "KC Concepcion",
@@ -2964,7 +2838,7 @@
        "catches": 4.1,
        "catch_rate": 0.657,
        "yds_per_catch": 12.6,
-       "rec_yds": 51.6
+       "rec_yds": 52.0
       },
       {
        "player": "Denzel Boston",
@@ -2974,7 +2848,7 @@
        "catches": 2.9,
        "catch_rate": 0.585,
        "yds_per_catch": 14.2,
-       "rec_yds": 40.6
+       "rec_yds": 40.8
       },
       {
        "player": "Quinshon Judkins",
@@ -2982,15 +2856,15 @@
        "games": 12,
        "carries": 12.0,
        "yds_per_carry": 3.76,
-       "rush_yds": 45.1
+       "rush_yds": 45.0
       },
       {
        "player": "Raheim Sanders",
        "pos": "RB",
        "games": 9,
-       "carries": 8.2,
+       "carries": 8.1,
        "yds_per_carry": 3.76,
-       "rush_yds": 30.7
+       "rush_yds": 30.6
       }
      ]
     }
@@ -3009,7 +2883,7 @@
    "home_pts": 25.3,
    "away_pts": 21.5,
    "margin": 3.81,
-   "home_win_prob": 0.6129,
+   "home_win_prob": 0.6131,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3135,7 +3009,7 @@
    "home_pts": 22.4,
    "away_pts": 24.2,
    "margin": -1.79,
-   "home_win_prob": 0.4464,
+   "home_win_prob": 0.4463,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3253,7 +3127,7 @@
    "home_pts": 23.3,
    "away_pts": 19.3,
    "margin": 3.95,
-   "home_win_prob": 0.617,
+   "home_win_prob": 0.6172,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3371,7 +3245,7 @@
    "home_pts": 18.9,
    "away_pts": 25.7,
    "margin": -6.82,
-   "home_win_prob": 0.3036,
+   "home_win_prob": 0.3032,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3497,7 +3371,7 @@
    "home_pts": 24.5,
    "away_pts": 19.0,
    "margin": 5.53,
-   "home_win_prob": 0.6615,
+   "home_win_prob": 0.6618,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3623,7 +3497,7 @@
    "home_pts": 17.9,
    "away_pts": 21.8,
    "margin": -3.86,
-   "home_win_prob": 0.3856,
+   "home_win_prob": 0.3854,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3749,7 +3623,7 @@
    "home_pts": 20.2,
    "away_pts": 22.3,
    "margin": -2.11,
-   "home_win_prob": 0.4368,
+   "home_win_prob": 0.4367,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -3875,7 +3749,7 @@
    "home_pts": 22.5,
    "away_pts": 19.4,
    "margin": 3.09,
-   "home_win_prob": 0.592,
+   "home_win_prob": 0.5922,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -4001,7 +3875,7 @@
    "home_pts": 24.1,
    "away_pts": 24.8,
    "margin": -0.61,
-   "home_win_prob": 0.4817,
+   "home_win_prob": 0.4816,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -4127,7 +4001,7 @@
    "home_pts": 22.8,
    "away_pts": 20.5,
    "margin": 2.25,
-   "home_win_prob": 0.5673,
+   "home_win_prob": 0.5675,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -4253,7 +4127,7 @@
    "home_pts": 26.3,
    "away_pts": 23.9,
    "margin": 2.41,
-   "home_win_prob": 0.572,
+   "home_win_prob": 0.5722,
    "home_games_used": 15,
    "away_games_used": 15,
    "sim": {
@@ -4370,27 +4244,27 @@
  "backtest": {
   "how": "Walk-forward, out-of-sample only: every 2026 game is projected from games played before it; the win-% spread (sigma) uses only earlier games' errors and starts once 32 are available. Half-life was NOT tuned on these games (fixed before testing). Ties count as half a win in log loss and are left out of accuracy.",
   "first_week": 4,
-  "last_week": 16,
+  "last_week": 17,
   "model": {
-   "games": 192,
-   "log_loss": 0.6299,
-   "accuracy_pct": 65.8,
-   "brier": 0.2173
+   "games": 193,
+   "log_loss": 0.6292,
+   "accuracy_pct": 66.0,
+   "brier": 0.217
   },
   "model_same_games_as_market": {
-   "games": 192,
-   "log_loss": 0.6299,
-   "accuracy_pct": 65.8,
-   "brier": 0.2173
+   "games": 193,
+   "log_loss": 0.6292,
+   "accuracy_pct": 66.0,
+   "brier": 0.217
   },
   "market_benchmark": {
-   "games": 192,
-   "log_loss": 0.5944,
-   "accuracy_pct": 68.9,
-   "brier": 0.2013
+   "games": 193,
+   "log_loss": 0.5924,
+   "accuracy_pct": 69.1,
+   "brier": 0.2004
   },
   "market_benchmark_source": "nfldata games.csv home/away moneyline, de-vigged (multiplicative)",
   "score_mae_pts_per_team": 7.49
  },
- "completed_games": 240
+ "completed_games": 241
 }
