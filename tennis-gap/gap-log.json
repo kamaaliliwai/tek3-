@@ -1356,7 +1356,12 @@
     "close_fair_over_entry_cost_pct": 9.941,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXUNITEDCUPMATCH-26DEC31VEKPUT-VEK result=no",
+    "seen": "2027-01-01T08:14:48Z",
+    "paper_pnl_per_contract": -0.36846
+   },
    "links": {
     "kalshi": {
      "event": "KXUNITEDCUPMATCH-26DEC31VEKPUT",
@@ -1426,7 +1431,12 @@
     "close_fair_over_entry_cost_pct": 4.287,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXITFWMATCH-27JAN01NEPYAS-NEP result=no",
+    "seen": "2027-01-01T08:14:48Z",
+    "paper_pnl_per_contract": -0.6953
+   },
    "links": {
     "kalshi": {
      "event": "KXITFWMATCH-27JAN01NEPYAS",
@@ -1461,10 +1471,10 @@
   "with_clv": 19,
   "avg_clv_pts": 2.464,
   "pct_positive_clv": 100.0,
-  "settled": 17,
+  "settled": 19,
   "wins": 1,
-  "losses": 14,
-  "paper_pnl_units": -1.6827
+  "losses": 16,
+  "paper_pnl_units": -2.7465
  },
- "updated_at": "2027-01-01T07:06:36Z"
+ "updated_at": "2027-01-01T08:14:49Z"
 }
