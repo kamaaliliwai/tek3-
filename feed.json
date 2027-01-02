@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T04:16:16Z",
- "run_type": "live",
+ "generated_at": "2027-01-02T04:26:33Z",
+ "run_type": "pretip",
  "config": {
   "paper_bankroll": 2000,
   "unit": 100,
@@ -12,141 +12,141 @@
  "scan": {
   "date_hst": "2027-01-01",
   "games_scanned": 6,
-  "orb_qualified": 1,
-  "tek_qualified": 6
+  "tek_qualified": 6,
+  "orb_qualified": 1
  },
  "games": [
   {
-   "away": "SA",
-   "away_score": 120,
-   "books": {
-    "kalshi": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
-     "home_bid": null,
-     "source": "kalshi:KXNBAGAME-27JAN01SASWAS",
-     "ts": "2027-01-02T03:21:47Z"
-    },
-    "polymarket_us": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
-     "home_bid": null,
-     "source": null,
-     "ts": null
-    },
-    "prophetx": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
-     "home_bid": null,
-     "source": null,
-     "ts": null
-    }
-   },
-   "clock": "12:00",
    "game_id": "401910235",
    "home": "WSH",
-   "home_score": 101,
-   "live_win_prob_home": 0.001,
-   "period": 4,
+   "away": "SA",
+   "tip_utc": "2027-01-01T22:00:00Z",
    "status": "post",
-   "tip_utc": "2027-01-01T22:00:00Z"
-  },
-  {
-   "away": "ORL",
-   "away_score": 104,
+   "home_score": 101,
+   "away_score": 120,
+   "period": 4,
+   "clock": "12:00",
    "books": {
-    "kalshi": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
-     "home_bid": null,
-     "source": "kalshi:KXNBAGAME-27JAN01ORLDET",
-     "ts": "2027-01-02T03:21:49Z"
-    },
     "polymarket_us": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
      "home_bid": null,
-     "source": "polymarket_us:aec-nba-orl-det-2027-01-01-v2",
-     "ts": "2027-01-02T03:21:49Z"
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": null,
+     "ts": null
+    },
+    "kalshi": {
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": "kalshi:KXNBAGAME-27JAN01SASWAS",
+     "ts": "2027-01-02T04:26:24Z"
     },
     "prophetx": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
      "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
      "source": null,
      "ts": null
     }
    },
-   "clock": "12:00",
+   "live_win_prob_home": 0.001
+  },
+  {
    "game_id": "401910236",
    "home": "DET",
-   "home_score": 119,
-   "live_win_prob_home": 0.8844,
-   "period": 4,
+   "away": "ORL",
+   "tip_utc": "2027-01-02T00:30:00Z",
    "status": "post",
-   "tip_utc": "2027-01-02T00:30:00Z"
-  },
-  {
-   "away": "LAC",
-   "away_score": 95,
+   "home_score": 119,
+   "away_score": 104,
+   "period": 4,
+   "clock": "12:00",
    "books": {
-    "kalshi": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
-     "home_bid": null,
-     "source": "kalshi:KXNBAGAME-27JAN01LACTOR",
-     "ts": "2027-01-02T03:21:49Z"
-    },
     "polymarket_us": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
      "home_bid": null,
-     "source": "polymarket_us:aec-nba-lac-tor-2027-01-01-v2",
-     "ts": "2027-01-02T03:21:50Z"
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": null,
+     "ts": null
+    },
+    "kalshi": {
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": "kalshi:KXNBAGAME-27JAN01ORLDET",
+     "ts": "2027-01-02T04:26:24Z"
     },
     "prophetx": {
-     "away_ask": null,
-     "away_bid": null,
-     "depth_away": null,
-     "depth_home": null,
-     "home_ask": null,
      "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
      "source": null,
      "ts": null
     }
    },
-   "clock": "0.0",
+   "live_win_prob_home": 0.8844
+  },
+  {
    "game_id": "401910237",
    "home": "TOR",
-   "home_score": 130,
-   "live_win_prob_home": 0.9674,
-   "period": 4,
+   "away": "LAC",
+   "tip_utc": "2027-01-02T00:30:00Z",
    "status": "post",
-   "tip_utc": "2027-01-02T00:30:00Z"
+   "home_score": 130,
+   "away_score": 95,
+   "period": 4,
+   "clock": "12:00",
+   "books": {
+    "polymarket_us": {
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": null,
+     "ts": null
+    },
+    "kalshi": {
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": "kalshi:KXNBAGAME-27JAN01LACTOR",
+     "ts": "2027-01-02T04:26:25Z"
+    },
+    "prophetx": {
+     "home_bid": null,
+     "home_ask": null,
+     "away_bid": null,
+     "away_ask": null,
+     "depth_home": null,
+     "depth_away": null,
+     "source": null,
+     "ts": null
+    }
+   },
+   "live_win_prob_home": 0.9674
   },
   {
    "game_id": "401910238",
@@ -177,7 +177,7 @@
      "depth_home": null,
      "depth_away": null,
      "source": "kalshi:KXNBAGAME-27JAN01PHIMIL",
-     "ts": "2027-01-02T04:16:07Z"
+     "ts": "2027-01-02T04:26:26Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -201,7 +201,7 @@
    "home_score": 104,
    "away_score": 114,
    "period": 4,
-   "clock": "0.0",
+   "clock": "12:00",
    "books": {
     "polymarket_us": {
      "home_bid": null,
@@ -210,8 +210,8 @@
      "away_ask": null,
      "depth_home": null,
      "depth_away": null,
-     "source": "polymarket_us:aec-nba-dal-hou-2027-01-01-v2",
-     "ts": "2027-01-02T04:16:08Z"
+     "source": null,
+     "ts": null
     },
     "kalshi": {
      "home_bid": null,
@@ -221,7 +221,7 @@
      "depth_home": null,
      "depth_away": null,
      "source": "kalshi:KXNBAGAME-27JAN01DALHOU",
-     "ts": "2027-01-02T04:16:07Z"
+     "ts": "2027-01-02T04:26:26Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -242,30 +242,30 @@
    "away": "BOS",
    "tip_utc": "2027-01-02T02:30:00Z",
    "status": "in",
-   "home_score": 81,
-   "away_score": 88,
+   "home_score": 88,
+   "away_score": 97,
    "period": 3,
-   "clock": "5:00",
+   "clock": "0.1",
    "books": {
     "polymarket_us": {
-     "home_bid": 13.0,
-     "home_ask": 13.1,
-     "away_bid": 86.9,
-     "away_ask": 87.0,
-     "depth_home": 117643.38,
-     "depth_away": 54025.77,
+     "home_bid": 8.4,
+     "home_ask": 8.5,
+     "away_bid": 91.5,
+     "away_ask": 91.6,
+     "depth_home": 175203.54,
+     "depth_away": 190990.09,
      "source": "polymarket_us:aec-nba-bos-uta-2027-01-01-v2",
-     "ts": "2027-01-02T04:16:08Z"
+     "ts": "2027-01-02T04:26:27Z"
     },
     "kalshi": {
-     "home_bid": 13.0,
-     "home_ask": 14.0,
-     "away_bid": 86.0,
-     "away_ask": 87.0,
-     "depth_home": 525861.77,
-     "depth_away": 357004.59,
+     "home_bid": 8.0,
+     "home_ask": 9.0,
+     "away_bid": 91.0,
+     "away_ask": 92.0,
+     "depth_home": 1272605.28,
+     "depth_away": 946405.03,
      "source": "kalshi:KXNBAGAME-27JAN01BOSUTA",
-     "ts": "2027-01-02T04:16:08Z"
+     "ts": "2027-01-02T04:26:27Z"
     },
     "prophetx": {
      "home_bid": null,
@@ -278,7 +278,7 @@
      "ts": null
     }
    },
-   "live_win_prob_home": 0.1638
+   "live_win_prob_home": 0.0815
   }
  ],
  "tek_pro": [
@@ -3270,7 +3270,7 @@
     "fill_B": false,
     "fill_B_utc": null,
     "fill_status": "none",
-    "live_win_prob": 0.1638,
+    "live_win_prob": 0.0815,
     "signal": null,
     "signal_utc": null,
     "slippage_cents": null,
