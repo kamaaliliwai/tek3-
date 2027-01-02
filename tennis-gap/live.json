@@ -1,7 +1,7 @@
 {
  "schema": "tennis-gap/live v1",
- "generated_at": "2027-01-02T07:51:16Z",
- "run_started_at": "2027-01-02T07:51:00Z",
+ "generated_at": "2027-01-02T08:42:14Z",
+ "run_started_at": "2027-01-02T08:41:54Z",
  "paper_only": true,
  "method": {
   "fair": "Pinnacle no-vig, proportional (multiplicative): p_i = (1/d_i)/sum(1/d_j)",
@@ -21,81 +21,66 @@
   },
   "kalshi": {
    "ok": true,
-   "calls": 41,
+   "calls": 50,
    "errors": []
   },
   "polymarket_us": {
    "ok": true,
-   "calls": 28,
+   "calls": 33,
    "errors": []
   }
  },
  "counts": {
-  "pinnacle_singles_with_ml": 15,
+  "pinnacle_singles_with_ml": 20,
   "kalshi_open_match_events": 49,
-  "polymarket_us_open_match_markets": 405,
-  "matched_matches": 15,
-  "matched_kalshi": 13,
-  "matched_polymarket_us": 15,
-  "matched_both": 13,
-  "pre_match_quoted": 15
+  "polymarket_us_open_match_markets": 421,
+  "matched_matches": 20,
+  "matched_kalshi": 18,
+  "matched_polymarket_us": 20,
+  "matched_both": 18,
+  "pre_match_quoted": 20
  },
  "flags_this_run": [],
  "flags_now": [],
  "top_gaps": [
   {
    "source": "kalshi",
-   "player": "Philip Sekulic",
-   "time": "2027-01-02T07:51:11Z",
-   "pinnacle_fair": 0.23307,
-   "pinnacle_american": 313,
-   "price": 0.22,
-   "size": 1663.93,
-   "contract": "KXATPMATCH-27JAN01DROSEK-SEK YES",
+   "player": "Aishi Das",
+   "time": "2027-01-02T08:42:11Z",
+   "pinnacle_fair": 0.16176,
+   "pinnacle_american": 491,
+   "price": 0.14,
+   "size": 933.91,
+   "contract": "KXWTAMATCH-27JAN02PIGDAS-DAS YES",
    "paper_contracts": 100,
-   "fee_total": 1.21,
-   "effective_cost": 0.2321,
-   "gap": 0.00097,
-   "idx_k": 0
-  },
-  {
-   "source": "kalshi",
-   "player": "Yulia Putintseva",
-   "time": "2027-01-02T07:51:11Z",
-   "pinnacle_fair": 0.12597,
-   "pinnacle_american": 670,
-   "price": 0.12,
-   "size": 5195.53,
-   "contract": "KXWTAMATCH-27JAN02GAUPUT-PUT YES",
-   "paper_contracts": 100,
-   "fee_total": 0.74,
-   "effective_cost": 0.1274,
-   "gap": -0.00143,
-   "idx_k": 0
-  },
-  {
-   "source": "kalshi",
-   "player": "Gabriele Bosio",
-   "time": "2027-01-02T07:51:13Z",
-   "pinnacle_fair": 0.20936,
-   "pinnacle_american": 356,
-   "price": 0.2,
-   "size": 27.0,
-   "contract": "KXITFMATCH-27JAN02RAHBOS-RAH NO",
-   "paper_contracts": 27.0,
-   "fee_total": 0.31,
-   "effective_cost": 0.21148,
-   "gap": -0.00212,
+   "fee_total": 0.85,
+   "effective_cost": 0.1485,
+   "gap": 0.01326,
    "idx_k": 1
   },
   {
    "source": "polymarket_us",
+   "player": "Aishi Das",
+   "time": "2027-01-02T08:42:11Z",
+   "pinnacle_fair": 0.16176,
+   "pinnacle_american": 491,
+   "price": 0.14,
+   "size": 1273.14,
+   "contract": "aec-wta-lispig-aisdas-2027-01-02 SHORT",
+   "paper_contracts": 100,
+   "fee_total": 1.3244,
+   "effective_cost": 0.15324,
+   "gap": 0.00852,
+   "idx_p": 1
+  },
+  {
+   "source": "polymarket_us",
    "player": "Alexander Shevchenko",
-   "time": "2027-01-02T07:51:12Z",
+   "time": "2027-01-02T08:42:06Z",
    "pinnacle_fair": 0.13985,
    "pinnacle_american": 596,
    "price": 0.13,
-   "size": 4695.07,
+   "size": 6640.75,
    "contract": "aec-atp-benshe-aleshe-2027-01-02 SHORT",
    "paper_contracts": 100,
    "fee_total": 1.2441,
@@ -105,27 +90,12 @@
   },
   {
    "source": "kalshi",
-   "player": "Solana Sierra",
-   "time": "2027-01-02T07:51:14Z",
-   "pinnacle_fair": 0.13521,
-   "pinnacle_american": 617,
-   "price": 0.13,
-   "size": 1161.0,
-   "contract": "KXWTAMATCH-27JAN02MERSIE-SIE YES",
-   "paper_contracts": 100,
-   "fee_total": 0.8,
-   "effective_cost": 0.138,
-   "gap": -0.00279,
-   "idx_k": 0
-  },
-  {
-   "source": "kalshi",
    "player": "Tamara Korpatsch",
-   "time": "2027-01-02T07:51:15Z",
+   "time": "2027-01-02T08:42:14Z",
    "pinnacle_fair": 0.1343,
    "pinnacle_american": 622,
    "price": 0.13,
-   "size": 8514.2,
+   "size": 8340.37,
    "contract": "KXWTAMATCH-27JAN02KORBEN-KOR YES",
    "paper_contracts": 100,
    "fee_total": 0.8,
@@ -134,39 +104,54 @@
    "idx_k": 0
   },
   {
-   "source": "polymarket_us",
-   "player": "Philip Sekulic",
-   "time": "2027-01-02T07:51:11Z",
-   "pinnacle_fair": 0.23307,
-   "pinnacle_american": 313,
-   "price": 0.22,
-   "size": 3898.67,
-   "contract": "aec-atp-titdro-phisek-2027-01-01 SHORT",
-   "paper_contracts": 100,
-   "fee_total": 1.8876,
-   "effective_cost": 0.23888,
-   "gap": -0.00581,
-   "idx_p": 1
+   "source": "kalshi",
+   "player": "Gabriele Bosio",
+   "time": "2027-01-02T08:42:07Z",
+   "pinnacle_fair": 0.20798,
+   "pinnacle_american": 359,
+   "price": 0.2,
+   "size": 11.0,
+   "contract": "KXITFMATCH-27JAN02RAHBOS-RAH NO",
+   "paper_contracts": 11.0,
+   "fee_total": 0.13,
+   "effective_cost": 0.21182,
+   "gap": -0.00384,
+   "idx_k": 1
   },
   {
-   "source": "polymarket_us",
+   "source": "kalshi",
    "player": "Solana Sierra",
-   "time": "2027-01-02T07:51:14Z",
-   "pinnacle_fair": 0.13521,
-   "pinnacle_american": 617,
+   "time": "2027-01-02T08:42:13Z",
+   "pinnacle_fair": 0.13392,
+   "pinnacle_american": 624,
    "price": 0.13,
-   "size": 20.0,
-   "contract": "aec-wta-elimer-solsie-2027-01-02 SHORT",
-   "paper_contracts": 20.0,
-   "fee_total": 0.24882,
-   "effective_cost": 0.14244,
-   "gap": -0.00723,
-   "idx_p": 1
+   "size": 1110.0,
+   "contract": "KXWTAMATCH-27JAN02MERSIE-SIE YES",
+   "paper_contracts": 100,
+   "fee_total": 0.8,
+   "effective_cost": 0.138,
+   "gap": -0.00408,
+   "idx_k": 0
+  },
+  {
+   "source": "kalshi",
+   "player": "Mai Hontama",
+   "time": "2027-01-02T08:42:09Z",
+   "pinnacle_fair": 0.5,
+   "pinnacle_american": -109,
+   "price": 0.49,
+   "size": 25.0,
+   "contract": "KXWTAMATCH-27JAN02MARHON-MAR NO",
+   "paper_contracts": 25.0,
+   "fee_total": 0.44,
+   "effective_cost": 0.5076,
+   "gap": -0.0076,
+   "idx_k": 1
   },
   {
    "source": "polymarket_us",
    "player": "Tamara Korpatsch",
-   "time": "2027-01-02T07:51:15Z",
+   "time": "2027-01-02T08:42:14Z",
    "pinnacle_fair": 0.1343,
    "pinnacle_american": 622,
    "price": 0.13,
@@ -181,11 +166,11 @@
   {
    "source": "kalshi",
    "player": "Toufik Sahtali",
-   "time": "2027-01-02T07:51:12Z",
+   "time": "2027-01-02T08:42:08Z",
    "pinnacle_fair": 0.33732,
    "pinnacle_american": 183,
    "price": 0.33,
-   "size": 1048.52,
+   "size": 1404.23,
    "contract": "KXITFMATCH-27JAN02NAWSAH-SAH YES",
    "paper_contracts": 100,
    "fee_total": 1.55,
@@ -194,286 +179,97 @@
    "idx_k": 0
   },
   {
-   "source": "polymarket_us",
-   "player": "Gabriele Bosio",
-   "time": "2027-01-02T07:51:13Z",
-   "pinnacle_fair": 0.20936,
-   "pinnacle_american": 356,
-   "price": 0.2,
-   "size": 515.58,
-   "contract": "aec-itfme-kasrah-gabbos-2027-01-02 SHORT",
-   "paper_contracts": 100,
-   "fee_total": 1.76,
-   "effective_cost": 0.2176,
-   "gap": -0.00824,
-   "idx_p": 1
-  },
-  {
    "source": "kalshi",
-   "player": "Maria Sholokhova",
-   "time": "2027-01-02T07:51:12Z",
-   "pinnacle_fair": 0.62732,
-   "pinnacle_american": -192,
-   "price": 0.62,
-   "size": 106.31,
-   "contract": "KXITFWMATCH-27JAN02SHOKUM-KUM NO",
-   "paper_contracts": 100,
-   "fee_total": 1.65,
-   "effective_cost": 0.6365,
-   "gap": -0.00918,
+   "player": "Mary Stoiana",
+   "time": "2027-01-02T08:42:10Z",
+   "pinnacle_fair": 0.65748,
+   "pinnacle_american": -218,
+   "price": 0.65,
+   "size": 62.0,
+   "contract": "KXWTAMATCH-27JAN02STOSIS-STO YES",
+   "paper_contracts": 62.0,
+   "fee_total": 0.99,
+   "effective_cost": 0.66597,
+   "gap": -0.00849,
    "idx_k": 0
   },
   {
    "source": "kalshi",
+   "player": "Yulia Putintseva",
+   "time": "2027-01-02T08:42:06Z",
+   "pinnacle_fair": 0.12948,
+   "pinnacle_american": 649,
+   "price": 0.13,
+   "size": 13939.23,
+   "contract": "KXWTAMATCH-27JAN02GAUPUT-PUT YES",
+   "paper_contracts": 100,
+   "fee_total": 0.8,
+   "effective_cost": 0.138,
+   "gap": -0.00852,
+   "idx_k": 0
+  },
+  {
+   "source": "polymarket_us",
+   "player": "Solana Sierra",
+   "time": "2027-01-02T08:42:13Z",
+   "pinnacle_fair": 0.13392,
+   "pinnacle_american": 624,
+   "price": 0.13,
+   "size": 57.0,
+   "contract": "aec-wta-elimer-solsie-2027-01-02 SHORT",
+   "paper_contracts": 57.0,
+   "fee_total": 0.709137,
+   "effective_cost": 0.14244,
+   "gap": -0.00852,
+   "idx_p": 1
+  },
+  {
+   "source": "polymarket_us",
+   "player": "Gabriele Bosio",
+   "time": "2027-01-02T08:42:07Z",
+   "pinnacle_fair": 0.20798,
+   "pinnacle_american": 359,
+   "price": 0.2,
+   "size": 510.66,
+   "contract": "aec-itfme-kasrah-gabbos-2027-01-02 SHORT",
+   "paper_contracts": 100,
+   "fee_total": 1.76,
+   "effective_cost": 0.2176,
+   "gap": -0.00962,
+   "idx_p": 1
+  },
+  {
+   "source": "kalshi",
+   "player": "Stefano Travaglia",
+   "time": "2027-01-02T08:42:12Z",
+   "pinnacle_fair": 0.36605,
+   "pinnacle_american": 162,
+   "price": 0.36,
+   "size": 1353.76,
+   "contract": "KXATPMATCH-27JAN02TRAYUN-TRA YES",
+   "paper_contracts": 100,
+   "fee_total": 1.62,
+   "effective_cost": 0.3762,
+   "gap": -0.01015,
+   "idx_k": 1
+  },
+  {
+   "source": "kalshi",
    "player": "Tomas Martin Etcheverry",
-   "time": "2027-01-02T07:51:14Z",
+   "time": "2027-01-02T08:42:11Z",
    "pinnacle_fair": 0.39513,
    "pinnacle_american": 147,
    "price": 0.39,
-   "size": 160.0,
+   "size": 159.39,
    "contract": "KXATPMATCH-27JAN02BLOETC-ETC YES",
    "paper_contracts": 100,
    "fee_total": 1.67,
    "effective_cost": 0.4067,
    "gap": -0.01157,
    "idx_k": 0
-  },
-  {
-   "source": "kalshi",
-   "player": "Coco Gauff",
-   "time": "2027-01-02T07:51:11Z",
-   "pinnacle_fair": 0.87403,
-   "pinnacle_american": -911,
-   "price": 0.88,
-   "size": 1061.04,
-   "contract": "KXWTAMATCH-27JAN02GAUPUT-GAU YES",
-   "paper_contracts": 100,
-   "fee_total": 0.74,
-   "effective_cost": 0.8874,
-   "gap": -0.01337,
-   "idx_k": 1
-  },
-  {
-   "source": "kalshi",
-   "player": "Amarni Banks",
-   "time": "2027-01-02T07:51:13Z",
-   "pinnacle_fair": 0.76844,
-   "pinnacle_american": -414,
-   "price": 0.77,
-   "size": 817.02,
-   "contract": "KXITFWMATCH-27JAN02CIRBAN-CIR NO",
-   "paper_contracts": 100,
-   "fee_total": 1.24,
-   "effective_cost": 0.7824,
-   "gap": -0.01396,
-   "idx_k": 1
   }
  ],
  "matches": [
-  {
-   "pin_id": "1642663369",
-   "league": "United Cup Men Singles - Round Robin",
-   "match": "Jiri Lehecka vs Stefanos Tsitsipas",
-   "scheduled_start": "2027-01-02T08:00:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Jiri Lehecka",
-    "away": "Stefanos Tsitsipas",
-    "home_american": -173,
-    "away_american": 156,
-    "overround": 0.02432,
-    "fair_home": 0.61865,
-    "fair_away": 0.38135
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXATPMATCH-27JAN02LEHTSI",
-     "tickers": [
-      "KXATPMATCH-27JAN02LEHTSI-TSI",
-      "KXATPMATCH-27JAN02LEHTSI-LEH"
-     ],
-     "names": [
-      "Stefanos Tsitsipas",
-      "Jiri Lehecka"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-atp-jirleh-stetsi-2027-01-02",
-     "names": [
-      "Jiri Lehecka",
-      "Stefanos Tsitsipas"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Jiri Lehecka",
-     "time": "2027-01-02T07:51:10Z",
-     "pinnacle_fair": 0.61865,
-     "pinnacle_american": -173,
-     "price": 0.64,
-     "size": 2826.56,
-     "contract": "KXATPMATCH-27JAN02LEHTSI-LEH YES",
-     "paper_contracts": 100,
-     "fee_total": 1.62,
-     "effective_cost": 0.6562,
-     "gap": -0.03755,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Stefanos Tsitsipas",
-     "time": "2027-01-02T07:51:10Z",
-     "pinnacle_fair": 0.38135,
-     "pinnacle_american": 156,
-     "price": 0.38,
-     "size": 3132.08,
-     "contract": "KXATPMATCH-27JAN02LEHTSI-TSI YES",
-     "paper_contracts": 100,
-     "fee_total": 1.65,
-     "effective_cost": 0.3965,
-     "gap": -0.01515,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Jiri Lehecka",
-     "time": "2027-01-02T07:51:10Z",
-     "pinnacle_fair": 0.61865,
-     "pinnacle_american": -173,
-     "price": 0.63,
-     "size": 31.0,
-     "contract": "aec-atp-jirleh-stetsi-2027-01-02 LONG",
-     "paper_contracts": 31.0,
-     "fee_total": 0.794871,
-     "effective_cost": 0.65564,
-     "gap": -0.03699,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Stefanos Tsitsipas",
-     "time": "2027-01-02T07:51:10Z",
-     "pinnacle_fair": 0.38135,
-     "pinnacle_american": 156,
-     "price": 0.38,
-     "size": 6383.18,
-     "contract": "aec-atp-jirleh-stetsi-2027-01-02 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 2.5916,
-     "effective_cost": 0.40592,
-     "gap": -0.02457,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642778017",
-   "league": "ATP Brisbane - Qualifiers",
-   "match": "Titouan Droguet vs Philip Sekulic",
-   "scheduled_start": "2027-01-02T08:20:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Titouan Droguet",
-    "away": "Philip Sekulic",
-    "home_american": -392,
-    "away_american": 313,
-    "overround": 0.03888,
-    "fair_home": 0.76693,
-    "fair_away": 0.23307
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXATPMATCH-27JAN01DROSEK",
-     "tickers": [
-      "KXATPMATCH-27JAN01DROSEK-SEK",
-      "KXATPMATCH-27JAN01DROSEK-DRO"
-     ],
-     "names": [
-      "Philip Sekulic",
-      "Titouan Droguet"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-atp-titdro-phisek-2027-01-01",
-     "names": [
-      "Titouan Droguet",
-      "Philip Sekulic"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Titouan Droguet",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.76693,
-     "pinnacle_american": -392,
-     "price": 0.79,
-     "size": 1964.44,
-     "contract": "KXATPMATCH-27JAN01DROSEK-DRO YES",
-     "paper_contracts": 100,
-     "fee_total": 1.17,
-     "effective_cost": 0.8017,
-     "gap": -0.03477,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Philip Sekulic",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.23307,
-     "pinnacle_american": 313,
-     "price": 0.22,
-     "size": 1663.93,
-     "contract": "KXATPMATCH-27JAN01DROSEK-SEK YES",
-     "paper_contracts": 100,
-     "fee_total": 1.21,
-     "effective_cost": 0.2321,
-     "gap": 0.00097,
-     "idx_k": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Titouan Droguet",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.76693,
-     "pinnacle_american": -392,
-     "price": 0.79,
-     "size": 1722.97,
-     "contract": "aec-atp-titdro-phisek-2027-01-01 LONG",
-     "paper_contracts": 100,
-     "fee_total": 1.8249,
-     "effective_cost": 0.80825,
-     "gap": -0.04132,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Philip Sekulic",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.23307,
-     "pinnacle_american": 313,
-     "price": 0.22,
-     "size": 3898.67,
-     "contract": "aec-atp-titdro-phisek-2027-01-01 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 1.8876,
-     "effective_cost": 0.23888,
-     "gap": -0.00581,
-     "idx_p": 1
-    }
-   ]
-  },
   {
    "pin_id": "1642702949",
    "league": "United Cup Women Singles - Round Robin",
@@ -483,11 +279,11 @@
    "pinnacle": {
     "home": "Coco Gauff",
     "away": "Yulia Putintseva",
-    "home_american": -911,
-    "away_american": 670,
-    "overround": 0.03096,
-    "fair_home": 0.87403,
-    "fair_away": 0.12597
+    "home_american": -877,
+    "away_american": 649,
+    "overround": 0.03116,
+    "fair_home": 0.87052,
+    "fair_away": 0.12948
    },
    "links": {
     "kalshi": {
@@ -517,163 +313,61 @@
     {
      "source": "kalshi",
      "player": "Coco Gauff",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.87403,
-     "pinnacle_american": -911,
+     "time": "2027-01-02T08:42:06Z",
+     "pinnacle_fair": 0.87052,
+     "pinnacle_american": -877,
      "price": 0.88,
-     "size": 1061.04,
+     "size": 7208.04,
      "contract": "KXWTAMATCH-27JAN02GAUPUT-GAU YES",
      "paper_contracts": 100,
      "fee_total": 0.74,
      "effective_cost": 0.8874,
-     "gap": -0.01337,
+     "gap": -0.01688,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Yulia Putintseva",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.12597,
-     "pinnacle_american": 670,
-     "price": 0.12,
-     "size": 5195.53,
+     "time": "2027-01-02T08:42:06Z",
+     "pinnacle_fair": 0.12948,
+     "pinnacle_american": 649,
+     "price": 0.13,
+     "size": 13939.23,
      "contract": "KXWTAMATCH-27JAN02GAUPUT-PUT YES",
      "paper_contracts": 100,
-     "fee_total": 0.74,
-     "effective_cost": 0.1274,
-     "gap": -0.00143,
+     "fee_total": 0.8,
+     "effective_cost": 0.138,
+     "gap": -0.00852,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Coco Gauff",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.87403,
-     "pinnacle_american": -911,
+     "time": "2027-01-02T08:42:06Z",
+     "pinnacle_fair": 0.87052,
+     "pinnacle_american": -877,
      "price": 0.88,
-     "size": 7800.53,
+     "size": 4472.83,
      "contract": "aec-wta-cocgau-yulput-2027-01-02 LONG",
      "paper_contracts": 100,
      "fee_total": 1.1616,
      "effective_cost": 0.89162,
-     "gap": -0.01759,
+     "gap": -0.0211,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Yulia Putintseva",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.12597,
-     "pinnacle_american": 670,
+     "time": "2027-01-02T08:42:06Z",
+     "pinnacle_fair": 0.12948,
+     "pinnacle_american": 649,
      "price": 0.13,
-     "size": 6125.6,
+     "size": 137.06,
      "contract": "aec-wta-cocgau-yulput-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 1.2441,
      "effective_cost": 0.14244,
-     "gap": -0.01647,
-     "idx_p": 1
-    }
-   ]
-  },
-  {
-   "pin_id": "1642789204",
-   "league": "ITF Men Marrakech - SF",
-   "match": "Tiago Pereira vs Kirill Kivattsev",
-   "scheduled_start": "2027-01-02T11:00:00Z",
-   "pre_match": true,
-   "pinnacle": {
-    "home": "Tiago Pereira",
-    "away": "Kirill Kivattsev",
-    "home_american": -300,
-    "away_american": 235,
-    "overround": 0.04851,
-    "fair_home": 0.7153,
-    "fair_away": 0.2847
-   },
-   "links": {
-    "kalshi": {
-     "event": "KXITFMATCH-27JAN02PERKIV",
-     "tickers": [
-      "KXITFMATCH-27JAN02PERKIV-PER",
-      "KXITFMATCH-27JAN02PERKIV-KIV"
-     ],
-     "names": [
-      "Tiago Pereira",
-      "Kirill Kivattsev"
-     ]
-    },
-    "polymarket_us": {
-     "slug": "aec-itfme-tiaper-kirkiv-2027-01-02",
-     "names": [
-      "Tiago Pereira",
-      "Kirill Kivattsev"
-     ],
-     "long": [
-      true,
-      false
-     ]
-    }
-   },
-   "quotes": [
-    {
-     "source": "kalshi",
-     "player": "Tiago Pereira",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.7153,
-     "pinnacle_american": -300,
-     "price": 0.72,
-     "size": 34.49,
-     "contract": "KXITFMATCH-27JAN02PERKIV-PER YES",
-     "paper_contracts": 34.49,
-     "fee_total": 0.49,
-     "effective_cost": 0.73421,
-     "gap": -0.01891,
-     "idx_k": 0
-    },
-    {
-     "source": "kalshi",
-     "player": "Kirill Kivattsev",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.2847,
-     "pinnacle_american": 235,
-     "price": 0.29,
-     "size": 1342.65,
-     "contract": "KXITFMATCH-27JAN02PERKIV-KIV YES",
-     "paper_contracts": 100,
-     "fee_total": 1.45,
-     "effective_cost": 0.3045,
-     "gap": -0.0198,
-     "idx_k": 1
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Tiago Pereira",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.7153,
-     "pinnacle_american": -300,
-     "price": 0.72,
-     "size": 281.12,
-     "contract": "aec-itfme-tiaper-kirkiv-2027-01-02 LONG",
-     "paper_contracts": 100,
-     "fee_total": 2.2176,
-     "effective_cost": 0.74218,
-     "gap": -0.02688,
-     "idx_p": 0
-    },
-    {
-     "source": "polymarket_us",
-     "player": "Kirill Kivattsev",
-     "time": "2027-01-02T07:51:11Z",
-     "pinnacle_fair": 0.2847,
-     "pinnacle_american": 235,
-     "price": 0.29,
-     "size": 615.13,
-     "contract": "aec-itfme-tiaper-kirkiv-2027-01-02 SHORT",
-     "paper_contracts": 100,
-     "fee_total": 2.2649,
-     "effective_cost": 0.31265,
-     "gap": -0.02795,
+     "gap": -0.01296,
      "idx_p": 1
     }
    ]
@@ -710,11 +404,11 @@
     {
      "source": "polymarket_us",
      "player": "Ben Shelton",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:06Z",
      "pinnacle_fair": 0.86015,
      "pinnacle_american": -760,
      "price": 0.88,
-     "size": 7370.72,
+     "size": 4940.85,
      "contract": "aec-atp-benshe-aleshe-2027-01-02 LONG",
      "paper_contracts": 100,
      "fee_total": 1.1616,
@@ -725,11 +419,11 @@
     {
      "source": "polymarket_us",
      "player": "Alexander Shevchenko",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:06Z",
      "pinnacle_fair": 0.13985,
      "pinnacle_american": 596,
      "price": 0.13,
-     "size": 4695.07,
+     "size": 6640.75,
      "contract": "aec-atp-benshe-aleshe-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 1.2441,
@@ -740,37 +434,37 @@
    ]
   },
   {
-   "pin_id": "1642777231",
-   "league": "ITF Men Monastir 2 - SF",
-   "match": "Hazem Naw vs Toufik Sahtali",
+   "pin_id": "1642778038",
+   "league": "ITF Women Monastir - SF",
+   "match": "Astrid Cirotte vs Amarni Banks",
    "scheduled_start": "2027-01-02T11:00:00Z",
    "pre_match": true,
    "pinnacle": {
-    "home": "Hazem Naw",
-    "away": "Toufik Sahtali",
-    "home_american": -227,
-    "away_american": 183,
-    "overround": 0.04755,
-    "fair_home": 0.66268,
-    "fair_away": 0.33732
+    "home": "Astrid Cirotte",
+    "away": "Amarni Banks",
+    "home_american": 314,
+    "away_american": -416,
+    "overround": 0.04775,
+    "fair_home": 0.23054,
+    "fair_away": 0.76946
    },
    "links": {
     "kalshi": {
-     "event": "KXITFMATCH-27JAN02NAWSAH",
+     "event": "KXITFWMATCH-27JAN02CIRBAN",
      "tickers": [
-      "KXITFMATCH-27JAN02NAWSAH-SAH",
-      "KXITFMATCH-27JAN02NAWSAH-NAW"
+      "KXITFWMATCH-27JAN02CIRBAN-CIR",
+      "KXITFWMATCH-27JAN02CIRBAN-BAN"
      ],
      "names": [
-      "Toufik Sahtali",
-      "Hazem Naw"
+      "Astrid Cirotte",
+      "Amarni Banks"
      ]
     },
     "polymarket_us": {
-     "slug": "aec-itfme-haznaw-tousah-2027-01-02",
+     "slug": "aec-itfwo-astcir-amaban-2027-01-02",
      "names": [
-      "Hazem Naw",
-      "Toufik Sahtali"
+      "Astrid Cirotte",
+      "Amarni Banks"
      ],
      "long": [
       true,
@@ -781,62 +475,164 @@
    "quotes": [
     {
      "source": "kalshi",
-     "player": "Hazem Naw",
-     "time": "2027-01-02T07:51:12Z",
-     "pinnacle_fair": 0.66268,
-     "pinnacle_american": -227,
-     "price": 0.68,
-     "size": 2241.69,
-     "contract": "KXITFMATCH-27JAN02NAWSAH-NAW YES",
+     "player": "Astrid Cirotte",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.23054,
+     "pinnacle_american": 314,
+     "price": 0.24,
+     "size": 1419.26,
+     "contract": "KXITFWMATCH-27JAN02CIRBAN-BAN NO",
      "paper_contracts": 100,
-     "fee_total": 1.53,
-     "effective_cost": 0.6953,
-     "gap": -0.03262,
-     "idx_k": 1
-    },
-    {
-     "source": "kalshi",
-     "player": "Toufik Sahtali",
-     "time": "2027-01-02T07:51:12Z",
-     "pinnacle_fair": 0.33732,
-     "pinnacle_american": 183,
-     "price": 0.33,
-     "size": 1048.52,
-     "contract": "KXITFMATCH-27JAN02NAWSAH-SAH YES",
-     "paper_contracts": 100,
-     "fee_total": 1.55,
-     "effective_cost": 0.3455,
-     "gap": -0.00818,
+     "fee_total": 1.28,
+     "effective_cost": 0.2528,
+     "gap": -0.02226,
      "idx_k": 0
     },
     {
-     "source": "polymarket_us",
-     "player": "Hazem Naw",
-     "time": "2027-01-02T07:51:12Z",
-     "pinnacle_fair": 0.66268,
-     "pinnacle_american": -227,
-     "price": 0.68,
-     "size": 336.9,
-     "contract": "aec-itfme-haznaw-tousah-2027-01-02 LONG",
+     "source": "kalshi",
+     "player": "Amarni Banks",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.76946,
+     "pinnacle_american": -416,
+     "price": 0.77,
+     "size": 737.11,
+     "contract": "KXITFWMATCH-27JAN02CIRBAN-BAN YES",
      "paper_contracts": 100,
-     "fee_total": 2.3936,
-     "effective_cost": 0.70394,
-     "gap": -0.04126,
+     "fee_total": 1.24,
+     "effective_cost": 0.7824,
+     "gap": -0.01294,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Astrid Cirotte",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.23054,
+     "pinnacle_american": 314,
+     "price": 0.23,
+     "size": 0.01,
+     "contract": "aec-itfwo-astcir-amaban-2027-01-02 LONG",
+     "paper_contracts": 0.01,
+     "fee_total": 0.000195,
+     "effective_cost": 0.2495,
+     "gap": -0.01896,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
-     "player": "Toufik Sahtali",
-     "time": "2027-01-02T07:51:12Z",
-     "pinnacle_fair": 0.33732,
-     "pinnacle_american": 183,
-     "price": 0.33,
-     "size": 528.85,
-     "contract": "aec-itfme-haznaw-tousah-2027-01-02 SHORT",
+     "player": "Amarni Banks",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.76946,
+     "pinnacle_american": -416,
+     "price": 0.78,
+     "size": 481.5,
+     "contract": "aec-itfwo-astcir-amaban-2027-01-02 SHORT",
      "paper_contracts": 100,
-     "fee_total": 2.4321,
-     "effective_cost": 0.35432,
-     "gap": -0.017,
+     "fee_total": 1.8876,
+     "effective_cost": 0.79888,
+     "gap": -0.02942,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642777935",
+   "league": "ITF Men Monastir 2 - SF",
+   "match": "Kasra Rahmani vs Gabriele Bosio",
+   "scheduled_start": "2027-01-02T11:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Kasra Rahmani",
+    "away": "Gabriele Bosio",
+    "home_american": -487,
+    "away_american": 359,
+    "overround": 0.04751,
+    "fair_home": 0.79202,
+    "fair_away": 0.20798
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXITFMATCH-27JAN02RAHBOS",
+     "tickers": [
+      "KXITFMATCH-27JAN02RAHBOS-RAH",
+      "KXITFMATCH-27JAN02RAHBOS-BOS"
+     ],
+     "names": [
+      "Kasra Rahmani",
+      "Gabriele Bosio"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-itfme-kasrah-gabbos-2027-01-02",
+     "names": [
+      "Kasra Rahmani",
+      "Gabriele Bosio"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Kasra Rahmani",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.79202,
+     "pinnacle_american": -487,
+     "price": 0.8,
+     "size": 50.0,
+     "contract": "KXITFMATCH-27JAN02RAHBOS-BOS NO",
+     "paper_contracts": 50.0,
+     "fee_total": 0.56,
+     "effective_cost": 0.8112,
+     "gap": -0.01918,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Gabriele Bosio",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.20798,
+     "pinnacle_american": 359,
+     "price": 0.2,
+     "size": 11.0,
+     "contract": "KXITFMATCH-27JAN02RAHBOS-RAH NO",
+     "paper_contracts": 11.0,
+     "fee_total": 0.13,
+     "effective_cost": 0.21182,
+     "gap": -0.00384,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Kasra Rahmani",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.79202,
+     "pinnacle_american": -487,
+     "price": 0.81,
+     "size": 517.78,
+     "contract": "aec-itfme-kasrah-gabbos-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 1.6929,
+     "effective_cost": 0.82693,
+     "gap": -0.03491,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Gabriele Bosio",
+     "time": "2027-01-02T08:42:07Z",
+     "pinnacle_fair": 0.20798,
+     "pinnacle_american": 359,
+     "price": 0.2,
+     "size": 510.66,
+     "contract": "aec-itfme-kasrah-gabbos-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 1.76,
+     "effective_cost": 0.2176,
+     "gap": -0.00962,
      "idx_p": 1
     }
    ]
@@ -884,27 +680,27 @@
     {
      "source": "kalshi",
      "player": "Maria Sholokhova",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:07Z",
      "pinnacle_fair": 0.62732,
      "pinnacle_american": -192,
-     "price": 0.62,
-     "size": 106.31,
+     "price": 0.63,
+     "size": 169.02,
      "contract": "KXITFWMATCH-27JAN02SHOKUM-KUM NO",
      "paper_contracts": 100,
-     "fee_total": 1.65,
-     "effective_cost": 0.6365,
-     "gap": -0.00918,
+     "fee_total": 1.64,
+     "effective_cost": 0.6464,
+     "gap": -0.01908,
      "idx_k": 0
     },
     {
      "source": "kalshi",
      "player": "Ada Kumru",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:07Z",
      "pinnacle_fair": 0.37268,
      "pinnacle_american": 156,
      "price": 0.38,
-     "size": 156.0,
-     "contract": "KXITFWMATCH-27JAN02SHOKUM-SHO NO",
+     "size": 1003.37,
+     "contract": "KXITFWMATCH-27JAN02SHOKUM-KUM YES",
      "paper_contracts": 100,
      "fee_total": 1.65,
      "effective_cost": 0.3965,
@@ -914,11 +710,11 @@
     {
      "source": "polymarket_us",
      "player": "Maria Sholokhova",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:07Z",
      "pinnacle_fair": 0.62732,
      "pinnacle_american": -192,
      "price": 0.63,
-     "size": 517.62,
+     "size": 361.52,
      "contract": "aec-itfwo-marsho-adakum-2027-01-02 LONG",
      "paper_contracts": 100,
      "fee_total": 2.5641,
@@ -929,11 +725,11 @@
     {
      "source": "polymarket_us",
      "player": "Ada Kumru",
-     "time": "2027-01-02T07:51:12Z",
+     "time": "2027-01-02T08:42:07Z",
      "pinnacle_fair": 0.37268,
      "pinnacle_american": 156,
      "price": 0.38,
-     "size": 367.5,
+     "size": 492.5,
      "contract": "aec-itfwo-marsho-adakum-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.5916,
@@ -944,37 +740,37 @@
    ]
   },
   {
-   "pin_id": "1642778038",
-   "league": "ITF Women Monastir - SF",
-   "match": "Astrid Cirotte vs Amarni Banks",
+   "pin_id": "1642789204",
+   "league": "ITF Men Marrakech - SF",
+   "match": "Tiago Pereira vs Kirill Kivattsev",
    "scheduled_start": "2027-01-02T11:00:00Z",
    "pre_match": true,
    "pinnacle": {
-    "home": "Astrid Cirotte",
-    "away": "Amarni Banks",
-    "home_american": 312,
-    "away_american": -414,
-    "overround": 0.04817,
-    "fair_home": 0.23156,
-    "fair_away": 0.76844
+    "home": "Tiago Pereira",
+    "away": "Kirill Kivattsev",
+    "home_american": -302,
+    "away_american": 237,
+    "overround": 0.04798,
+    "fair_home": 0.71685,
+    "fair_away": 0.28315
    },
    "links": {
     "kalshi": {
-     "event": "KXITFWMATCH-27JAN02CIRBAN",
+     "event": "KXITFMATCH-27JAN02PERKIV",
      "tickers": [
-      "KXITFWMATCH-27JAN02CIRBAN-CIR",
-      "KXITFWMATCH-27JAN02CIRBAN-BAN"
+      "KXITFMATCH-27JAN02PERKIV-PER",
+      "KXITFMATCH-27JAN02PERKIV-KIV"
      ],
      "names": [
-      "Astrid Cirotte",
-      "Amarni Banks"
+      "Tiago Pereira",
+      "Kirill Kivattsev"
      ]
     },
     "polymarket_us": {
-     "slug": "aec-itfwo-astcir-amaban-2027-01-02",
+     "slug": "aec-itfme-tiaper-kirkiv-2027-01-02",
      "names": [
-      "Astrid Cirotte",
-      "Amarni Banks"
+      "Tiago Pereira",
+      "Kirill Kivattsev"
      ],
      "long": [
       true,
@@ -985,98 +781,98 @@
    "quotes": [
     {
      "source": "kalshi",
-     "player": "Astrid Cirotte",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.23156,
-     "pinnacle_american": 312,
-     "price": 0.23,
-     "size": 1.0,
-     "contract": "KXITFWMATCH-27JAN02CIRBAN-BAN NO",
-     "paper_contracts": 1.0,
-     "fee_total": 0.02,
-     "effective_cost": 0.25,
-     "gap": -0.01844,
+     "player": "Tiago Pereira",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.71685,
+     "pinnacle_american": -302,
+     "price": 0.72,
+     "size": 59.79,
+     "contract": "KXITFMATCH-27JAN02PERKIV-PER YES",
+     "paper_contracts": 59.79,
+     "fee_total": 0.85,
+     "effective_cost": 0.73422,
+     "gap": -0.01737,
      "idx_k": 0
     },
     {
      "source": "kalshi",
-     "player": "Amarni Banks",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.76844,
-     "pinnacle_american": -414,
-     "price": 0.77,
-     "size": 817.02,
-     "contract": "KXITFWMATCH-27JAN02CIRBAN-CIR NO",
+     "player": "Kirill Kivattsev",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.28315,
+     "pinnacle_american": 237,
+     "price": 0.29,
+     "size": 2555.82,
+     "contract": "KXITFMATCH-27JAN02PERKIV-KIV YES",
      "paper_contracts": 100,
-     "fee_total": 1.24,
-     "effective_cost": 0.7824,
-     "gap": -0.01396,
+     "fee_total": 1.45,
+     "effective_cost": 0.3045,
+     "gap": -0.02135,
      "idx_k": 1
     },
     {
      "source": "polymarket_us",
-     "player": "Astrid Cirotte",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.23156,
-     "pinnacle_american": 312,
-     "price": 0.23,
-     "size": 31.02,
-     "contract": "aec-itfwo-astcir-amaban-2027-01-02 LONG",
-     "paper_contracts": 31.02,
-     "fee_total": 0.604301,
-     "effective_cost": 0.24948,
-     "gap": -0.01792,
+     "player": "Tiago Pereira",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.71685,
+     "pinnacle_american": -302,
+     "price": 0.72,
+     "size": 266.74,
+     "contract": "aec-itfme-tiaper-kirkiv-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.2176,
+     "effective_cost": 0.74218,
+     "gap": -0.02533,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
-     "player": "Amarni Banks",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.76844,
-     "pinnacle_american": -414,
-     "price": 0.78,
-     "size": 493.55,
-     "contract": "aec-itfwo-astcir-amaban-2027-01-02 SHORT",
+     "player": "Kirill Kivattsev",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.28315,
+     "pinnacle_american": 237,
+     "price": 0.29,
+     "size": 738.73,
+     "contract": "aec-itfme-tiaper-kirkiv-2027-01-02 SHORT",
      "paper_contracts": 100,
-     "fee_total": 1.8876,
-     "effective_cost": 0.79888,
-     "gap": -0.03044,
+     "fee_total": 2.2649,
+     "effective_cost": 0.31265,
+     "gap": -0.0295,
      "idx_p": 1
     }
    ]
   },
   {
-   "pin_id": "1642777935",
+   "pin_id": "1642777231",
    "league": "ITF Men Monastir 2 - SF",
-   "match": "Kasra Rahmani vs Gabriele Bosio",
+   "match": "Hazem Naw vs Toufik Sahtali",
    "scheduled_start": "2027-01-02T11:00:00Z",
    "pre_match": true,
    "pinnacle": {
-    "home": "Kasra Rahmani",
-    "away": "Gabriele Bosio",
-    "home_american": -482,
-    "away_american": 356,
-    "overround": 0.04748,
-    "fair_home": 0.79064,
-    "fair_away": 0.20936
+    "home": "Hazem Naw",
+    "away": "Toufik Sahtali",
+    "home_american": -227,
+    "away_american": 183,
+    "overround": 0.04755,
+    "fair_home": 0.66268,
+    "fair_away": 0.33732
    },
    "links": {
     "kalshi": {
-     "event": "KXITFMATCH-27JAN02RAHBOS",
+     "event": "KXITFMATCH-27JAN02NAWSAH",
      "tickers": [
-      "KXITFMATCH-27JAN02RAHBOS-RAH",
-      "KXITFMATCH-27JAN02RAHBOS-BOS"
+      "KXITFMATCH-27JAN02NAWSAH-SAH",
+      "KXITFMATCH-27JAN02NAWSAH-NAW"
      ],
      "names": [
-      "Kasra Rahmani",
-      "Gabriele Bosio"
+      "Toufik Sahtali",
+      "Hazem Naw"
      ]
     },
     "polymarket_us": {
-     "slug": "aec-itfme-kasrah-gabbos-2027-01-02",
+     "slug": "aec-itfme-haznaw-tousah-2027-01-02",
      "names": [
-      "Kasra Rahmani",
-      "Gabriele Bosio"
+      "Hazem Naw",
+      "Toufik Sahtali"
      ],
      "long": [
       true,
@@ -1087,62 +883,572 @@
    "quotes": [
     {
      "source": "kalshi",
-     "player": "Kasra Rahmani",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.79064,
-     "pinnacle_american": -482,
-     "price": 0.8,
-     "size": 50.0,
-     "contract": "KXITFMATCH-27JAN02RAHBOS-BOS NO",
-     "paper_contracts": 50.0,
-     "fee_total": 0.56,
-     "effective_cost": 0.8112,
-     "gap": -0.02056,
-     "idx_k": 0
-    },
-    {
-     "source": "kalshi",
-     "player": "Gabriele Bosio",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.20936,
-     "pinnacle_american": 356,
-     "price": 0.2,
-     "size": 27.0,
-     "contract": "KXITFMATCH-27JAN02RAHBOS-RAH NO",
-     "paper_contracts": 27.0,
-     "fee_total": 0.31,
-     "effective_cost": 0.21148,
-     "gap": -0.00212,
+     "player": "Hazem Naw",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.66268,
+     "pinnacle_american": -227,
+     "price": 0.68,
+     "size": 2752.15,
+     "contract": "KXITFMATCH-27JAN02NAWSAH-NAW YES",
+     "paper_contracts": 100,
+     "fee_total": 1.53,
+     "effective_cost": 0.6953,
+     "gap": -0.03262,
      "idx_k": 1
     },
     {
-     "source": "polymarket_us",
-     "player": "Kasra Rahmani",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.79064,
-     "pinnacle_american": -482,
-     "price": 0.81,
-     "size": 689.49,
-     "contract": "aec-itfme-kasrah-gabbos-2027-01-02 LONG",
+     "source": "kalshi",
+     "player": "Toufik Sahtali",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.33732,
+     "pinnacle_american": 183,
+     "price": 0.33,
+     "size": 1404.23,
+     "contract": "KXITFMATCH-27JAN02NAWSAH-SAH YES",
      "paper_contracts": 100,
-     "fee_total": 1.6929,
-     "effective_cost": 0.82693,
-     "gap": -0.03629,
+     "fee_total": 1.55,
+     "effective_cost": 0.3455,
+     "gap": -0.00818,
+     "idx_k": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Hazem Naw",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.66268,
+     "pinnacle_american": -227,
+     "price": 0.68,
+     "size": 133.7,
+     "contract": "aec-itfme-haznaw-tousah-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.3936,
+     "effective_cost": 0.70394,
+     "gap": -0.04126,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
-     "player": "Gabriele Bosio",
-     "time": "2027-01-02T07:51:13Z",
-     "pinnacle_fair": 0.20936,
-     "pinnacle_american": 356,
-     "price": 0.2,
-     "size": 515.58,
-     "contract": "aec-itfme-kasrah-gabbos-2027-01-02 SHORT",
+     "player": "Toufik Sahtali",
+     "time": "2027-01-02T08:42:08Z",
+     "pinnacle_fair": 0.33732,
+     "pinnacle_american": 183,
+     "price": 0.33,
+     "size": 798.08,
+     "contract": "aec-itfme-haznaw-tousah-2027-01-02 SHORT",
      "paper_contracts": 100,
-     "fee_total": 1.76,
-     "effective_cost": 0.2176,
-     "gap": -0.00824,
+     "fee_total": 2.4321,
+     "effective_cost": 0.35432,
+     "gap": -0.017,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642798798",
+   "league": "WTA Auckland - Qualifiers",
+   "match": "Yeonwoo Ku vs Elizabeth Mandlik",
+   "scheduled_start": "2027-01-02T22:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Yeonwoo Ku",
+    "away": "Elizabeth Mandlik",
+    "home_american": -131,
+    "away_american": 110,
+    "overround": 0.04329,
+    "fair_home": 0.54357,
+    "fair_away": 0.45643
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXWTAMATCH-27JAN02YEOMAN",
+     "tickers": [
+      "KXWTAMATCH-27JAN02YEOMAN-YEO",
+      "KXWTAMATCH-27JAN02YEOMAN-MAN"
+     ],
+     "names": [
+      "Yeon Woo Ku",
+      "Elizabeth Mandlik"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-wta-yeoku-eliman-2027-01-02",
+     "names": [
+      "Yeon-Woo Ku",
+      "Elizabeth Mandlik"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Yeonwoo Ku",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.54357,
+     "pinnacle_american": -131,
+     "price": 0.55,
+     "size": 382.0,
+     "contract": "KXWTAMATCH-27JAN02YEOMAN-YEO YES",
+     "paper_contracts": 100,
+     "fee_total": 1.74,
+     "effective_cost": 0.5674,
+     "gap": -0.02383,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Elizabeth Mandlik",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.45643,
+     "pinnacle_american": 110,
+     "price": 0.47,
+     "size": 2023.46,
+     "contract": "KXWTAMATCH-27JAN02YEOMAN-MAN YES",
+     "paper_contracts": 100,
+     "fee_total": 1.75,
+     "effective_cost": 0.4875,
+     "gap": -0.03107,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Yeonwoo Ku",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.54357,
+     "pinnacle_american": -131,
+     "price": 0.55,
+     "size": 330.0,
+     "contract": "aec-wta-yeoku-eliman-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.7225,
+     "effective_cost": 0.57723,
+     "gap": -0.03366,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Elizabeth Mandlik",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.45643,
+     "pinnacle_american": 110,
+     "price": 0.46,
+     "size": 358.33,
+     "contract": "aec-wta-yeoku-eliman-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.7324,
+     "effective_cost": 0.48732,
+     "gap": -0.03089,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642789278",
+   "league": "WTA Auckland - Qualifiers",
+   "match": "Guiomar Maristany Zuleta De Reales vs Mai Hontama",
+   "scheduled_start": "2027-01-02T22:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Guiomar Maristany Zuleta De Reales",
+    "away": "Mai Hontama",
+    "home_american": -109,
+    "away_american": -109,
+    "overround": 0.04306,
+    "fair_home": 0.5,
+    "fair_away": 0.5
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXWTAMATCH-27JAN02MARHON",
+     "tickers": [
+      "KXWTAMATCH-27JAN02MARHON-MAR",
+      "KXWTAMATCH-27JAN02MARHON-HON"
+     ],
+     "names": [
+      "Guiomar Maristany Zuleta de Reales",
+      "Mai Hontama"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-wta-guimar-maihon-2027-01-02",
+     "names": [
+      "Guiomar Maristany",
+      "Mai Hontama"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Guiomar Maristany Zuleta De Reales",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -109,
+     "price": 0.51,
+     "size": 10.0,
+     "contract": "KXWTAMATCH-27JAN02MARHON-HON NO",
+     "paper_contracts": 10.0,
+     "fee_total": 0.18,
+     "effective_cost": 0.528,
+     "gap": -0.028,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Mai Hontama",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -109,
+     "price": 0.49,
+     "size": 25.0,
+     "contract": "KXWTAMATCH-27JAN02MARHON-MAR NO",
+     "paper_contracts": 25.0,
+     "fee_total": 0.44,
+     "effective_cost": 0.5076,
+     "gap": -0.0076,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Guiomar Maristany Zuleta De Reales",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -109,
+     "price": 0.52,
+     "size": 363.23,
+     "contract": "aec-wta-guimar-maihon-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.7456,
+     "effective_cost": 0.54746,
+     "gap": -0.04746,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Mai Hontama",
+     "time": "2027-01-02T08:42:09Z",
+     "pinnacle_fair": 0.5,
+     "pinnacle_american": -109,
+     "price": 0.49,
+     "size": 0.01,
+     "contract": "aec-wta-guimar-maihon-2027-01-02 SHORT",
+     "paper_contracts": 0.01,
+     "fee_total": 0.000275,
+     "effective_cost": 0.5175,
+     "gap": -0.0175,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642789277",
+   "league": "WTA Auckland - Qualifiers",
+   "match": "Mary Stoiana vs Anna Siskova",
+   "scheduled_start": "2027-01-02T22:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Mary Stoiana",
+    "away": "Anna Siskova",
+    "home_american": -218,
+    "away_american": 180,
+    "overround": 0.04268,
+    "fair_home": 0.65748,
+    "fair_away": 0.34252
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXWTAMATCH-27JAN02STOSIS",
+     "tickers": [
+      "KXWTAMATCH-27JAN02STOSIS-STO",
+      "KXWTAMATCH-27JAN02STOSIS-SIS"
+     ],
+     "names": [
+      "Mary Stoiana",
+      "Anna Siskova"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-wta-marsto-annsis-2027-01-02",
+     "names": [
+      "Mary Stoiana",
+      "Anna Siskova"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Mary Stoiana",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.65748,
+     "pinnacle_american": -218,
+     "price": 0.65,
+     "size": 62.0,
+     "contract": "KXWTAMATCH-27JAN02STOSIS-STO YES",
+     "paper_contracts": 62.0,
+     "fee_total": 0.99,
+     "effective_cost": 0.66597,
+     "gap": -0.00849,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Anna Siskova",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.34252,
+     "pinnacle_american": 180,
+     "price": 0.36,
+     "size": 1808.62,
+     "contract": "KXWTAMATCH-27JAN02STOSIS-SIS YES",
+     "paper_contracts": 100,
+     "fee_total": 1.62,
+     "effective_cost": 0.3762,
+     "gap": -0.03368,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Mary Stoiana",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.65748,
+     "pinnacle_american": -218,
+     "price": 0.65,
+     "size": 89.01,
+     "contract": "aec-wta-marsto-annsis-2027-01-02 LONG",
+     "paper_contracts": 89.01,
+     "fee_total": 2.227475,
+     "effective_cost": 0.67502,
+     "gap": -0.01754,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Anna Siskova",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.34252,
+     "pinnacle_american": 180,
+     "price": 0.36,
+     "size": 580.39,
+     "contract": "aec-wta-marsto-annsis-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.5344,
+     "effective_cost": 0.38534,
+     "gap": -0.04282,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642789290",
+   "league": "WTA Auckland - Qualifiers",
+   "match": "Oksana Selekhmeteva vs Caroline Dolehide",
+   "scheduled_start": "2027-01-02T23:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Oksana Selekhmeteva",
+    "away": "Caroline Dolehide",
+    "home_american": 149,
+    "away_american": -178,
+    "overround": 0.04189,
+    "fair_home": 0.38546,
+    "fair_away": 0.61454
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXWTAMATCH-27JAN02SELDOL",
+     "tickers": [
+      "KXWTAMATCH-27JAN02SELDOL-SEL",
+      "KXWTAMATCH-27JAN02SELDOL-DOL"
+     ],
+     "names": [
+      "Oksana Selekhmeteva",
+      "Caroline Dolehide"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-wta-okssel-cardol-2027-01-02",
+     "names": [
+      "Oksana Selekhmeteva",
+      "Caroline Dolehide"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Oksana Selekhmeteva",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.38546,
+     "pinnacle_american": 149,
+     "price": 0.4,
+     "size": 1974.95,
+     "contract": "KXWTAMATCH-27JAN02SELDOL-SEL YES",
+     "paper_contracts": 100,
+     "fee_total": 1.68,
+     "effective_cost": 0.4168,
+     "gap": -0.03134,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Caroline Dolehide",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.61454,
+     "pinnacle_american": -178,
+     "price": 0.61,
+     "size": 23.41,
+     "contract": "KXWTAMATCH-27JAN02SELDOL-DOL YES",
+     "paper_contracts": 23.41,
+     "fee_total": 0.39,
+     "effective_cost": 0.62666,
+     "gap": -0.01212,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Oksana Selekhmeteva",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.38546,
+     "pinnacle_american": 149,
+     "price": 0.4,
+     "size": 854.18,
+     "contract": "aec-wta-okssel-cardol-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.64,
+     "effective_cost": 0.4264,
+     "gap": -0.04094,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Caroline Dolehide",
+     "time": "2027-01-02T08:42:10Z",
+     "pinnacle_fair": 0.61454,
+     "pinnacle_american": -178,
+     "price": 0.62,
+     "size": 407.11,
+     "contract": "aec-wta-okssel-cardol-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.5916,
+     "effective_cost": 0.64592,
+     "gap": -0.03138,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642810795",
+   "league": "WTA Auckland - Qualifiers",
+   "match": "Lisa Pigato vs Aishi Das",
+   "scheduled_start": "2027-01-02T23:30:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Lisa Pigato",
+    "away": "Aishi Das",
+    "home_american": -712,
+    "away_american": 491,
+    "overround": 0.04605,
+    "fair_home": 0.83824,
+    "fair_away": 0.16176
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXWTAMATCH-27JAN02PIGDAS",
+     "tickers": [
+      "KXWTAMATCH-27JAN02PIGDAS-PIG",
+      "KXWTAMATCH-27JAN02PIGDAS-DAS"
+     ],
+     "names": [
+      "Lisa Pigato",
+      "Aishi Das"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-wta-lispig-aisdas-2027-01-02",
+     "names": [
+      "Lisa Pigato",
+      "Aishi Das"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Lisa Pigato",
+     "time": "2027-01-02T08:42:11Z",
+     "pinnacle_fair": 0.83824,
+     "pinnacle_american": -712,
+     "price": 0.87,
+     "size": 10.0,
+     "contract": "KXWTAMATCH-27JAN02PIGDAS-DAS NO",
+     "paper_contracts": 10.0,
+     "fee_total": 0.08,
+     "effective_cost": 0.878,
+     "gap": -0.03976,
+     "idx_k": 0
+    },
+    {
+     "source": "kalshi",
+     "player": "Aishi Das",
+     "time": "2027-01-02T08:42:11Z",
+     "pinnacle_fair": 0.16176,
+     "pinnacle_american": 491,
+     "price": 0.14,
+     "size": 933.91,
+     "contract": "KXWTAMATCH-27JAN02PIGDAS-DAS YES",
+     "paper_contracts": 100,
+     "fee_total": 0.85,
+     "effective_cost": 0.1485,
+     "gap": 0.01326,
+     "idx_k": 1
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Lisa Pigato",
+     "time": "2027-01-02T08:42:11Z",
+     "pinnacle_fair": 0.83824,
+     "pinnacle_american": -712,
+     "price": 0.87,
+     "size": 0.01,
+     "contract": "aec-wta-lispig-aisdas-2027-01-02 LONG",
+     "paper_contracts": 0.01,
+     "fee_total": 0.000124,
+     "effective_cost": 0.8824,
+     "gap": -0.04416,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Aishi Das",
+     "time": "2027-01-02T08:42:11Z",
+     "pinnacle_fair": 0.16176,
+     "pinnacle_american": 491,
+     "price": 0.14,
+     "size": 1273.14,
+     "contract": "aec-wta-lispig-aisdas-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 1.3244,
+     "effective_cost": 0.15324,
+     "gap": 0.00852,
      "idx_p": 1
     }
    ]
@@ -1190,11 +1496,11 @@
     {
      "source": "kalshi",
      "player": "Alexander Blockx",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:11Z",
      "pinnacle_fair": 0.60487,
      "pinnacle_american": -163,
      "price": 0.62,
-     "size": 35243.19,
+     "size": 34939.88,
      "contract": "KXATPMATCH-27JAN02BLOETC-BLO YES",
      "paper_contracts": 100,
      "fee_total": 1.65,
@@ -1205,11 +1511,11 @@
     {
      "source": "kalshi",
      "player": "Tomas Martin Etcheverry",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:11Z",
      "pinnacle_fair": 0.39513,
      "pinnacle_american": 147,
      "price": 0.39,
-     "size": 160.0,
+     "size": 159.39,
      "contract": "KXATPMATCH-27JAN02BLOETC-ETC YES",
      "paper_contracts": 100,
      "fee_total": 1.67,
@@ -1220,11 +1526,11 @@
     {
      "source": "polymarket_us",
      "player": "Alexander Blockx",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:11Z",
      "pinnacle_fair": 0.60487,
      "pinnacle_american": -163,
      "price": 0.61,
-     "size": 5959.11,
+     "size": 5799.53,
      "contract": "aec-atp-aleblo-tometc-2027-01-02 LONG",
      "paper_contracts": 100,
      "fee_total": 2.6169,
@@ -1235,16 +1541,118 @@
     {
      "source": "polymarket_us",
      "player": "Tomas Martin Etcheverry",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:11Z",
      "pinnacle_fair": 0.39513,
      "pinnacle_american": 147,
      "price": 0.4,
-     "size": 1933.67,
+     "size": 1953.67,
      "contract": "aec-atp-aleblo-tometc-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.64,
      "effective_cost": 0.4264,
      "gap": -0.03127,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642798801",
+   "league": "ATP Brisbane - Qualifiers",
+   "match": "Max Purcell vs Henrique Rocha",
+   "scheduled_start": "2027-01-03T00:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Max Purcell",
+    "away": "Henrique Rocha",
+    "home_american": -114,
+    "away_american": -104,
+    "overround": 0.04251,
+    "fair_home": 0.51099,
+    "fair_away": 0.48901
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXATPMATCH-27JAN02PURROC",
+     "tickers": [
+      "KXATPMATCH-27JAN02PURROC-ROC",
+      "KXATPMATCH-27JAN02PURROC-PUR"
+     ],
+     "names": [
+      "Henrique Rocha",
+      "Max Purcell"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-atp-maxpur-henroc-2027-01-02",
+     "names": [
+      "Max Purcell",
+      "Henrique Rocha"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Max Purcell",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.51099,
+     "pinnacle_american": -114,
+     "price": 0.52,
+     "size": 20.0,
+     "contract": "KXATPMATCH-27JAN02PURROC-ROC NO",
+     "paper_contracts": 20.0,
+     "fee_total": 0.35,
+     "effective_cost": 0.5375,
+     "gap": -0.02651,
+     "idx_k": 1
+    },
+    {
+     "source": "kalshi",
+     "player": "Henrique Rocha",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.48901,
+     "pinnacle_american": -104,
+     "price": 0.49,
+     "size": 1489.82,
+     "contract": "KXATPMATCH-27JAN02PURROC-ROC YES",
+     "paper_contracts": 100,
+     "fee_total": 1.75,
+     "effective_cost": 0.5075,
+     "gap": -0.01849,
+     "idx_k": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Max Purcell",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.51099,
+     "pinnacle_american": -114,
+     "price": 0.52,
+     "size": 7.01,
+     "contract": "aec-atp-maxpur-henroc-2027-01-02 LONG",
+     "paper_contracts": 7.01,
+     "fee_total": 0.192467,
+     "effective_cost": 0.54746,
+     "gap": -0.03647,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Henrique Rocha",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.48901,
+     "pinnacle_american": -104,
+     "price": 0.49,
+     "size": 846.77,
+     "contract": "aec-atp-maxpur-henroc-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.7489,
+     "effective_cost": 0.51749,
+     "gap": -0.02848,
      "idx_p": 1
     }
    ]
@@ -1281,14 +1689,14 @@
     {
      "source": "polymarket_us",
      "player": "Calvin Hemery",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:12Z",
      "pinnacle_fair": 0.5,
      "pinnacle_american": -114,
      "price": 0.5,
-     "size": 267.07,
+     "size": 0.01,
      "contract": "aec-itfme-calhem-ivagak-2027-01-02 LONG",
-     "paper_contracts": 100,
-     "fee_total": 2.75,
+     "paper_contracts": 0.01,
+     "fee_total": 0.000275,
      "effective_cost": 0.5275,
      "gap": -0.0275,
      "idx_p": 0
@@ -1296,16 +1704,118 @@
     {
      "source": "polymarket_us",
      "player": "Ivan Gakhov",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:12Z",
      "pinnacle_fair": 0.5,
      "pinnacle_american": -114,
      "price": 0.51,
-     "size": 429.22,
+     "size": 616.09,
      "contract": "aec-itfme-calhem-ivagak-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.7489,
      "effective_cost": 0.53749,
      "gap": -0.03749,
+     "idx_p": 1
+    }
+   ]
+  },
+  {
+   "pin_id": "1642798804",
+   "league": "ATP Brisbane - Qualifiers",
+   "match": "Stefano Travaglia vs Yunchaokete Bu",
+   "scheduled_start": "2027-01-03T00:00:00Z",
+   "pre_match": true,
+   "pinnacle": {
+    "home": "Stefano Travaglia",
+    "away": "Yunchaokete Bu",
+    "home_american": 162,
+    "away_american": -195,
+    "overround": 0.0427,
+    "fair_home": 0.36605,
+    "fair_away": 0.63395
+   },
+   "links": {
+    "kalshi": {
+     "event": "KXATPMATCH-27JAN02TRAYUN",
+     "tickers": [
+      "KXATPMATCH-27JAN02TRAYUN-YUN",
+      "KXATPMATCH-27JAN02TRAYUN-TRA"
+     ],
+     "names": [
+      "Yunchaokete Bu",
+      "Stefano Travaglia"
+     ]
+    },
+    "polymarket_us": {
+     "slug": "aec-atp-stetra-yunbu-2027-01-02",
+     "names": [
+      "Stefano Travaglia",
+      "Yunchaokete Bu"
+     ],
+     "long": [
+      true,
+      false
+     ]
+    }
+   },
+   "quotes": [
+    {
+     "source": "kalshi",
+     "player": "Stefano Travaglia",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.36605,
+     "pinnacle_american": 162,
+     "price": 0.36,
+     "size": 1353.76,
+     "contract": "KXATPMATCH-27JAN02TRAYUN-TRA YES",
+     "paper_contracts": 100,
+     "fee_total": 1.62,
+     "effective_cost": 0.3762,
+     "gap": -0.01015,
+     "idx_k": 1
+    },
+    {
+     "source": "kalshi",
+     "player": "Yunchaokete Bu",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.63395,
+     "pinnacle_american": -195,
+     "price": 0.65,
+     "size": 89.0,
+     "contract": "KXATPMATCH-27JAN02TRAYUN-TRA NO",
+     "paper_contracts": 89.0,
+     "fee_total": 1.42,
+     "effective_cost": 0.66596,
+     "gap": -0.03201,
+     "idx_k": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Stefano Travaglia",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.36605,
+     "pinnacle_american": 162,
+     "price": 0.36,
+     "size": 1600.19,
+     "contract": "aec-atp-stetra-yunbu-2027-01-02 LONG",
+     "paper_contracts": 100,
+     "fee_total": 2.5344,
+     "effective_cost": 0.38534,
+     "gap": -0.01929,
+     "idx_p": 0
+    },
+    {
+     "source": "polymarket_us",
+     "player": "Yunchaokete Bu",
+     "time": "2027-01-02T08:42:12Z",
+     "pinnacle_fair": 0.63395,
+     "pinnacle_american": -195,
+     "price": 0.65,
+     "size": 138.0,
+     "contract": "aec-atp-stetra-yunbu-2027-01-02 SHORT",
+     "paper_contracts": 100,
+     "fee_total": 2.5025,
+     "effective_cost": 0.67502,
+     "gap": -0.04107,
      "idx_p": 1
     }
    ]
@@ -1319,11 +1829,11 @@
    "pinnacle": {
     "home": "Elise Mertens",
     "away": "Solana Sierra",
-    "home_american": -826,
-    "away_american": 617,
-    "overround": 0.03148,
-    "fair_home": 0.86479,
-    "fair_away": 0.13521
+    "home_american": -837,
+    "away_american": 624,
+    "overround": 0.0314,
+    "fair_home": 0.86608,
+    "fair_away": 0.13392
    },
    "links": {
     "kalshi": {
@@ -1353,61 +1863,61 @@
     {
      "source": "kalshi",
      "player": "Elise Mertens",
-     "time": "2027-01-02T07:51:14Z",
-     "pinnacle_fair": 0.86479,
-     "pinnacle_american": -826,
+     "time": "2027-01-02T08:42:13Z",
+     "pinnacle_fair": 0.86608,
+     "pinnacle_american": -837,
      "price": 0.88,
-     "size": 4534.33,
+     "size": 4541.53,
      "contract": "KXWTAMATCH-27JAN02MERSIE-MER YES",
      "paper_contracts": 100,
      "fee_total": 0.74,
      "effective_cost": 0.8874,
-     "gap": -0.02261,
+     "gap": -0.02132,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Solana Sierra",
-     "time": "2027-01-02T07:51:14Z",
-     "pinnacle_fair": 0.13521,
-     "pinnacle_american": 617,
+     "time": "2027-01-02T08:42:13Z",
+     "pinnacle_fair": 0.13392,
+     "pinnacle_american": 624,
      "price": 0.13,
-     "size": 1161.0,
+     "size": 1110.0,
      "contract": "KXWTAMATCH-27JAN02MERSIE-SIE YES",
      "paper_contracts": 100,
      "fee_total": 0.8,
      "effective_cost": 0.138,
-     "gap": -0.00279,
+     "gap": -0.00408,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Elise Mertens",
-     "time": "2027-01-02T07:51:14Z",
-     "pinnacle_fair": 0.86479,
-     "pinnacle_american": -826,
+     "time": "2027-01-02T08:42:13Z",
+     "pinnacle_fair": 0.86608,
+     "pinnacle_american": -837,
      "price": 0.88,
      "size": 6463.36,
      "contract": "aec-wta-elimer-solsie-2027-01-02 LONG",
      "paper_contracts": 100,
      "fee_total": 1.1616,
      "effective_cost": 0.89162,
-     "gap": -0.02683,
+     "gap": -0.02554,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Solana Sierra",
-     "time": "2027-01-02T07:51:14Z",
-     "pinnacle_fair": 0.13521,
-     "pinnacle_american": 617,
+     "time": "2027-01-02T08:42:13Z",
+     "pinnacle_fair": 0.13392,
+     "pinnacle_american": 624,
      "price": 0.13,
-     "size": 20.0,
+     "size": 57.0,
      "contract": "aec-wta-elimer-solsie-2027-01-02 SHORT",
-     "paper_contracts": 20.0,
-     "fee_total": 0.24882,
+     "paper_contracts": 57.0,
+     "fee_total": 0.709137,
      "effective_cost": 0.14244,
-     "gap": -0.00723,
+     "gap": -0.00852,
      "idx_p": 1
     }
    ]
@@ -1455,7 +1965,7 @@
     {
      "source": "kalshi",
      "player": "Yannick Hanfmann",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:13Z",
      "pinnacle_fair": 0.44139,
      "pinnacle_american": 121,
      "price": 0.44,
@@ -1470,11 +1980,11 @@
     {
      "source": "kalshi",
      "player": "Jerome Kym",
-     "time": "2027-01-02T07:51:14Z",
+     "time": "2027-01-02T08:42:13Z",
      "pinnacle_fair": 0.55861,
      "pinnacle_american": -134,
      "price": 0.57,
-     "size": 13207.45,
+     "size": 13206.27,
      "contract": "KXATPMATCH-27JAN02HANKYM-HAN NO",
      "paper_contracts": 100,
      "fee_total": 1.72,
@@ -1485,7 +1995,7 @@
     {
      "source": "polymarket_us",
      "player": "Yannick Hanfmann",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:13Z",
      "pinnacle_fair": 0.44139,
      "pinnacle_american": 121,
      "price": 0.45,
@@ -1500,11 +2010,11 @@
     {
      "source": "polymarket_us",
      "player": "Jerome Kym",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:13Z",
      "pinnacle_fair": 0.55861,
      "pinnacle_american": -134,
      "price": 0.57,
-     "size": 1550.44,
+     "size": 1540.44,
      "contract": "aec-atp-yanhan-jerkym-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 2.6961,
@@ -1557,11 +2067,11 @@
     {
      "source": "kalshi",
      "player": "Tamara Korpatsch",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:14Z",
      "pinnacle_fair": 0.1343,
      "pinnacle_american": 622,
      "price": 0.13,
-     "size": 8514.2,
+     "size": 8340.37,
      "contract": "KXWTAMATCH-27JAN02KORBEN-KOR YES",
      "paper_contracts": 100,
      "fee_total": 0.8,
@@ -1572,11 +2082,11 @@
     {
      "source": "kalshi",
      "player": "Belinda Bencic",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:14Z",
      "pinnacle_fair": 0.8657,
      "pinnacle_american": -833,
      "price": 0.88,
-     "size": 1844.0,
+     "size": 1534.88,
      "contract": "KXWTAMATCH-27JAN02KORBEN-BEN YES",
      "paper_contracts": 100,
      "fee_total": 0.74,
@@ -1587,7 +2097,7 @@
     {
      "source": "polymarket_us",
      "player": "Tamara Korpatsch",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:14Z",
      "pinnacle_fair": 0.1343,
      "pinnacle_american": 622,
      "price": 0.13,
@@ -1602,11 +2112,11 @@
     {
      "source": "polymarket_us",
      "player": "Belinda Bencic",
-     "time": "2027-01-02T07:51:15Z",
+     "time": "2027-01-02T08:42:14Z",
      "pinnacle_fair": 0.8657,
      "pinnacle_american": -833,
      "price": 0.88,
-     "size": 1621.0,
+     "size": 1517.0,
      "contract": "aec-wta-tamkor-belben-2027-01-02 SHORT",
      "paper_contracts": 100,
      "fee_total": 1.1616,
@@ -1625,11 +2135,11 @@
    "pinnacle": {
     "home": "Talia Gibson",
     "away": "Emma Raducanu",
-    "home_american": 122,
-    "away_american": -135,
-    "overround": 0.02492,
-    "fair_home": 0.4395,
-    "fair_away": 0.5605
+    "home_american": 125,
+    "away_american": -138,
+    "overround": 0.02428,
+    "fair_home": 0.43391,
+    "fair_away": 0.56609
    },
    "links": {
     "kalshi": {
@@ -1659,61 +2169,61 @@
     {
      "source": "kalshi",
      "player": "Talia Gibson",
-     "time": "2027-01-02T07:51:15Z",
-     "pinnacle_fair": 0.4395,
-     "pinnacle_american": 122,
-     "price": 0.44,
-     "size": 5011.1,
-     "contract": "KXWTAMATCH-27JAN03GIBRAD-GIB YES",
+     "time": "2027-01-02T08:42:14Z",
+     "pinnacle_fair": 0.43391,
+     "pinnacle_american": 125,
+     "price": 0.43,
+     "size": 2679.0,
+     "contract": "KXWTAMATCH-27JAN03GIBRAD-RAD NO",
      "paper_contracts": 100,
-     "fee_total": 1.73,
-     "effective_cost": 0.4573,
-     "gap": -0.0178,
+     "fee_total": 1.72,
+     "effective_cost": 0.4472,
+     "gap": -0.01329,
      "idx_k": 1
     },
     {
      "source": "kalshi",
      "player": "Emma Raducanu",
-     "time": "2027-01-02T07:51:15Z",
-     "pinnacle_fair": 0.5605,
-     "pinnacle_american": -135,
-     "price": 0.57,
-     "size": 1733.95,
-     "contract": "KXWTAMATCH-27JAN03GIBRAD-GIB NO",
+     "time": "2027-01-02T08:42:14Z",
+     "pinnacle_fair": 0.56609,
+     "pinnacle_american": -138,
+     "price": 0.58,
+     "size": 6800.18,
+     "contract": "KXWTAMATCH-27JAN03GIBRAD-RAD YES",
      "paper_contracts": 100,
-     "fee_total": 1.72,
-     "effective_cost": 0.5872,
-     "gap": -0.0267,
+     "fee_total": 1.71,
+     "effective_cost": 0.5971,
+     "gap": -0.03101,
      "idx_k": 0
     },
     {
      "source": "polymarket_us",
      "player": "Talia Gibson",
-     "time": "2027-01-02T07:51:15Z",
-     "pinnacle_fair": 0.4395,
-     "pinnacle_american": 122,
+     "time": "2027-01-02T08:42:14Z",
+     "pinnacle_fair": 0.43391,
+     "pinnacle_american": 125,
      "price": 0.44,
-     "size": 788.0,
+     "size": 6504.2,
      "contract": "aec-wta-talgib-emmrad-2027-01-03 LONG",
      "paper_contracts": 100,
      "fee_total": 2.7104,
      "effective_cost": 0.4671,
-     "gap": -0.0276,
+     "gap": -0.03319,
      "idx_p": 0
     },
     {
      "source": "polymarket_us",
      "player": "Emma Raducanu",
-     "time": "2027-01-02T07:51:15Z",
-     "pinnacle_fair": 0.5605,
-     "pinnacle_american": -135,
-     "price": 0.57,
-     "size": 710.0,
+     "time": "2027-01-02T08:42:14Z",
+     "pinnacle_fair": 0.56609,
+     "pinnacle_american": -138,
+     "price": 0.58,
+     "size": 6348.31,
      "contract": "aec-wta-talgib-emmrad-2027-01-03 SHORT",
      "paper_contracts": 100,
-     "fee_total": 2.6961,
-     "effective_cost": 0.59696,
-     "gap": -0.03646,
+     "fee_total": 2.6796,
+     "effective_cost": 0.6068,
+     "gap": -0.04071,
      "idx_p": 1
     }
    ]
@@ -1732,11 +2242,6 @@
   "paper_pnl_units": -2.3271
  },
  "runs": [
-  {
-   "start": "2026-12-31T04:54:07Z",
-   "end": "2026-12-31T04:54:31Z",
-   "event": "schedule"
-  },
   {
    "start": "2026-12-31T05:51:55Z",
    "end": "2026-12-31T05:52:09Z",
@@ -1980,6 +2485,11 @@
   {
    "start": "2027-01-02T07:51:00Z",
    "end": "2027-01-02T07:51:16Z",
+   "event": "schedule"
+  },
+  {
+   "start": "2027-01-02T08:41:54Z",
+   "end": "2027-01-02T08:42:14Z",
    "event": "schedule"
   }
  ]
