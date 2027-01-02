@@ -1486,11 +1486,11 @@
     "pinnacle_american": 120
    },
    "last_pre_start": {
-    "time": "2027-01-01T23:33:09Z",
-    "price": 0.39,
-    "size_at_best": 1268.66,
-    "effective_cost": 0.4067,
-    "pinnacle_fair": 0.40812
+    "time": "2027-01-02T00:53:00Z",
+    "price": 0.38,
+    "size_at_best": 151.87,
+    "effective_cost": 0.3965,
+    "pinnacle_fair": 0.4044
    },
    "close": null,
    "clv": null,
@@ -1550,8 +1550,20 @@
     "effective_cost": 0.39874,
     "pinnacle_fair": 0.38983
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2027-01-01T23:33:02Z",
+    "price": 0.38,
+    "size_at_best": 4.27,
+    "effective_cost": 0.39874,
+    "pinnacle_fair": 0.38983,
+    "closed_at": "2027-01-02T00:53:08Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": 0.03403,
+    "close_fair_over_entry_cost_pct": 9.564,
+    "market_close_minus_entry_price": 0.04
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1608,8 +1620,20 @@
     "effective_cost": 0.3762,
     "pinnacle_fair": 0.35432
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2027-01-01T23:33:01Z",
+    "price": 0.36,
+    "size_at_best": 7454.86,
+    "effective_cost": 0.3762,
+    "pinnacle_fair": 0.35432,
+    "closed_at": "2027-01-02T00:53:08Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": -0.02188,
+    "close_fair_over_entry_cost_pct": -5.816,
+    "market_close_minus_entry_price": 0.0
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1660,11 +1684,11 @@
     "pinnacle_american": 155
    },
    "last_pre_start": {
-    "time": "2027-01-01T23:33:09Z",
+    "time": "2027-01-02T00:53:00Z",
     "price": 0.33,
-    "size_at_best": 330.0,
+    "size_at_best": 348.0,
     "effective_cost": 0.3455,
-    "pinnacle_fair": 0.34978
+    "pinnacle_fair": 0.34649
    },
    "close": null,
    "clv": null,
@@ -1700,13 +1724,13 @@
  "progress": {
   "target": 300,
   "bets_logged": 23,
-  "with_clv": 19,
-  "avg_clv_pts": 2.464,
-  "pct_positive_clv": 100.0,
+  "with_clv": 21,
+  "avg_clv_pts": 2.287,
+  "pct_positive_clv": 95.2,
   "settled": 19,
   "wins": 1,
   "losses": 16,
   "paper_pnl_units": -2.7465
  },
- "updated_at": "2027-01-01T23:33:16Z"
+ "updated_at": "2027-01-02T00:53:08Z"
 }
