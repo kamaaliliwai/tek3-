@@ -9,12 +9,12 @@
   "https://www.instagram.com/reel/DhgI49YRiYh/"
  ],
  "status": "SIM (UNPROVEN)",
- "generated_utc": "2027-01-01T14:34:21Z",
+ "generated_utc": "2027-01-02T14:21:30Z",
  "sources": [
   {
-   "name": "ESPN NBA scoreboard JSON, one request per ET date (101 dates, 0 failed this run)",
+   "name": "ESPN NBA scoreboard JSON, one request per ET date (102 dates, 0 failed this run)",
    "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=YYYYMMDD",
-   "updated_utc": "2027-01-01T14:34:21Z"
+   "updated_utc": "2027-01-02T14:21:30Z"
   }
  ],
  "params": {
@@ -29,14 +29,14 @@
  },
  "coefficients": {
   "classification": {
-   "home": 0.0711,
-   "net_diff": 0.0633
+   "home": 0.0673,
+   "net_diff": 0.0647
   },
   "regression": {
-   "home": 1.15,
-   "net_diff": 0.418
+   "home": 1.167,
+   "net_diff": 0.4279
   },
-  "fitted_on_games": 490
+  "fitted_on_games": 496
  },
  "teams": {
   "ATL": {
@@ -50,9 +50,9 @@
    "pts_against": 111.98
   },
   "BOS": {
-   "games": 34,
-   "pts_for": 116.6,
-   "pts_against": 104.31
+   "games": 35,
+   "pts_for": 116.93,
+   "pts_against": 104.51
   },
   "CHA": {
    "games": 33,
@@ -70,9 +70,9 @@
    "pts_against": 117.26
   },
   "DAL": {
-   "games": 31,
-   "pts_for": 115.99,
-   "pts_against": 110.48
+   "games": 32,
+   "pts_for": 115.84,
+   "pts_against": 110.0
   },
   "DEN": {
    "games": 32,
@@ -80,9 +80,9 @@
    "pts_against": 113.08
   },
   "DET": {
-   "games": 33,
-   "pts_for": 110.82,
-   "pts_against": 108.15
+   "games": 34,
+   "pts_for": 111.42,
+   "pts_against": 107.85
   },
   "GS": {
    "games": 34,
@@ -90,9 +90,9 @@
    "pts_against": 113.1
   },
   "HOU": {
-   "games": 33,
-   "pts_for": 115.91,
-   "pts_against": 110.74
+   "games": 34,
+   "pts_for": 115.03,
+   "pts_against": 110.98
   },
   "IND": {
    "games": 34,
@@ -100,9 +100,9 @@
    "pts_against": 113.96
   },
   "LAC": {
-   "games": 33,
-   "pts_for": 109.28,
-   "pts_against": 118.19
+   "games": 34,
+   "pts_for": 108.22,
+   "pts_against": 119.06
   },
   "LAL": {
    "games": 34,
@@ -120,9 +120,9 @@
    "pts_against": 117.56
   },
   "MIL": {
-   "games": 35,
-   "pts_for": 107.32,
-   "pts_against": 119.12
+   "games": 36,
+   "pts_for": 106.86,
+   "pts_against": 118.67
   },
   "MIN": {
    "games": 35,
@@ -145,14 +145,14 @@
    "pts_against": 110.16
   },
   "ORL": {
-   "games": 33,
-   "pts_for": 109.52,
-   "pts_against": 105.26
+   "games": 34,
+   "pts_for": 109.12,
+   "pts_against": 106.28
   },
   "PHI": {
-   "games": 34,
-   "pts_for": 111.45,
-   "pts_against": 111.91
+   "games": 35,
+   "pts_for": 111.56,
+   "pts_against": 111.11
   },
   "PHX": {
    "games": 34,
@@ -165,9 +165,9 @@
    "pts_against": 111.3
   },
   "SA": {
-   "games": 37,
-   "pts_for": 113.14,
-   "pts_against": 101.82
+   "games": 38,
+   "pts_for": 113.63,
+   "pts_against": 101.76
   },
   "SAC": {
    "games": 32,
@@ -175,114 +175,30 @@
    "pts_against": 119.83
   },
   "TOR": {
-   "games": 33,
-   "pts_for": 108.06,
-   "pts_against": 109.92
+   "games": 34,
+   "pts_for": 109.68,
+   "pts_against": 108.81
   },
   "UTAH": {
-   "games": 34,
-   "pts_for": 114.32,
-   "pts_against": 118.32
+   "games": 35,
+   "pts_for": 113.78,
+   "pts_against": 118.52
   },
   "WSH": {
-   "games": 34,
-   "pts_for": 108.23,
-   "pts_against": 114.76
+   "games": 35,
+   "pts_for": 107.7,
+   "pts_against": 115.15
   }
  },
  "upcoming": [
-  {
-   "espn_id": "401910235",
-   "tip_utc": "2027-01-01T22:00Z",
-   "home": "WSH",
-   "away": "SA",
-   "neutral": false,
-   "home_win_prob": 0.2573,
-   "margin": -6.31,
-   "home_pts": 106.3,
-   "away_pts": 112.6,
-   "agreement": "STRONG PICK",
-   "home_games_used": 34,
-   "away_games_used": 37
-  },
-  {
-   "espn_id": "401910236",
-   "tip_utc": "2027-01-02T00:30Z",
-   "home": "DET",
-   "away": "ORL",
-   "neutral": false,
-   "home_win_prob": 0.4925,
-   "margin": 0.48,
-   "home_pts": 108.7,
-   "away_pts": 108.2,
-   "agreement": "TOSS-UP",
-   "home_games_used": 33,
-   "away_games_used": 33
-  },
-  {
-   "espn_id": "401910237",
-   "tip_utc": "2027-01-02T00:30Z",
-   "home": "TOR",
-   "away": "LAC",
-   "neutral": false,
-   "home_win_prob": 0.6267,
-   "margin": 4.1,
-   "home_pts": 113.4,
-   "away_pts": 109.3,
-   "agreement": "MATCH",
-   "home_games_used": 33,
-   "away_games_used": 33
-  },
-  {
-   "espn_id": "401910238",
-   "tip_utc": "2027-01-02T01:00Z",
-   "home": "MIL",
-   "away": "PHI",
-   "neutral": false,
-   "home_win_prob": 0.3438,
-   "margin": -3.58,
-   "home_pts": 110.7,
-   "away_pts": 114.2,
-   "agreement": "MATCH",
-   "home_games_used": 35,
-   "away_games_used": 34
-  },
-  {
-   "espn_id": "401910239",
-   "tip_utc": "2027-01-02T01:30Z",
-   "home": "HOU",
-   "away": "DAL",
-   "neutral": false,
-   "home_win_prob": 0.5125,
-   "margin": 1.01,
-   "home_pts": 113.8,
-   "away_pts": 112.8,
-   "agreement": "TOSS-UP",
-   "home_games_used": 33,
-   "away_games_used": 31
-  },
-  {
-   "espn_id": "401910240",
-   "tip_utc": "2027-01-02T02:30Z",
-   "home": "UTAH",
-   "away": "BOS",
-   "neutral": false,
-   "home_win_prob": 0.2767,
-   "margin": -5.66,
-   "home_pts": 110.6,
-   "away_pts": 116.2,
-   "agreement": "STRONG PICK",
-   "home_games_used": 34,
-   "away_games_used": 34
-  },
   {
    "espn_id": "401910241",
    "tip_utc": "2027-01-02T18:00Z",
    "home": "CHA",
    "away": "CLE",
    "neutral": false,
-   "home_win_prob": 0.5387,
-   "margin": 1.7,
+   "home_win_prob": 0.5382,
+   "margin": 1.74,
    "home_pts": 113.1,
    "away_pts": 111.4,
    "agreement": "TOSS-UP",
@@ -295,10 +211,10 @@
    "home": "DEN",
    "away": "NY",
    "neutral": false,
-   "home_win_prob": 0.5947,
-   "margin": 3.21,
+   "home_win_prob": 0.5953,
+   "margin": 3.28,
    "home_pts": 113.5,
-   "away_pts": 110.3,
+   "away_pts": 110.2,
    "agreement": "MATCH",
    "home_games_used": 32,
    "away_games_used": 34
@@ -309,8 +225,8 @@
    "home": "IND",
    "away": "MIN",
    "neutral": false,
-   "home_win_prob": 0.4779,
-   "margin": 0.1,
+   "home_win_prob": 0.4761,
+   "margin": 0.09,
    "home_pts": 113.1,
    "away_pts": 113.0,
    "agreement": "TOSS-UP",
@@ -323,8 +239,8 @@
    "home": "NO",
    "away": "MIA",
    "neutral": false,
-   "home_win_prob": 0.4489,
-   "margin": -0.67,
+   "home_win_prob": 0.4465,
+   "margin": -0.7,
    "home_pts": 113.4,
    "away_pts": 114.1,
    "agreement": "MATCH",
@@ -337,13 +253,13 @@
    "home": "ATL",
    "away": "DAL",
    "neutral": false,
-   "home_win_prob": 0.4452,
-   "margin": -0.77,
-   "home_pts": 112.3,
-   "away_pts": 113.1,
+   "home_win_prob": 0.4374,
+   "margin": -0.95,
+   "home_pts": 112.1,
+   "away_pts": 113.0,
    "agreement": "MATCH",
    "home_games_used": 33,
-   "away_games_used": 31
+   "away_games_used": 32
   },
   {
    "espn_id": "401910246",
@@ -351,8 +267,8 @@
    "home": "CHI",
    "away": "LAL",
    "neutral": false,
-   "home_win_prob": 0.4492,
-   "margin": -0.67,
+   "home_win_prob": 0.4468,
+   "margin": -0.69,
    "home_pts": 114.2,
    "away_pts": 114.9,
    "agreement": "MATCH",
@@ -365,13 +281,13 @@
    "home": "OKC",
    "away": "UTAH",
    "neutral": false,
-   "home_win_prob": 0.6426,
-   "margin": 4.55,
-   "home_pts": 116.6,
-   "away_pts": 112.0,
+   "home_win_prob": 0.655,
+   "margin": 4.96,
+   "home_pts": 116.7,
+   "away_pts": 111.7,
    "agreement": "MATCH",
    "home_games_used": 34,
-   "away_games_used": 34
+   "away_games_used": 35
   },
   {
    "espn_id": "401910248",
@@ -379,8 +295,8 @@
    "home": "GS",
    "away": "BKN",
    "neutral": false,
-   "home_win_prob": 0.5076,
-   "margin": 0.88,
+   "home_win_prob": 0.5064,
+   "margin": 0.89,
    "home_pts": 112.3,
    "away_pts": 111.5,
    "agreement": "TOSS-UP",
@@ -393,10 +309,10 @@
    "home": "PHX",
    "away": "SAC",
    "neutral": false,
-   "home_win_prob": 0.7321,
-   "margin": 7.31,
-   "home_pts": 116.1,
-   "away_pts": 108.8,
+   "home_win_prob": 0.7351,
+   "margin": 7.48,
+   "home_pts": 116.2,
+   "away_pts": 108.7,
    "agreement": "STRONG PICK",
    "home_games_used": 34,
    "away_games_used": 32
@@ -407,13 +323,13 @@
    "home": "POR",
    "away": "BOS",
    "neutral": false,
-   "home_win_prob": 0.3232,
-   "margin": -4.2,
+   "home_win_prob": 0.3169,
+   "margin": -4.36,
    "home_pts": 108.7,
-   "away_pts": 112.9,
+   "away_pts": 113.1,
    "agreement": "MATCH",
    "home_games_used": 33,
-   "away_games_used": 34
+   "away_games_used": 35
   },
   {
    "espn_id": "401910251",
@@ -421,13 +337,13 @@
    "home": "DEN",
    "away": "DET",
    "neutral": false,
-   "home_win_prob": 0.5386,
-   "margin": 1.7,
-   "home_pts": 113.1,
-   "away_pts": 111.4,
+   "home_win_prob": 0.5234,
+   "margin": 1.34,
+   "home_pts": 113.0,
+   "away_pts": 111.7,
    "agreement": "TOSS-UP",
    "home_games_used": 32,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910252",
@@ -435,12 +351,12 @@
    "home": "MIL",
    "away": "CHA",
    "neutral": false,
-   "home_win_prob": 0.325,
-   "margin": -4.14,
-   "home_pts": 108.3,
-   "away_pts": 112.4,
+   "home_win_prob": 0.3204,
+   "margin": -4.26,
+   "home_pts": 108.0,
+   "away_pts": 112.3,
    "agreement": "MATCH",
-   "home_games_used": 35,
+   "home_games_used": 36,
    "away_games_used": 33
   },
   {
@@ -449,12 +365,12 @@
    "home": "ORL",
    "away": "MEM",
    "neutral": false,
-   "home_win_prob": 0.5223,
-   "margin": 1.27,
-   "home_pts": 109.5,
-   "away_pts": 108.2,
+   "home_win_prob": 0.4984,
+   "margin": 0.68,
+   "home_pts": 109.4,
+   "away_pts": 108.7,
    "agreement": "TOSS-UP",
-   "home_games_used": 33,
+   "home_games_used": 34,
    "away_games_used": 35
   },
   {
@@ -463,12 +379,12 @@
    "home": "TOR",
    "away": "LAL",
    "neutral": false,
-   "home_win_prob": 0.4365,
-   "margin": -1.0,
-   "home_pts": 111.0,
-   "away_pts": 112.0,
-   "agreement": "MATCH",
-   "home_games_used": 33,
+   "home_win_prob": 0.4776,
+   "margin": 0.13,
+   "home_pts": 111.7,
+   "away_pts": 111.5,
+   "agreement": "TOSS-UP",
+   "home_games_used": 34,
    "away_games_used": 34
   },
   {
@@ -477,13 +393,13 @@
    "home": "WSH",
    "away": "LAC",
    "neutral": false,
-   "home_win_prob": 0.5552,
-   "margin": 2.14,
-   "home_pts": 113.7,
-   "away_pts": 111.5,
+   "home_win_prob": 0.5711,
+   "margin": 2.62,
+   "home_pts": 113.8,
+   "away_pts": 111.2,
    "agreement": "MATCH",
-   "home_games_used": 34,
-   "away_games_used": 33
+   "home_games_used": 35,
+   "away_games_used": 34
   },
   {
    "espn_id": "401910256",
@@ -491,12 +407,12 @@
    "home": "HOU",
    "away": "CLE",
    "neutral": false,
-   "home_win_prob": 0.6055,
-   "margin": 3.51,
-   "home_pts": 116.9,
-   "away_pts": 113.4,
+   "home_win_prob": 0.5889,
+   "margin": 3.1,
+   "home_pts": 116.6,
+   "away_pts": 113.5,
    "agreement": "MATCH",
-   "home_games_used": 33,
+   "home_games_used": 34,
    "away_games_used": 34
   },
   {
@@ -505,13 +421,13 @@
    "home": "MIN",
    "away": "SA",
    "neutral": false,
-   "home_win_prob": 0.3853,
-   "margin": -2.4,
+   "home_win_prob": 0.3733,
+   "margin": -2.71,
    "home_pts": 108.5,
-   "away_pts": 110.9,
+   "away_pts": 111.2,
    "agreement": "MATCH",
    "home_games_used": 35,
-   "away_games_used": 37
+   "away_games_used": 38
   },
   {
    "espn_id": "401910258",
@@ -519,10 +435,10 @@
    "home": "OKC",
    "away": "SAC",
    "neutral": false,
-   "home_win_prob": 0.7721,
-   "margin": 8.73,
-   "home_pts": 116.9,
-   "away_pts": 108.2,
+   "home_win_prob": 0.7756,
+   "margin": 8.93,
+   "home_pts": 117.0,
+   "away_pts": 108.1,
    "agreement": "STRONG PICK",
    "home_games_used": 34,
    "away_games_used": 32
@@ -533,8 +449,8 @@
    "home": "IND",
    "away": "CHI",
    "neutral": false,
-   "home_win_prob": 0.539,
-   "margin": 1.71,
+   "home_win_prob": 0.5385,
+   "margin": 1.74,
    "home_pts": 115.5,
    "away_pts": 113.8,
    "agreement": "TOSS-UP",
@@ -547,12 +463,12 @@
    "home": "PHI",
    "away": "ATL",
    "neutral": false,
-   "home_win_prob": 0.496,
-   "margin": 0.57,
-   "home_pts": 112.2,
-   "away_pts": 111.7,
+   "home_win_prob": 0.5094,
+   "margin": 0.97,
+   "home_pts": 112.3,
+   "away_pts": 111.3,
    "agreement": "TOSS-UP",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 33
   },
   {
@@ -561,13 +477,13 @@
    "home": "NO",
    "away": "DAL",
    "neutral": false,
-   "home_win_prob": 0.3223,
-   "margin": -4.22,
-   "home_pts": 110.2,
-   "away_pts": 114.5,
+   "home_win_prob": 0.313,
+   "margin": -4.48,
+   "home_pts": 109.9,
+   "away_pts": 114.4,
    "agreement": "MATCH",
    "home_games_used": 36,
-   "away_games_used": 31
+   "away_games_used": 32
   },
   {
    "espn_id": "401910262",
@@ -575,13 +491,13 @@
    "home": "PHX",
    "away": "BOS",
    "neutral": false,
-   "home_win_prob": 0.3407,
-   "margin": -3.67,
-   "home_pts": 109.4,
-   "away_pts": 113.1,
+   "home_win_prob": 0.3347,
+   "margin": -3.82,
+   "home_pts": 109.5,
+   "away_pts": 113.3,
    "agreement": "MATCH",
    "home_games_used": 34,
-   "away_games_used": 34
+   "away_games_used": 35
   },
   {
    "espn_id": "401910263",
@@ -589,12 +505,12 @@
    "home": "UTAH",
    "away": "BKN",
    "neutral": false,
-   "home_win_prob": 0.4696,
-   "margin": -0.12,
-   "home_pts": 113.9,
-   "away_pts": 114.0,
+   "home_win_prob": 0.4559,
+   "margin": -0.45,
+   "home_pts": 113.6,
+   "away_pts": 114.1,
    "agreement": "TOSS-UP",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 34
   },
   {
@@ -603,8 +519,8 @@
    "home": "POR",
    "away": "NY",
    "neutral": false,
-   "home_win_prob": 0.5248,
-   "margin": 1.33,
+   "home_win_prob": 0.5239,
+   "margin": 1.36,
    "home_pts": 110.5,
    "away_pts": 109.2,
    "agreement": "TOSS-UP",
@@ -617,8 +533,8 @@
    "home": "CHA",
    "away": "ATL",
    "neutral": false,
-   "home_win_prob": 0.517,
-   "margin": 1.13,
+   "home_win_prob": 0.516,
+   "margin": 1.15,
    "home_pts": 110.4,
    "away_pts": 109.3,
    "agreement": "TOSS-UP",
@@ -631,13 +547,13 @@
    "home": "CLE",
    "away": "TOR",
    "neutral": false,
-   "home_win_prob": 0.5397,
-   "margin": 1.73,
-   "home_pts": 113.9,
-   "away_pts": 112.1,
+   "home_win_prob": 0.4952,
+   "margin": 0.59,
+   "home_pts": 113.4,
+   "away_pts": 112.8,
    "agreement": "TOSS-UP",
    "home_games_used": 34,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910267",
@@ -645,13 +561,13 @@
    "home": "ORL",
    "away": "LAC",
    "neutral": false,
-   "home_win_prob": 0.7121,
-   "margin": 6.65,
-   "home_pts": 113.9,
+   "home_win_prob": 0.7214,
+   "margin": 7.02,
+   "home_pts": 114.2,
    "away_pts": 107.2,
    "agreement": "STRONG PICK",
-   "home_games_used": 33,
-   "away_games_used": 33
+   "home_games_used": 34,
+   "away_games_used": 34
   },
   {
    "espn_id": "401910268",
@@ -659,12 +575,12 @@
    "home": "WSH",
    "away": "LAL",
    "neutral": false,
-   "home_win_prob": 0.3654,
-   "margin": -2.96,
-   "home_pts": 111.3,
-   "away_pts": 114.2,
+   "home_win_prob": 0.348,
+   "margin": -3.43,
+   "home_pts": 111.0,
+   "away_pts": 114.4,
    "agreement": "MATCH",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 34
   },
   {
@@ -673,8 +589,8 @@
    "home": "MIA",
    "away": "MEM",
    "neutral": false,
-   "home_win_prob": 0.4086,
-   "margin": -1.76,
+   "home_win_prob": 0.4054,
+   "margin": -1.81,
    "home_pts": 112.3,
    "away_pts": 114.1,
    "agreement": "MATCH",
@@ -687,13 +603,13 @@
    "home": "CHI",
    "away": "MIL",
    "neutral": false,
-   "home_win_prob": 0.6797,
-   "margin": 5.64,
-   "home_pts": 117.0,
-   "away_pts": 111.4,
+   "home_win_prob": 0.6821,
+   "margin": 5.77,
+   "home_pts": 116.9,
+   "away_pts": 111.1,
    "agreement": "STRONG PICK",
    "home_games_used": 33,
-   "away_games_used": 35
+   "away_games_used": 36
   },
   {
    "espn_id": "401910271",
@@ -701,12 +617,12 @@
    "home": "HOU",
    "away": "MIN",
    "neutral": false,
-   "home_win_prob": 0.5548,
-   "margin": 2.13,
-   "home_pts": 113.7,
+   "home_win_prob": 0.5366,
+   "margin": 1.69,
+   "home_pts": 113.3,
    "away_pts": 111.6,
-   "agreement": "MATCH",
-   "home_games_used": 33,
+   "agreement": "TOSS-UP",
+   "home_games_used": 34,
    "away_games_used": 35
   },
   {
@@ -715,8 +631,8 @@
    "home": "DEN",
    "away": "PHX",
    "neutral": false,
-   "home_win_prob": 0.5686,
-   "margin": 2.5,
+   "home_win_prob": 0.5687,
+   "margin": 2.55,
    "home_pts": 114.8,
    "away_pts": 112.3,
    "agreement": "MATCH",
@@ -729,13 +645,13 @@
    "home": "SAC",
    "away": "DET",
    "neutral": false,
-   "home_win_prob": 0.272,
-   "margin": -5.81,
-   "home_pts": 108.3,
-   "away_pts": 114.1,
+   "home_win_prob": 0.2556,
+   "margin": -6.35,
+   "home_pts": 108.1,
+   "away_pts": 114.4,
    "agreement": "STRONG PICK",
    "home_games_used": 32,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910274",
@@ -743,13 +659,13 @@
    "home": "BKN",
    "away": "UTAH",
    "neutral": false,
-   "home_win_prob": 0.5656,
-   "margin": 2.42,
-   "home_pts": 115.1,
-   "away_pts": 112.7,
+   "home_win_prob": 0.5773,
+   "margin": 2.78,
+   "home_pts": 115.2,
+   "away_pts": 112.4,
    "agreement": "MATCH",
    "home_games_used": 34,
-   "away_games_used": 34
+   "away_games_used": 35
   },
   {
    "espn_id": "401910275",
@@ -757,12 +673,12 @@
    "home": "PHI",
    "away": "OKC",
    "neutral": false,
-   "home_win_prob": 0.4451,
-   "margin": -0.78,
+   "home_win_prob": 0.4573,
+   "margin": -0.41,
    "home_pts": 111.6,
-   "away_pts": 112.3,
-   "agreement": "MATCH",
-   "home_games_used": 34,
+   "away_pts": 112.0,
+   "agreement": "TOSS-UP",
+   "home_games_used": 35,
    "away_games_used": 34
   },
   {
@@ -771,8 +687,8 @@
    "home": "NO",
    "away": "POR",
    "neutral": false,
-   "home_win_prob": 0.4104,
-   "margin": -1.71,
+   "home_win_prob": 0.4073,
+   "margin": -1.76,
    "home_pts": 110.4,
    "away_pts": 112.1,
    "agreement": "MATCH",
@@ -785,12 +701,12 @@
    "home": "SA",
    "away": "IND",
    "neutral": false,
-   "home_win_prob": 0.6834,
-   "margin": 5.76,
-   "home_pts": 113.7,
-   "away_pts": 107.9,
+   "home_win_prob": 0.6933,
+   "margin": 6.12,
+   "home_pts": 114.0,
+   "away_pts": 107.8,
    "agreement": "STRONG PICK",
-   "home_games_used": 37,
+   "home_games_used": 38,
    "away_games_used": 34
   },
   {
@@ -799,8 +715,8 @@
    "home": "GS",
    "away": "NY",
    "neutral": false,
-   "home_win_prob": 0.5074,
-   "margin": 0.87,
+   "home_win_prob": 0.5062,
+   "margin": 0.89,
    "home_pts": 110.9,
    "away_pts": 110.1,
    "agreement": "TOSS-UP",
@@ -813,10 +729,10 @@
    "home": "ATL",
    "away": "IND",
    "neutral": false,
-   "home_win_prob": 0.5274,
-   "margin": 1.4,
+   "home_win_prob": 0.5267,
+   "margin": 1.43,
    "home_pts": 113.9,
-   "away_pts": 112.5,
+   "away_pts": 112.4,
    "agreement": "TOSS-UP",
    "home_games_used": 33,
    "away_games_used": 34
@@ -827,8 +743,8 @@
    "home": "CHA",
    "away": "DEN",
    "neutral": false,
-   "home_win_prob": 0.4684,
-   "margin": -0.16,
+   "home_win_prob": 0.4664,
+   "margin": -0.17,
    "home_pts": 111.2,
    "away_pts": 111.4,
    "agreement": "TOSS-UP",
@@ -841,12 +757,12 @@
    "home": "ORL",
    "away": "CLE",
    "neutral": false,
-   "home_win_prob": 0.5916,
-   "margin": 3.12,
-   "home_pts": 113.8,
-   "away_pts": 110.6,
+   "home_win_prob": 0.5697,
+   "margin": 2.58,
+   "home_pts": 113.7,
+   "away_pts": 111.1,
    "agreement": "MATCH",
-   "home_games_used": 33,
+   "home_games_used": 34,
    "away_games_used": 34
   },
   {
@@ -855,12 +771,12 @@
    "home": "WSH",
    "away": "OKC",
    "neutral": false,
-   "home_win_prob": 0.3532,
-   "margin": -3.31,
-   "home_pts": 110.2,
-   "away_pts": 113.5,
+   "home_win_prob": 0.3358,
+   "margin": -3.79,
+   "home_pts": 109.9,
+   "away_pts": 113.7,
    "agreement": "MATCH",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 34
   },
   {
@@ -869,11 +785,11 @@
    "home": "BKN",
    "away": "MIA",
    "neutral": false,
-   "home_win_prob": 0.5498,
-   "margin": 2.0,
+   "home_win_prob": 0.5495,
+   "margin": 2.04,
    "home_pts": 114.8,
    "away_pts": 112.8,
-   "agreement": "TOSS-UP",
+   "agreement": "MATCH",
    "home_games_used": 34,
    "away_games_used": 34
   },
@@ -883,12 +799,12 @@
    "home": "TOR",
    "away": "MIN",
    "neutral": false,
-   "home_win_prob": 0.444,
-   "margin": -0.8,
-   "home_pts": 110.1,
-   "away_pts": 110.9,
-   "agreement": "MATCH",
-   "home_games_used": 33,
+   "home_win_prob": 0.4853,
+   "margin": 0.33,
+   "home_pts": 110.8,
+   "away_pts": 110.4,
+   "agreement": "TOSS-UP",
+   "home_games_used": 34,
    "away_games_used": 35
   },
   {
@@ -897,12 +813,12 @@
    "home": "DAL",
    "away": "POR",
    "neutral": false,
-   "home_win_prob": 0.6111,
-   "margin": 3.66,
-   "home_pts": 114.0,
-   "away_pts": 110.3,
+   "home_win_prob": 0.6172,
+   "margin": 3.88,
+   "home_pts": 113.9,
+   "away_pts": 110.0,
    "agreement": "MATCH",
-   "home_games_used": 31,
+   "home_games_used": 32,
    "away_games_used": 33
   },
   {
@@ -911,13 +827,13 @@
    "home": "MIL",
    "away": "LAC",
    "neutral": false,
-   "home_win_prob": 0.4721,
-   "margin": -0.06,
-   "home_pts": 113.4,
-   "away_pts": 113.5,
+   "home_win_prob": 0.5012,
+   "margin": 0.75,
+   "home_pts": 113.6,
+   "away_pts": 112.8,
    "agreement": "TOSS-UP",
-   "home_games_used": 35,
-   "away_games_used": 33
+   "home_games_used": 36,
+   "away_games_used": 34
   },
   {
    "espn_id": "401910287",
@@ -925,12 +841,12 @@
    "home": "HOU",
    "away": "MEM",
    "neutral": false,
-   "home_win_prob": 0.5367,
-   "margin": 1.65,
-   "home_pts": 112.7,
-   "away_pts": 111.0,
+   "home_win_prob": 0.5181,
+   "margin": 1.2,
+   "home_pts": 112.3,
+   "away_pts": 111.1,
    "agreement": "TOSS-UP",
-   "home_games_used": 33,
+   "home_games_used": 34,
    "away_games_used": 35
   },
   {
@@ -939,13 +855,13 @@
    "home": "GS",
    "away": "DET",
    "neutral": false,
-   "home_win_prob": 0.4504,
-   "margin": -0.63,
-   "home_pts": 110.6,
-   "away_pts": 111.2,
-   "agreement": "TOSS-UP",
+   "home_win_prob": 0.4335,
+   "margin": -1.05,
+   "home_pts": 110.4,
+   "away_pts": 111.5,
+   "agreement": "MATCH",
    "home_games_used": 34,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910289",
@@ -953,13 +869,13 @@
    "home": "LAL",
    "away": "BOS",
    "neutral": false,
-   "home_win_prob": 0.3779,
-   "margin": -2.61,
-   "home_pts": 110.9,
-   "away_pts": 113.5,
+   "home_win_prob": 0.3724,
+   "margin": -2.73,
+   "home_pts": 111.0,
+   "away_pts": 113.7,
    "agreement": "MATCH",
    "home_games_used": 34,
-   "away_games_used": 34
+   "away_games_used": 35
   },
   {
    "espn_id": "401910290",
@@ -967,10 +883,10 @@
    "home": "SAC",
    "away": "CHI",
    "neutral": false,
-   "home_win_prob": 0.3209,
-   "margin": -4.26,
-   "home_pts": 111.9,
-   "away_pts": 116.1,
+   "home_win_prob": 0.3164,
+   "margin": -4.38,
+   "home_pts": 111.8,
+   "away_pts": 116.2,
    "agreement": "MATCH",
    "home_games_used": 32,
    "away_games_used": 33
@@ -981,12 +897,12 @@
    "home": "PHI",
    "away": "MIA",
    "neutral": false,
-   "home_win_prob": 0.5575,
-   "margin": 2.2,
+   "home_win_prob": 0.5719,
+   "margin": 2.64,
    "home_pts": 115.0,
-   "away_pts": 112.8,
+   "away_pts": 112.4,
    "agreement": "MATCH",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 34
   },
   {
@@ -995,12 +911,12 @@
    "home": "WSH",
    "away": "MIN",
    "neutral": false,
-   "home_win_prob": 0.3725,
-   "margin": -2.76,
-   "home_pts": 110.4,
-   "away_pts": 113.1,
+   "home_win_prob": 0.355,
+   "margin": -3.23,
+   "home_pts": 110.1,
+   "away_pts": 113.3,
    "agreement": "MATCH",
-   "home_games_used": 34,
+   "home_games_used": 35,
    "away_games_used": 35
   },
   {
@@ -1009,13 +925,13 @@
    "home": "TOR",
    "away": "UTAH",
    "neutral": false,
-   "home_win_prob": 0.5516,
-   "margin": 2.05,
-   "home_pts": 113.7,
-   "away_pts": 111.6,
+   "home_win_prob": 0.6058,
+   "margin": 3.57,
+   "home_pts": 114.5,
+   "away_pts": 110.9,
    "agreement": "MATCH",
-   "home_games_used": 33,
-   "away_games_used": 34
+   "home_games_used": 34,
+   "away_games_used": 35
   },
   {
    "espn_id": "401910294",
@@ -1023,13 +939,13 @@
    "home": "NO",
    "away": "ORL",
    "neutral": false,
-   "home_win_prob": 0.3398,
-   "margin": -3.7,
-   "home_pts": 107.6,
-   "away_pts": 111.3,
+   "home_win_prob": 0.3564,
+   "margin": -3.19,
+   "home_pts": 108.0,
+   "away_pts": 111.2,
    "agreement": "MATCH",
    "home_games_used": 36,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910295",
@@ -1037,12 +953,12 @@
    "home": "SA",
    "away": "MEM",
    "neutral": false,
-   "home_win_prob": 0.631,
-   "margin": 4.22,
-   "home_pts": 111.0,
+   "home_win_prob": 0.6407,
+   "margin": 4.55,
+   "home_pts": 111.3,
    "away_pts": 106.8,
    "agreement": "MATCH",
-   "home_games_used": 37,
+   "home_games_used": 38,
    "away_games_used": 35
   },
   {
@@ -1051,12 +967,12 @@
    "home": "DAL",
    "away": "PHX",
    "neutral": false,
-   "home_win_prob": 0.5921,
-   "margin": 3.14,
+   "home_win_prob": 0.598,
+   "margin": 3.35,
    "home_pts": 114.2,
-   "away_pts": 111.1,
+   "away_pts": 110.8,
    "agreement": "MATCH",
-   "home_games_used": 31,
+   "home_games_used": 32,
    "away_games_used": 34
   },
   {
@@ -1065,13 +981,13 @@
    "home": "LAL",
    "away": "DET",
    "neutral": false,
-   "home_win_prob": 0.5278,
-   "margin": 1.42,
-   "home_pts": 112.4,
-   "away_pts": 111.0,
+   "home_win_prob": 0.5123,
+   "margin": 1.05,
+   "home_pts": 112.3,
+   "away_pts": 111.3,
    "agreement": "TOSS-UP",
    "home_games_used": 34,
-   "away_games_used": 33
+   "away_games_used": 34
   },
   {
    "espn_id": "401910298",
@@ -1079,45 +995,129 @@
    "home": "SAC",
    "away": "NY",
    "neutral": false,
-   "home_win_prob": 0.3196,
-   "margin": -4.31,
+   "home_win_prob": 0.315,
+   "margin": -4.42,
    "home_pts": 108.6,
-   "away_pts": 112.9,
+   "away_pts": 113.0,
    "agreement": "MATCH",
    "home_games_used": 32,
    "away_games_used": 34
+  },
+  {
+   "espn_id": "401910299",
+   "tip_utc": "2027-01-09T22:00Z",
+   "home": "CLE",
+   "away": "DEN",
+   "neutral": false,
+   "home_win_prob": 0.4451,
+   "margin": -0.74,
+   "home_pts": 115.7,
+   "away_pts": 116.4,
+   "agreement": "MATCH",
+   "home_games_used": 34,
+   "away_games_used": 32
+  },
+  {
+   "espn_id": "401910300",
+   "tip_utc": "2027-01-09T23:00Z",
+   "home": "BKN",
+   "away": "HOU",
+   "neutral": false,
+   "home_win_prob": 0.4362,
+   "margin": -0.98,
+   "home_pts": 111.8,
+   "away_pts": 112.7,
+   "agreement": "MATCH",
+   "home_games_used": 34,
+   "away_games_used": 34
+  },
+  {
+   "espn_id": "401910301",
+   "tip_utc": "2027-01-10T00:00Z",
+   "home": "IND",
+   "away": "MIL",
+   "neutral": false,
+   "home_win_prob": 0.7006,
+   "margin": 6.35,
+   "home_pts": 116.6,
+   "away_pts": 110.3,
+   "agreement": "STRONG PICK",
+   "home_games_used": 34,
+   "away_games_used": 36
+  },
+  {
+   "espn_id": "401910302",
+   "tip_utc": "2027-01-10T01:30Z",
+   "home": "GS",
+   "away": "CHI",
+   "neutral": false,
+   "home_win_prob": 0.5078,
+   "margin": 0.93,
+   "home_pts": 114.2,
+   "away_pts": 113.3,
+   "agreement": "TOSS-UP",
+   "home_games_used": 34,
+   "away_games_used": 33
+  },
+  {
+   "espn_id": "401910303",
+   "tip_utc": "2027-01-10T03:00Z",
+   "home": "POR",
+   "away": "CHA",
+   "neutral": false,
+   "home_win_prob": 0.4947,
+   "margin": 0.58,
+   "home_pts": 109.6,
+   "away_pts": 109.0,
+   "agreement": "TOSS-UP",
+   "home_games_used": 33,
+   "away_games_used": 33
+  },
+  {
+   "espn_id": "401910304",
+   "tip_utc": "2027-01-10T03:30Z",
+   "home": "LAC",
+   "away": "BOS",
+   "neutral": false,
+   "home_win_prob": 0.1921,
+   "margin": -8.78,
+   "home_pts": 107.8,
+   "away_pts": 116.6,
+   "agreement": "STRONG PICK",
+   "home_games_used": 34,
+   "away_games_used": 35
   }
  ],
  "backtest": {
   "how": "Walk-forward, out-of-sample only: each 2026-27 game is predicted by models fitted only on games played before it (starts once 100 earlier games exist). Half-life and agreement thresholds were NOT tuned on these games (fixed before testing).",
-  "games": 390,
+  "games": 396,
   "classification": {
-   "log_loss": 0.6367,
+   "log_loss": 0.6345,
    "accuracy_pct": 63.6
   },
   "regression": {
-   "margin_mae_pts": 11.39,
-   "side_accuracy_pct": 62.8,
-   "score_mae_pts_per_team": 9.18
+   "margin_mae_pts": 11.43,
+   "side_accuracy_pct": 63.1,
+   "score_mae_pts_per_team": 9.15
   },
   "base_rate_benchmark": {
-   "log_loss": 0.6948,
+   "log_loss": 0.6949,
    "what": "home-win rate of all earlier games (walk-forward); no market benchmark: ESPN keeps no odds for past games"
   },
   "by_label": {
    "MATCH": {
-    "games": 218,
-    "accuracy_pct": 61.0
+    "games": 220,
+    "accuracy_pct": 61.4
    },
    "STRONG PICK": {
-    "games": 67,
-    "accuracy_pct": 86.6
+    "games": 69,
+    "accuracy_pct": 87.0
    },
    "TOSS-UP": {
-    "games": 105,
-    "accuracy_pct": 54.3
+    "games": 107,
+    "accuracy_pct": 53.3
    }
   }
  },
- "completed_games": 506
+ "completed_games": 512
 }
