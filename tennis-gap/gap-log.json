@@ -1492,8 +1492,20 @@
     "effective_cost": 0.39653,
     "pinnacle_fair": 0.4044
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2027-01-02T01:54:20Z",
+    "price": 0.38,
+    "size_at_best": 91.36,
+    "effective_cost": 0.39653,
+    "pinnacle_fair": 0.4044,
+    "closed_at": "2027-01-02T03:44:19Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": -0.00239,
+    "close_fair_over_entry_cost_pct": -0.588,
+    "market_close_minus_entry_price": -0.01
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1690,8 +1702,20 @@
     "effective_cost": 0.3558,
     "pinnacle_fair": 0.34649
    },
-   "close": null,
-   "clv": null,
+   "close": {
+    "basis": "last snapshot before scheduled start",
+    "time": "2027-01-02T02:45:00Z",
+    "price": 0.34,
+    "size_at_best": 9413.04,
+    "effective_cost": 0.3558,
+    "pinnacle_fair": 0.34649,
+    "closed_at": "2027-01-02T03:44:19Z"
+   },
+   "clv": {
+    "close_fair_minus_entry_cost": -0.00931,
+    "close_fair_over_entry_cost_pct": -2.617,
+    "market_close_minus_entry_price": 0.0
+   },
    "result": null,
    "links": {
     "kalshi": {
@@ -1762,7 +1786,12 @@
     "close_fair_over_entry_cost_pct": 104.466,
     "market_close_minus_entry_price": 0.0
    },
-   "result": null,
+   "result": {
+    "outcome": "loss",
+    "source": "kalshi KXATPMATCH-27JAN01BLAFER-BLA result=no",
+    "seen": "2027-01-02T03:44:19Z",
+    "paper_pnl_per_contract": -0.08598
+   },
    "links": {
     "kalshi": {
      "event": "KXATPMATCH-27JAN01BLAFER",
@@ -1794,13 +1823,13 @@
  "progress": {
   "target": 300,
   "bets_logged": 24,
-  "with_clv": 22,
-  "avg_clv_pts": 2.592,
-  "pct_positive_clv": 95.5,
-  "settled": 19,
+  "with_clv": 24,
+  "avg_clv_pts": 2.327,
+  "pct_positive_clv": 87.5,
+  "settled": 20,
   "wins": 1,
-  "losses": 16,
-  "paper_pnl_units": -2.7465
+  "losses": 17,
+  "paper_pnl_units": -2.8325
  },
- "updated_at": "2027-01-02T02:45:08Z"
+ "updated_at": "2027-01-02T03:44:20Z"
 }
